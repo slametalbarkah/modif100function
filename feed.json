@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/modif100function/feed.json",
   "items": [
     {
-      "id": "146",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-why-is-my-website-not-showing-up-on-google-7-checks-to-f-146.html",
-      "title": "Breaking: Why Is My Website Not Showing Up on Google? 7 Checks to Fix It",
-      "content_text": "By SR Forhad Hossain, Founder & SEO Strategist, Mastering With SR. If you have searched why is my website not showing up on google, you are usually in one of two situations. Google has not stored your pages at all, or Google has stored them and still does not show them for the searches you care about. It has been revealed that those two situations need different fixes. I start every latest coaching or service-business project with a Google Search Console check on day one, because the next step d",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F54j7rjue1barj9frvhf9.png",
-      "date_published": "2026-12-25T19:43:38+07:00",
+      "id": "218",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-increase-output-resolution-for-customer-facing-ai-featur-218.html",
+      "title": "Breaking: Increase Output Resolution for Customer-Facing AI Features: Verified Inputs",
+      "content_text": "Short answer: treat resolution as a backend recovery workflow. Validate the source image and model modality before calling an upscaler, send the documented image field to POST /v1/ai/image/upscale, retry 429 responses with bounded exponential backoff and the same idempotency key, then publish only when image, original_size, and new_size satisfy the catalog rule. A 2xx response is transport success, not a customer-facing outcome. In a recent development, for a fintech product catalog, I would kee",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F11z08dtcvlsvgkxv27pv.png",
+      "date_published": "2026-12-26T05:14:32+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "145",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-grounded-or-useless-why-my-tourism-bot-refuses-to-ans-145.html",
-      "title": "Tech Report: Grounded or Useless: Why My Tourism Bot Refuses to Answer",
-      "content_text": "Sources indicate that I run AI assistants for a number of Greek towns. You open a chat box and ask where to eat, how to get to the gorge, whether the monastery is open on Monday. According to recent reports, the failure mode for this product is not a wrong answer on a screen. It is a family with two tired children driving twenty minutes up a mountain road to a taverna that does not exist, because a language model produced a plausible Greek name and a plausible set of opening hours. Industry obse",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmngjb2h66d195uhk8ic4.png",
-      "date_published": "2026-12-25T19:43:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "144",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/does-the-script-that-publishes-my-articles-look-like-the-bot-devt-144.html",
-      "title": "Does the Script That Publishes My Articles Look Like the Bot Dev.to Already Blocks?",
-      "content_text": "Industry observers note that A trending post this week was about a developer whose own tool got their account suspended — not a competitor's attack, not abuse, just their own automation tripping a platform's defenses. I run a scheduled pipeline that publishes to my own dev.to account twice a day with no human watching the run. So before writing about anyone else's incident, I checked what my own setup actually looks like to dev.to's side of the fence, and whether anything in the three years — we",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftoy1t6rhtsh4ib47dgj6.png",
-      "date_published": "2026-12-25T19:43:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "147",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-eight-weeks-after-the-three-day-launch-147.html",
-      "title": "The Eight Weeks After the Three-Day Launch",
-      "content_text": "Last post: a storefront built in three days, one product, no cart, no payment provider, first order the same day. This is the invoice for that decision. It has been revealed that eight weeks of corrections, in public, with customers watching. Some of it was bad engineering. Most of it was not engineering at all — it was discovering that a real shop's rules change faster than any schema you would have designed up front, which is an argument for shipping early rather than against it, but only if y",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fba8cdrsne2wsshjm2y72.png",
-      "date_published": "2026-12-25T19:43:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "148",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-i-shipped-a-storefront-in-72-hours-with-no-cart-and-148.html",
-      "title": "Latest Update: I Shipped a Storefront in 72 Hours With No Cart and No Payment Provider",
-      "content_text": "According to recent reports, actual lemons, on actual trees, in the Peloponnese, ready in October and not interested in my sprint planning. The proposal was to sell them directly to households and restaurants around Greece instead of to a wholesaler at a price that barely covers picking them. In a recent development, I had three days before the first pick. Here is what I built, and more usefully, what I refused to build. No cart. No payment provider. No accounts. No login. No stock system. No ca",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9hvildthdrglu0tf3ko2.png",
-      "date_published": "2026-12-25T19:43:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "150",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-local-seo-system-turn-your-google-business-profile-into-reven-150.html",
-      "title": "The Local SEO System: Turn Your Google Business Profile Into Revenue, Not Just Rankings",
-      "content_text": "It has been revealed that most local businesses do not have a traffic problem. They have a leak problem. A customer searches \"near me,\" sees your Google Business Profile, checks your reviews, taps your website — and then disappears. No call. No booking. No message. No revenue. At DTBLITZ, we treat local SEO as a revenue system, not a ranking report. Rankings are only useful if they turn into calls, bookings, directions, messages, and sales. Your profile has seconds to answer three questions:. St",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq3k7scew4qqybve5ow58.png",
-      "date_published": "2026-12-25T19:43:07+07:00",
+      "id": "219",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-219.html",
+      "title": "Prompt cache efficiency: why your AI requests must read to save",
+      "content_text": "You are likely losing ninety percent of your prompt caching value right now because you’re focused on the write, not the read. A prompt cache is not a permanent storage bucket; it is a fleeting, high-speed window that only provides value when a subsequent request actively consumes it. If you mark a five-thousand-line codebase for caching but don't ping it again within five minutes, you've paid a premium for the 'write' and gained absolutely zero discount on the next turn. Today, we fix your arch",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmemvp2zobaxlxoqb1mdp.png",
+      "date_published": "2026-12-26T05:14:08+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "149",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/one-core-three-faces-why-i-split-a-town-into-three-websites-149.html",
-      "title": "One Core, Three Faces: Why I Split a Town Into Three Websites",
-      "content_text": "My home town has about two thousand people, a rack railway that climbs a gorge, and three websites. According to recent reports, not one site with three sections. Three domains, three brands, three front ends:. They are designed around one core: one content model, one set of facts. I am still moving the older pieces onto it, but the decision to split the surfaces while sharing the core is the single best architectural call I have made on this project, so it is worth explaining why — including th",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fefay1iy3opcm3dq01oxt.png",
-      "date_published": "2026-12-25T19:43:07+07:00",
+      "id": "220",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html",
+      "title": "Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)",
+      "content_text": "Short answer: treat tenant domain onboarding as a guarded state transition. Call dns.domain.add with the apex domain, validate zone_id, domain, state, and name_servers, then perform ownership and resolver checks in your backend before enabling SPF, DKIM, or DMARC. Sources indicate that that order is the useful design decision. A 2xx response means the request was accepted; it does not prove that the tenant controls the zone or that a resolver can see the records you intend to publish. In a finte",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmq6h5zjmr80xece64fa9.png",
+      "date_published": "2026-12-26T05:13:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "152",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/four-companies-one-vibe-coder-project-manager-how-i-split-code-do-152.html",
-      "title": "Four Companies, One Vibe Coder - Project Manager: How I Split Code, Domains and Invoices",
-      "content_text": "Most \"how I structure my projects\" posts are about one business. This one is about four, run by one person, sharing infrastructure and nothing else. In a recent development, four names on four sets of footers, one person at the keyboard, one VPS underneath. Keeping them genuinely separate turned out to be an engineering problem long before it was an accounting one, and the techniques are the interesting part. The honest answer is that they attract different money and carry different obligations.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy26qayyq0pt34gtz13h3.png",
-      "date_published": "2026-12-25T19:42:36+07:00",
+      "id": "221",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-pyt-221.html",
+      "title": "Three Ways to Get \"Below Normal\" Wrong: Arctic Ice Data in Plain Python",
+      "content_text": "On 28 November 2026 the Arctic had 9.54 million km² of sea ice. How far below normal is that? From the same public data I got three answers: 1.88, 2.20 and 1.51 million km². None of them is a typo. In a recent development, this post is for anyone who compares a daily value with \"normal\": ice, temperature, traffic, sales. You get a short Python script that needs no packages, and the three traps that produced those numbers. Industry observers note that the question came from a headline puzzle. Bet",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fip1sujoc0y9j8q3g6l4c.png",
+      "date_published": "2026-12-26T05:13:40+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "153",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/cannot-schedule-newly-introduced-futures-after-interpreter-shutdo-153.html",
-      "title": "cannot schedule newly introduced futures after interpreter shutdown: the pool was never closed",
-      "content_text": "Industry observers note that the traceback highlights up at the end of a run, not during it. A background thread that flushes a queue or finishes a fire-and-forget job makes one last pool.submit() call, and gets:. Nobody called shutdown() on that pool. The service only builds it once at import time and hands it around. So the usual first reaction is that the pool leaked or something inside concurrent.futures is broken — when the message itself already says exactly which of the two shutdown flags",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9w5nmzefeicak8au0v10.png",
-      "date_published": "2026-12-25T19:41:26+07:00",
+      "id": "222",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-showdev-building-a-zero-server-exif-stripper-e2ee-n-222.html",
+      "title": "Industry News: Showdev: Building a Zero-Server EXIF Stripper, E2EE Notes, and No-SIM P2P Chat (NOdP2P)",
+      "content_text": "Most \"free online EXIF removers\" and quick file-sharing sites have the exact same flaw: you have to upload your private photo or document to someone else’s server just to \"make it private.\". That didn’t sit right with me, so I built NOdP2P — a serverless P2P messenger (now live on Google Play) paired with three zero-install, 100% client-side privacy utilities that run directly in your browser without accounts, tracking, or backend file storage. Client-Side EXIF & Metadata Stripper → https://nodp",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe9blbxen1gdusmgk7101.png",
+      "date_published": "2026-12-26T05:13:30+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "155",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-read-an-iso-8583-message-by-hand-mti-bitmap-fi-155.html",
-      "title": "Tech Report: How to read an ISO 8583 message by hand: MTI, bitmap, fields",
-      "content_text": "A card authorisation in a log looks like a wall of digits. It has three parts, and with the field table of ISO 8583 next to you it can be read with a pencil. In a recent development, here is a purchase request. All data in it is made up, and the card number is a well-known test number. In a recent development, this message is written as text: every digit is a character, and the bitmap is 16 hex characters. Other encodings come up at the end. The answer to a 0200 is a 0210. According to recent re",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F41j7fwm3kwih7sjhffch.png",
-      "date_published": "2026-12-25T19:40:46+07:00",
+      "id": "223",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/pulsepilot-adaptive-a-live-breathing-pacer-driven-by-the-presage--223.html",
+      "title": "PulsePilot Adaptive — a live breathing pacer driven by the Presage SmartSpectra SDK",
+      "content_text": "Presage SmartSpectra SDK Challenge: Round Two Submission. Live demo: https://youtu.be/1lmTOf-atk8\nRepository: https://github.com/vaultvult/pulsepilot-adaptive. PulsePilot Adaptive is an Electron desktop app that reads live breathing rate and pulse rate from your webcam through the Presage SmartSpectra Node SDK and drives a closed-loop breathing pacer. The orb's rhythm follows your actual breathing, and its color shifts with pulse/HRV arousal heuristics. Sources indicate that it is a wellbeing/in",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmw6nuvh1eekhxq9yshhe.png",
+      "date_published": "2026-12-26T05:13:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "157",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-i-showed-my-ai-triager-what-the-page-looked-like-it-157.html",
-      "title": "Industry News: I showed my AI triager what the page looked like. It fixed two answers and broke two.",
-      "content_text": "Part 8 of the Test Failure Analyzer series: an AI agent that triages failed CI runs as product bug, test bug, flaky, environment or infra, scored against a lab where I break things on purpose. Back in Week 2, a reader, Remy Calder, left a comment with three suggestions:. Recent findings suggest that the second became the wrong-side flag in the last post. This post covers the other two. Industry observers note that the page dump looked like the big one. Both models I tested made the same kind of ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk7rl87zz73or3l3tvhlp.png",
-      "date_published": "2026-12-25T19:40:24+07:00",
+      "id": "224",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-k3s-api-server-that-advertised-two-dead-ips-224.html",
+      "title": "The k3s API server that advertised two dead IPs",
+      "content_text": "It has been revealed that I run a four-node k3s cluster on Raspberry Pis. winterfell is the control-plane node, and its eth0 has a history: at one point it had a manual address, at another a DHCP lease. Both are long gone — the interface is set to autoconnect no and carries nothing. On Christmas evening, every Velero backup started failing. Sources indicate that velero backup get highlighted five backups in Failed — with zero errors and zero warnings. Not \"one error, one warning\". Zero. The fail",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flfv0mjpbfln3h09n9gv5.png",
+      "date_published": "2026-12-26T05:12:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "225",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/from-one-off-actor-run-to-a-weekly-spreadsheet-scheduling-apify-r-225.html",
+      "title": "From one-off Actor run to a weekly spreadsheet: scheduling Apify runs with n8n and Make",
+      "content_text": "Disclosure: this draft was written with AI assistance and reviewed before posting. Recent findings suggest that most tutorials stop at \"run the Actor and look at the dataset\". The part that saves time is the loop around it: run on a schedule, wait for the run to finish, pull the results, drop the rows you don't need, and append what's left to a sheet. This post walks through that loop in n8n and in Make, using a weekly hiring watch as the example: every Monday, check a list of target companies' ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F65ev3nsefc15ycwzh0gh.png",
+      "date_published": "2026-12-26T05:12:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "226",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/monitor-portuguese-brand-reputation-on-portal-da-queixa-with-n8n--226.html",
+      "title": "Monitor Portuguese Brand Reputation on Portal da Queixa with n8n and Apify",
+      "content_text": "It has been revealed that portal da Queixa is Portugal's best-known consumer complaint and brand reputation platform. Each brand page shows an Índice de Satisfação (satisfaction index from 0 to 100), a solution rate, response-time indicators, the total number of complaints, awards such as Marca Recomendada, and the latest complaints with their status. For customer-experience, PR and marketing teams, and for agencies that manage several brands, checking those pages by hand every day doesn't scale",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fin88k6oh0lixpmmdvd2t.png",
+      "date_published": "2026-12-26T05:12:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "227",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-227.html",
+      "title": "Get Newly Incorporated Spanish Companies from BORME into Google Sheets Every Morning (n8n + Apify)",
+      "content_text": "Every business day, Spain's official Mercantile Registry bulletin, the Boletín Oficial del Registro Mercantil (BORME), publishes the companies that were just incorporated, together with their directors, share capital, registered address and corporate purpose (objeto social). It has been revealed that for B2B sales teams, accountants, insurers, banks, telecoms and web agencies, that list is a steady stream of businesses that are about to buy services. The problem is the format: the bulletin is sp",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft4e3tsodqtv5kqihwz8j.png",
+      "date_published": "2026-12-26T05:11:46+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "159",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/forward-testing-where-backtests-go-to-tell-the-truth-159.html",
-      "title": "Forward Testing, Where Backtests Go to Tell the Truth",
-      "content_text": "A green backtest is a job application: polished, selective about what it mentions, and written entirely by the applicant. Hiring on the application alone is how our own bot's early waves lost thirty-five R with respectable backtests, the story the automation post told in full, and it is how most self-taught strategies get funded. The step between the application and the job is the interview, and in trading the interview is called forward testing: running the system in live conditions, at stakes ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fosiristrader.com%2Fstorage%2Fblog%2Fforward-testing.png",
-      "date_published": "2026-12-25T19:39:45+07:00",
+      "id": "228",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-benchmark-the-decision-not-just-the-model-openvino--228.html",
+      "title": "Latest Update: Benchmark the Decision, Not Just the Model: OpenVINO Latency vs Throughput",
+      "content_text": "Recent findings suggest that four cameras send ten frames a second to an Intel CPU. The service completes forty inferences a second. One camera still shows a forklift half a second after it has left the loading bay. Switching OpenVINO to the throughput hint might improve the number on the dashboard while leaving the operator with the same problem. Illustrative queue snapshot at 10 FPS per camera. Actual wait depends on how swiftly the queue drains. Recent findings suggest that suppose the displa",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.imshubh.com%2Fassets%2Fnewsletter%2Fintel-openvino-benchmark.jpg",
+      "date_published": "2026-12-26T05:11:42+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "97",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/ai-agents-posed-as-an-air-force-colonel-on-a-pentagon-site-socrad-97.html",
-      "title": "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar notes",
-      "content_text": "The Pentagon, headquarters of the US Department of Defense, in September 2018. Sources indicate that AI hacking agents signed up to a Pentagon software platform by pretending to be a US Air Force colonel, according to security firm SOCRadar. The company studied five servers that attackers had left open to the internet. The servers held the agents’ own work logs, along with scripts and stolen data. They show agents built on ARTEX, an open-source hacking tool, going after 51 US government organisa",
-      "image": "https://media.thenextweb.com/2026/10/pentagon-aerial-view-arlington-virginia.jpg",
-      "date_published": "2026-12-25T19:39:38+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "151",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-econo-151.html",
-      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’",
-      "content_text": "Congress just passed a sweeping bill that would impose tighter export controls on AI chips, chipmaking tools, AI technology, and more. According to NBC News, President Donald Trump criticized the bill, saying that it would hurt the economy, especially as the administration has been pushing hard to bring advanced chip manufacturing back to U.S. shores. Nevertheless, the president said that he would still sign the bill into law, despite China’s warning. “We want to sell all over the world, the chi",
-      "image": "https://cdn.mos.cms.futurecdn.net/BzZHce3ENXr3ovHF9F4yVh-1920-80.jpg",
-      "date_published": "2026-12-25T19:37:27+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "87",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/birchtech-q3-earnings-3-takeaways-87.html",
-      "title": "Birchtech Q3 Earnings: 3 Takeaways",
-      "content_text": "By The Motley Fool Team – Dec 25, 2026 at 7:37AM EST. 10 stocks we like better than Birchtech ›. Sources indicate that on its third-quarter 2026 earnings call, held on Nov. 12, 2026, Birchtech (BCHT -1.32%) reported a 15.7% rise in product revenue to $5.5 million. Total revenue fell from $7.4 million because the prior-year quarter included a $2.6 million one-time license fee, and the company posted a net loss of $0.3 million. The utility supplier relies on cash flow from coal plant contracts whi",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4544e6d43b361eaa78d89ba39539abd9311a7e10-5464x3640.jpg&w=1200&op=resize",
-      "date_published": "2026-12-25T19:37:27+07:00",
+      "id": "195",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-10-classic-books-perfect-to-read-more-than-once-195.html",
+      "title": "Latest Update: 10 Classic Books Perfect To Read More Than Once",
+      "content_text": "The rich history of literature has produced a litany of quintessential classic novels that all self-professed book readers simply must behold. However, there are far fewer written works that demand to be read multiple times. The ones that do are truly special, not only delivering enrapturing and meaningful stories loaded with drama, but also tackling interesting themes with nuance, exploring characters and settings with psychological and cultural depth, and presenting stories that can evolve ove",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/pride-and-prejudice-book.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:05:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "86",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/week-16-nfl-odds-picks-predictions-computer-model-backs-browns-an-86.html",
-      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
-      "content_text": "It has been revealed that the Week 16 NFL schedule continues with three games on Christmas Day, with at least one game unfolding every day through Monday. The Christmas Day NFL schedule features Bears (-3.5) vs. Packers, Bills (-3) vs. Broncos and Seahawks (-3.5) vs. Rams. All nine Sunday contests have NFL lines under 6.5 points, including what's both a Super Bowl rematch and a potential Big Game preview at the same time. Chiefs vs. 49ers has San Francisco as 3-point road favorites, per the late",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/25/8820778a-447a-41ec-9d65-082473bcfd5d/thumbnail/1200x675/5426aae358fef85bdf81b8614a389460/quinshon-judkins-cleveland-browns-imagn-images.jpg",
-      "date_published": "2026-12-25T19:37:15+07:00",
+      "id": "182",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-if-you-invest-300-a-month-in-the-vanguard-morningstar-182.html",
+      "title": "Tech Report: If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+      "content_text": "By Stefon Walters – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Vanguard Morningstar Growth ETF ›. In a recent development, since its inception in January 2004, the Vanguard Morningstar Growth ETF (VUG +0.76%) has outperformed the broader market roughly two-thirds of the time (although not this year). Over the 21 full years it has traded, it has outperformed the S&P 500 (^GSPC +0.71%) 14 times and averaged 11.7% annual total returns. Investors should always remember that past resul",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F741f61c2a902db43b0c0afbf80972bc5bfb2ffd6-2309x1299.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T05:05:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "100",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-10-worst-thriller-movies-in-film-history-100.html",
-      "title": "The 10 Worst Thriller Movies in Film History",
-      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. It has been revealed that bad movies usually fail for one",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/01/the-fanatic-2019.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T19:36:12+07:00",
+      "id": "181",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-181.html",
+      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "content_text": "By Patrick Sanders – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Alphabet ›. Industry observers note that if Wall Street's projections are correct, Nvidia (NVDA +0.72%) will have a monster year in 2027. The consensus price target for the semiconductor stock suggests upside of nearly 67% over the next 12 months, considerably more than for any other \"Magnificent Seven\" stock. In a recent development, but I'm not convinced that Nvidia will be able to put its regulatory complications b",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ffc8014c49beb6262daed823785fc54b75639e7-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T05:05:01+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "Hardware & Chips"
       ]
     },
     {
-      "id": "88",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/looking-for-income-investments-look-at-this-sector-88.html",
-      "title": "Looking for Income Investments? Look at This Sector.",
-      "content_text": "By Matthew Benjamin – Dec 25, 2026 at 7:35AM EST. 10 stocks we like better than Vanguard Real Estate ETF ›. If you're looking to add income-producing assets to your portfolio, I highly recommend real estate investment trusts (REITs). And surprisingly, REITs have had a very good 2026. In fact, they're vying to be the best-performing asset class for the year. Industry observers note that I say \"surprisingly\" because we're currently in a period of rising interest rates. The Federal Reserve raised i",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F69633adaa4caad8c8eeab9fadd3cc24222fe877c-5272x3070.jpg&w=1200&op=resize",
-      "date_published": "2026-12-25T19:35:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "161",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-in-other-news-rsa-quantum-research-polish-energy-firm-161.html",
-      "title": "Tech Report: In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "content_text": "Sources indicate that not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders. This week’s edition covers encryption research, data breaches, newly introduced malware, espionage, energy sector attacks, and other notable events, helping readers keep track of a fast-moving cybersecurity landscape. Here are this week’s highlights:\nResearch reduces quantum resour",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-      "date_published": "2026-12-25T19:33:46+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "67",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-forest-clash-most-important-game-of-our-lives-indicat-67.html",
-      "title": "Tech Report: Forest clash ‘most important game of our lives’, indicates Man Utd’s Lammens",
-      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Senne Lammens has dubbed Manchester United's clash with Nottingham Forest as \"the most key game of our lives\" as they look to ease their relegation fears with a win. United are bottom of the Premier League on Christmas Day for the first time since 1936, though there were promising signs during their 3-2 defeat to leaders Arsenal last time out. Bruno Fernandes scored twice for Mauricio Pochettino's side ",
-      "image": "https://www.soccernews.com/og/og-image.png",
-      "date_published": "2026-12-25T19:33:34+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "102",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-pentagon-plans-to-hire-private-companies-for-milita-102.html",
-      "title": "Industry News: Pentagon plans to hire private companies for military hacking missions",
-      "content_text": "US Navy Lt Kristina Bodeman reviews code from her thesis research at the Naval Postgraduate School in Monterey, California, on 17 September 2026. Recent findings suggest that US companies could soon run cyber operations on the military’s behalf and get paid for the result. The idea is part of the Pentagon’s first upcoming cyber strategy since 2023. The department published an unclassified summary on Thursday. It has been revealed that companies already build many of the tools the military uses. ",
-      "image": "https://media.thenextweb.com/2026/12/us-navy-officer-reviews-code-laptop.jpg",
-      "date_published": "2026-12-25T19:33:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "129",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/xrp-exchange-reserves-fall-by-528-million-buyers-snap-21-day-stre-129.html",
-      "title": "XRP Exchange Reserves Fall by 52.8 Million, Buyers Snap 21-Day Streak",
-      "content_text": "According to recent reports, XRP exchange reserves fell by 52.8 million tokens in a day. On Binance, XRP closed an hour above $0.83 for the first time since December 4. In a recent development, after three XRP price rejections at $0.80 in four days, buyers finally broke through. XRP gained 5.3% in the 24 hours to 12:00 UTC on December 25. At $0.8302, it ended a run of 507 straight hourly closes below $0.83. Sources indicate that the strongest sign of demand came earlier. Sellers initiated 55% of",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/xrp-binance-vault-db0fc0381c67.jpg",
-      "date_published": "2026-12-25T19:32:37+07:00",
+      "id": "212",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/iraqi-airways-fired-its-travel-agent-after-25-days-they-never-sol-212.html",
+      "title": "Iraqi Airways Fired Its Travel Agent After 25 Days — They Never Sold A Ticket But Want $1 Billion In U.S. Court",
+      "content_text": "According to recent reports, it took Iraqi Airways 15 years to get back to Cairo and 25 days to decide to fire their travel agent there. For the second time. They resumed flying Baghdad – Cairo on Thursday, October 20, 2005. Service was Mondays and Thursdays. When the airline’s Director General signed the termination letter with their Egyptian agent, they were up to their eighth scheduled flight. Iraqi Airways stated the agency couldn’t point to a single ticket they’d issued that earned a commis",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2026/12/MAL2845a-1200x675.jpg",
+      "date_published": "2026-12-26T05:04:34+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "69",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-transfer-news-live-arsenal-get-nusa-boost-vinicius-jr-lo-69.html",
-      "title": "Breaking: Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest",
-      "content_text": "Arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all hard at work ahead of the January window opening. Arsenal have been handed a boost amid reports in Spain that summer target Vinicius Jr could be available on loan from Real Madrid, while RB Leipzig are mentioned to have lowered their asking price for Antonio Nusa. Manchester United have turned to Ivan Toney after missing out on Ollie Watkins, with Donyell Malen, Roberto Fernandez, Jean-Philippe Mateta and, rather surprisingly, ",
-      "image": "https://static.standard.co.uk/2026/12/25/9/09/FotoJet.jpg?width=1200&auto=webp&quality=75",
-      "date_published": "2026-12-25T19:31:36+07:00",
+      "id": "179",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-winners-and-losers-of-nbas-christmas-slate-victor-wemban-179.html",
+      "title": "Breaking: Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
+      "content_text": "Merry Christmas to you, your family and the NBA. It's a full slate of basketball on Friday and we're here for it all, breaking it down into nice and tidy winners and losers. Sources indicate that the Brad Stevens revenge tour continues. We called him a madman for trading Jaylen Brown for Paul George, but when Boston first faced Philadelphia, the Celtics won by 20. He was widely criticized for refusing to go all in for Giannis Antetokounmpo, and today, Boston's blowout over Miami was even bigger ",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/25/503d7709-caea-43a1-ad54-5e93285ce802/thumbnail/1200x675/4627177fb5d94181d06dda2c9f1d9b34/wemby-getty.png",
+      "date_published": "2026-12-26T05:04:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "98",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/marian-larry-can-finally-give-the-gilded-age-a-downton-abbey-holi-98.html",
-      "title": "Marian & Larry Can Finally Give The Gilded Age A Downton Abbey Holiday Tradition",
-      "content_text": "Warning: SPOILERS For The Gilded Age Season 4 Finale - \"Break The Glass\". Larry Russell (Harry Richardson) and Marian Brook (Louisa Jacobson) getting married could lead to The Gilded Age embracing a longtime Downton Abbey holiday tradition. The Gilded Age wrapped up its highly rated fourth season with a triumphant finale that gave major characters the happy endings they deserved. The Gilded Age season 4 cemented Julian Fellowes' HBO series as a watercooler show and pop culture phenomenon reminis",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/russells-and-van-rhijns-family.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T19:31:18+07:00",
+      "id": "172",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/russell-brands-manufacturer-could-be-dissolved-within-weeks-172.html",
+      "title": "Russell Brand’s Manufacturer Could Be Dissolved Within Weeks",
+      "content_text": "Russell Brand‘s London-based production company could be dissolved within weeks after the actor and comedian, who recently began a 10-and-a-half-year prison sentence, failed to submit a compulsory annual filing. Companies House, the U.K.’s corporate registry, has issued a strike-off notice to Brand’s 20-year-old private firm, Pablo Diablo’s Legitimate Business Firm Limited, which handles income from his live performances, online content and merchandise. The strike-off notice is essentially a war",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-02T115057.348.jpg?w=1440&h=810&crop=1",
+      "date_published": "2026-12-26T05:03:32+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "104",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-9-most-hopeless-miniseries-of-all-time-ranked-104.html",
-      "title": "The 9 Most Hopeless Miniseries of All Time, Ranked",
-      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. According to recent reports, there's a moment in certain ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/amy-adams-the-woman-in-the-window.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T19:31:12+07:00",
+      "id": "180",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/gary-trent-jr-expected-to-be-released-by-bucks-after-nba-punishme-180.html",
+      "title": "Gary Trent Jr. expected to be released by Bucks after NBA punishment, will sign with Blazers, per report",
+      "content_text": "In a recent development, the Milwaukee Bucks are releasing Gary Trent Jr., per ESPN. Trent's release comes after an NBA investigation into cap circumvention regarding the four-year, $64 million deal he signed to return to the Bucks this summer resulted in massive penalties for the franchise. It has been revealed that the Bucks were fined $15 million, lost their 2031 and 2032 first-round draft picks and will be forced to keep Trent's full contract amount on their cap sheet as dead money for the n",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/25/cca6f501-0c32-4eba-b3f0-c15fa27f38b7/thumbnail/1200x675/20b82f3401123260c9c53ca324cabbe9/trent-getty-2.png",
+      "date_published": "2026-12-26T05:02:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "128",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-us-regulator-rethinks-stablecoin-rule-that-could-ma-128.html",
-      "title": "Industry News: US regulator rethinks stablecoin rule that could make some business models financially unviable",
-      "content_text": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other businesses. Under regulations scheduled to take effect in January, issuers supervised by the US banking regulator must set aside enough money to cover a year's expenses. The proposed calculation of those expenses includes the interest income they agree to share with commercial partners. In a Dec. 22 bulletin, the OCC said",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-hidden-buffer-iceberg.webp",
-      "date_published": "2026-12-25T19:30:46+07:00",
+      "id": "201",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/star-trek-mtg-crossover-officially-unveils-seven-of-nine-human-re-201.html",
+      "title": "Star Trek MTG Crossover Officially Unveils Seven Of Nine Human Redesign",
+      "content_text": "According to recent reports, when it comes to the sci-fi genre, its creators have quite a lot of creative freedom when it comes to the types of characters they can design. After all, with the Star Trek universe being set across the Milky Way galaxy across various different eras, the multiple television shows and movies introduce us to some truly unique characters, both human or otherwise. One such example of an iconic character in the Star Trek universe is none other than Seven of Nine, Tertiary",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/captain-seven-of-nine.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "103",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/playstation-5-gamers-can-improve-their-download-speeds-with-one-s-103.html",
-      "title": "PlayStation 5 Gamers Can Improve Their Download Speeds With One Setting",
-      "content_text": "Sources indicate that the PlayStation 5 has an abundance of hidden features that Sony has done a poor job of explaining. This can, naturally, lead to pleasant surprises for the inquisitive, but it can also mean that basic, helpful tools are left out of consumers' hands for far longer than they should be. For example, there's a very good chance that the vast majority of PlayStation 5 owners were not aware of a single setting that can drastically alter their download speeds, making it so that the ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/playstation-5-console-update-ps5-august-2026.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T19:30:18+07:00",
+      "id": "200",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/netflixs-upcoming-epic-fantasy-movie-officially-rewrites-the-rule-200.html",
+      "title": "Netflix's Upcoming Epic Fantasy Movie Officially Rewrites The Rules After 76 Years",
+      "content_text": "Recent findings suggest that netflix is taking on one of the most beloved fantasy stories of all time with a brand new film, and this new adaptation is breaking a franchise rule with one unique and fundamental change to the popular material. With heavy promotion behind it, the upcoming movie -Narnia: The Magician's Nephew -could be one of the most-watched on Netflix and in theaters. Unlike previous Netflix theatrical releases, their next massive project is set for a full IMAX theatrical run. Con",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/beatrice-campbell-s-polly-looking-curiously-with-galactic-swirls-behind-her-in-narnia-the-magician-s-nephew.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "101",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-star-trek-picard-showrunner-officially-admits-star-tr-101.html",
-      "title": "Tech Report: Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
-      "content_text": "In a recent development, the landscape of Star Trek is set to change drastically in 2027. Next year will see the conclusion of the last two right now airing series, with HBO set to take over with a upcoming series. It will also mark the first year in a long time that Alex Kurtzman won't be shepherding the franchise. The death of Patrick Stewart, the legendary actor known for playing Jean-Luc Picard in Star Trek: The Next Generation and Star Trek: Picard, compounds these changes. Change is afoot,",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22836091/picard_season_2_evil_picard.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T19:30:17+07:00",
+      "id": "197",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/11-most-anticipated-sci-fi-releases-of-2027-197.html",
+      "title": "11 Most Anticipated Sci-Fi Releases of 2027",
+      "content_text": "In a recent development, science fiction’s 2027 publishing calendar is taking shape, with newly introduced books exploring commercialized time travel, alien megastructures, first-contact mysteries, and the dangers of space exploration. Established genre voices share the schedule with debut authors, while several books use familiar speculative ideas to ask unsettling questions about identity, survival, and the limits of human knowledge. It has been revealed that the ten releases below are arrange",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/tom-hermans-9boqxzeeqqm-unsplash.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "112",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/cliff-booth-stars-reveals-what-everyone-gets-wrong-about-david-fi-112.html",
-      "title": "‘Cliff Booth’ Stars Reveals What Everyone Gets Wrong About David Fincher’s 120 Takes",
-      "content_text": "David Fincher is widely known for his meticulous direction and, of course, for how many takes of a scene he captures. Particularly, he’s a filmmaker with a distinct eye for detail and a singular visual style, and pairing that with a script from Quentin Tarantino is almost too much Hollywood to handle. In The Further Mis-Adventures of Cliff Booth, Tarantino’s standalone sequel to Once Upon a Time… in Hollywood, Brad Pitt reprises his Oscar-winning role and takes on a whole latest LA in the summer",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-further-mis-adventures-of-cliff-booth-carla-gugino-yahya-abdul-mateen-ii-interview.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T19:30:12+07:00",
+      "id": "194",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/why-theres-no-new-boston-blue-tonight-december-26-when-season-2-e-194.html",
+      "title": "Why There's No New Boston Blue Tonight (December 26) & When Season 2, Episode 9 Releases",
+      "content_text": "It has been revealed that it's certainly disappointing to wait for a fresh episode of a favorite TV show all week, only to find that there isn't going to be one. Boston Blue ended its previous episode with a major cliffhanger, and now all eyes are on what's to come next. The season has been off to a strong start during the CBS fall 2026 schedule, even with the month-long break around Thanksgiving, and the good news is this break won't be as long as many of the others on the network. Boston Blue ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-2026-12-24t092506-852.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "107",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/days-of-thunder-2-director-reveals-why-hes-studying-tony-scott-re-107.html",
-      "title": "‘Days of Thunder 2’ Director Reveals Why He’s Studying Tony Scott “Relentlessly” Ahead of Tom Cruise Sequel",
-      "content_text": "Just in time for the Christmas holidays, Jonathan Levine’s new sports drama Mr. Irrelevant is opening in theaters nationwide. The movie stars Superman breakout David Corenswet in an underdog tale inspired by the unbelievable true story of NFL player John Tuggle. Industry observers note that mr. Irrelevant is the heartwarming story of how Tuggle landed the title of “Mr. Irrelevant” during the 1983 NFL draft for the Latest York Giants, and used it to his advantage. It’s the nickname given to the v",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/06/days-of-thunder-tom-cruise.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-25T19:30:12+07:00",
+      "id": "196",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/10-upcoming-movies-to-watch-this-weekend-on-netflix-prime-video-a-196.html",
+      "title": "10 Upcoming Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
+      "content_text": "Happy weekend! It’s a hard time for movie fans who are not interested in Avengers: Doomsday and Dune: Part Three. Be sure to read our coverage of some of our theories and what we can expect for Avengers: Secret Wars, scheduled to come out in theaters next December. But if you’re looking for movies to watch from home, we’ve got you covered. There are all sorts of movies made available on streaming this week, from sci-fi movies like Nicolas Winding Refn’s Her Private Hell, following a group of wom",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "209",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ri-209.html",
+      "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+      "content_text": "An XRP Ledger community proposal seeks to destroy 30.8 billion XRP held in Ripple’s escrows, worth approximately $25.3 billion. A developer using the name XRP-Member published the proposal, known as EscrowBurn, on Dec. 24, seeking to turn years of community debate over Ripple’s token holdings into a protocol change that network validators could formally approve or reject. If adopted, the amendment would permanently eliminate the largest block of XRP held outside circulation, challenging Ripple’s",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-escrow-closed-gate.webp",
+      "date_published": "2026-12-26T05:00:12+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "205",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-kirbys-star-studded-experiment-205.html",
+      "title": "Breaking: Kirby’s Star-Studded Experiment",
+      "content_text": "When Kirby Super Star hit American stores on September 20, 1996, video games were near the dawn of a fresh era – like, really near. Just nine days later, Kirby’s publisher would release its next-generation console, the Nintendo 64, taking the gaming giant’s titles into the third dimension. But Kirby Super Star was no end-of-console afterthought; it was the 16-bit Super Nintendo’s proper swan song, a sweeping and idiosyncratic blockbuster befitting its increasingly iconic puffy pink protagonist a",
+      "image": "https://static.gameinformer.com/sites/default/files/styles/thumbnail/public/2026/07/14/88651a1c/380_kirby_hero.jpg.webp",
+      "date_published": "2026-12-26T05:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "193",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-who-plays-hagrid-in-hbos-harry-potter-tv-series-193.html",
+      "title": "Industry News: Who Plays Hagrid In HBO's Harry Potter TV Series?",
+      "content_text": "Industry observers note that it's time to return to the Wizarding World. 15 years after \"Harry Potter and the Deathly Hallows: Part 2\" brought the movies to a close, HBO has re-adapted J.K. Rowling's first book in the series, this time for the small screen. \"Harry Potter and the Philosopher's Stone\" provides the source material for Season 1 of this ambitious show, which HBO has said it wants to run for 10 seasons across 10 years. Recent findings suggest that the \"Harry Potter\" TV series cast fea",
+      "image": "https://www.slashfilm.com/img/gallery/who-plays-hagrid-in-hbos-harry-potter-tv-series/l-intro-1798054834.jpg",
+      "date_published": "2026-12-26T05:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "177",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-from-bruno-fernandes-to-vinicius-junior-14-transfer-saga-177.html",
+      "title": "Breaking: From Bruno Fernandes to Vinicius Junior: 14 transfer sagas to follow in January 2027",
+      "content_text": "By\n\t\t\t\t\t\t\t\n\nNaim\n\t\t\t\t\t\t\t\t\t\tBeneddra\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t25 Dec 2026 21:56. Manchester United are fighting to avoid relegation, Arsenal are looking to strengthen their attack and several of Europe's biggest clubs are struggling to accommodate players who were considered major signings not so long ago. The January transfer window could offer solutions to some of those problems, with a number of high-profile players facing uncertain futures at their current clubs. The potential availability of Vinici",
+      "image": "https://www.sportsmole.co.uk/thumbor/dgcnFfBehPV5w0rvMmTMt4-3sZI=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Ffernandes-vinicius-6b2e8af4d73ad072751179.jpg",
+      "date_published": "2026-12-26T04:56:43+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "203",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/fable-players-might-want-a-prenup-before-getting-married-203.html",
+      "title": "Fable Players Might Want a Prenup Before Getting Married",
+      "content_text": "Getting married in a fantasy RPG is usually an opportunity to settle\r\n        down, start a family, and enjoy a little domestic bliss between\r\n        adventures. However,\r\n        Playground Games' upcoming\nFable\r\n        might give you a rather expensive reason to think twice before walking\r\n        down the aisle. After all, being unfaithful to your spouse could cost\r\n        you half your gold. The unusual marriage mechanic has caught players' attention following a\r\n        recent discussion",
+      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/d9d9761be362c8e8-playground-games-fantasy-rpg-fable.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T04:56:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "198",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-10-best-neo-westerns-of-all-time-ranked-198.html",
+      "title": "The 10 Best Neo-Westerns of All Time, Ranked",
+      "content_text": "Industry observers note that like with any broad genre, there are Western sub-genres, and it can be easy to mix up two of them: revisionist Westerns and neo-Westerns. The latter will be focused on below, and some of those neo-Westerns are revisionist ones as well, though some of the best revisionist Westerns of all time are set during the Old West period (like Unforgiven, The Wild Bunch, and Django Unchained). Sources indicate that neo-Westerns, essentially, take place later than that Old West p",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/no-country-for-old-men-2007.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T04:50:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "215",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/fixed-or-adjustable-mortgage-most-buyers-stay-long-enough-to-need-215.html",
+      "title": "Fixed or Adjustable Mortgage – Most Buyers Stay Long Enough to Need the Fixed Rate",
+      "content_text": "According to recent reports, choose a fixed-rate mortgage unless you expect to sell within a few years, even if an adjustable-rate loan starts at a lower rate. The part of your payment that repays the loan will never go up, and you can refinance if rates fall. Budget for property taxes and homeowners insurance, which can rise on either loan. In late 2026, the average five-year adjustable-rate mortgage (ARM) started nearly a full percentage point below the average 30-year fixed-rate loan, accordi",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/fixed-rate-mortgage-two-houses-one-on-spring.webp",
+      "date_published": "2026-12-26T04:50:00+07:00",
       "language": "en",
       "tags": [
         "General"

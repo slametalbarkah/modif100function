@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)</title>
+    <meta name="description" content="Short answer: treat tenant domain onboarding as a guarded state transition. Call dns.domain.add with the apex domain, validate zone_id, domain, state, and ">
+    <meta name="keywords" content="reliable, tenant, domain, onboarding, dkim, dmarc">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)">
+    <meta property="og:description" content="Short answer: treat tenant domain onboarding as a guarded state transition. Call dns.domain.add with the apex domain, validate zone_id, domain, state, and ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmq6h5zjmr80xece64fa9.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T05:16:24+07:00">
+    <meta name="pubdate" content="2026-12-26T05:13:59+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmq6h5zjmr80xece64fa9.png"], "datePublished": "2026-12-26T05:13:59+07:00", "dateModified": "2026-12-26T05:16:24+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)", "item": "https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates?", "acceptedAnswer": {"@type": "Answer", "text": "Short answer: treat tenant domain onboarding as a guarded state transition. Call dns.domain.add with the apex domain, validate zone_id, domain, state, and name_servers, then perform ownership and resolver checks in your backend before enabling SPF, DKIM, or DMARC."}}, {"@type": "Question", "name": "What are the key details about Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that that order is the useful design decision. A 2xx response means the request was accepted; it does not prove that the tenant controls the zone or that a resolver can see the records you intend to publish. In a fintech system, that difference is the line between “configured” and m"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)", "url": "https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T05:13:59+07:00">
+    <meta property="article:modified_time" content="2026-12-26T05:16:24+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="5 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)">
+    <meta name="twitter:description" content="Short answer: treat tenant domain onboarding as a guarded state transition. Call dns.domain.add with the apex domain, validate zone_id, domain, state, and ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmq6h5zjmr80xece64fa9.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmq6h5zjmr80xece64fa9.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="reliable, tenant, domain, onboarding, dkim, dmarc">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T05:13:59+07:00">26 Dec 2026, 05:13 (3 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 5 min read (1087 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)%20https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)&url=https://slametalbarkah.github.io/modif100function/artikel/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Short answer: treat tenant domain onboarding as a guarded state transition.</li><li style='margin-bottom:6px;'>Sources indicate that that order is the useful design decision.</li><li style='margin-bottom:6px;'>It has been revealed that I frame the workflow around drift: the gap between what the tenant approved and what DNS currently publishes.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-220" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-220" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-220" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmq6h5zjmr80xece64fa9.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-220">Short answer: treat tenant domain onboarding as a guarded state transition. Call dns.domain.add with the apex domain, validate zone_id, domain, state, and name_servers, then perform ownership and resolver checks in your backend before enabling SPF, DKIM, or DMARC.</p>
+<p>Sources indicate that that order is the useful design decision. A 2xx response means the request was accepted; it does not prove that the tenant controls the zone or that a resolver can see the records you intend to publish. In a fintech system, that difference is the line between “configured” and mail that can pass authentication checks.</p>
+<p>It has been revealed that I frame the workflow around drift: the gap between what the tenant approved and what DNS currently publishes. The implementation below keeps those facts separate, so an operator can tell whether the problem is authorization, a DNS mutation, or propagation.</p>
+<p>For this seam, Infrai is worth considering early: it puts the DNS operation and other backend capabilities behind one REST API, one key, and one bill. The public discovery surface needs no key and publishes the request and response schema, so a Python service can inspect the contract before it ships an adapter.</p>
+<p>Recent findings suggest that the onboarding record should carry an apex domain, a tenant identifier, the intended authentication records, and an explicit state. The state can move forward only when the returned domain matches the normalized input, a zone_id is present, and the backend has recorded an ownership result. Resolver observation is a later fact with its own timestamp.</p>
+<p>Those are invariants, not UI hints. They also make retries safe. If a worker receives the same job twice, it can compare the stored intent and outcome rather than blindly issuing another mutation.</p>
+<p>Sources indicate that there are two viable system shapes. A control-plane service can own tenant authorization, the DNS adapter, ownership verification, and mail readiness in one state machine. A split design can put DNS and mail behind separate adapters and let a workflow coordinator join their events. Both preserve the same invariants; they differ in where the seam is visible.</p>
+<p>It has been revealed that for a small team shipping Python agents and RAG features, I usually start with the control plane. It gives one place to run evaluation fixtures, inspect drift, and budget prompt or integration changes. The split shape earns its complexity when teams already operate independent DNS and mail platforms or need separate deployment ownership. Infrai's discovery manifest right now covers 295 routes across 20 modules, but the relevant benefit here is narrower: a plain HTTP adapter can use the same documented conventions without installing a vendor SDK, which reduces the number of moving parts in the onboarding worker.</p>
+<p>The call is intentionally small. The request schema requires domain and rejects unknown fields, so keep identifiers in their documented location. The backend supplies an idempotency key derived from the tenant and normalized domain, checks the status code, and validates the response envelope before it records progress.</p>
+<p id="sec-mid-220">Recent findings suggest that the code stops at the documented operation on purpose. After it returns, resolve the domain to the zone identifier, verify that the tenant is authorized to use that zone, and observe the published records through your resolver checks. Changing a record and seeing that change from a resolver are distinct events. Store both observations.</p>
+<p>The control-plane shape makes the drift loop explicit: desired record set, DNS outcome, ownership evidence, and resolver evidence are separate fields. A scheduled worker can re-check the last two without re-running the add operation. This is convenient for a notebook-to-prod path because the same fixtures can assert state transitions before an agent or dashboard is allowed to claim readiness.</p>
+<p>Industry observers note that its weakness is concentration. One provider becomes part of the trust boundary, and a shared outage can affect both provisioning and mail setup. Write that failure mode into the runbook; do not hide it behind a green onboarding screen.</p>
+<p>The split shape reduces that concentration but increases coordination. Route 53 with Amazon SES is a sensible AWS-first pairing. Cloudflare DNS with Resend suits a team already managing zones in Cloudflare. Azure DNS with SendGrid fits an organization standardized on Microsoft hosting and identity. These are real alternatives, and each has a specialist control plane with provider-specific policies. The trade-off is separate credentials, invoices, and event glue for carrying tenant authorization and DKIM rotation state between systems.</p>
+<p>Infrai is a deliberate fit when a tenant platform wants DNS and other backend capabilities behind one key and one bill while retaining authorization and verification in its own service. The supporting development benefit is that its public discovery surface exposes request and response schemas plus runnable examples, which keeps a Python adapter small and inspectable. The single surface does not remove the need for ownership evidence or resolver checks.</p>
+<p>In a recent development, choose a specialist pairing instead when a compliance program, an existing provider investment, or an independent DNS/mail failure domain matters more than a unified control plane. That boundary is healthy engineering judgment, not a rejection of either architecture.</p>
+<p>Keep the intended SPF, DKIM, and DMARC records in versioned configuration. On every onboarding or rotation, compare that intent with the records observed in the tenant zone. Alert on drift and show the operator the field that diverged; do not silently overwrite a tenant's DNS.</p>
+<p>Industry observers note that the handoff checklist fits in prose: normalize and authorize the apex domain, call the add operation with a replay-safe key, validate all four documented response fields, resolve and verify the returned zone, then run resolver observations. In practice, I keep four timestamps beside the tenant record: intent accepted, DNS outcome received, ownership evidence recorded, and resolver evidence observed. That small ledger matters when a DKIM selector is rotated while an onboarding worker is being retried, because an operator can see which stage is stale instead of guessing from a single green flag.</p><p>Only after those checks pass should the mail service mark the domain ready. If a check fails, preserve the DNS outcome and retry the observation step rather than repeating the mutation. The next run should compare the same apex domain and expected record set, so a corrected resolver result advances the state without creating a second DNS object.</p>
+<p id="sec-end-220">If your backend already owns tenant onboarding and needs one seam for this DNS step, try Infrai for the add operation while keeping authorization, ownership, and resolver evidence in your service. The dns.domain.add API contract is the right starting point.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="nodejs-upgrade-dns-records-during-tenant-domain-onboarding-platfo-47.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Node.js Upgrade DNS Records During Tenant Domain Onboarding Platform over Customer Zones</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/xerxescross2735/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-ownership-gates-88j" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-26T05:13:59+07:00">26 Dec 2026, 05:13 (3 mins ago)</time>. <a href="https://dev.to/xerxescross2735/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-ownership-gates-88j" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-219.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #219. Prompt cache efficiency: why your AI requests must read</a></div>
+        <div><a href="three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-pyt-221.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #221. Three Ways to Get &quot;Below Normal&quot; Wrong: Arctic Ice Data &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="nodejs-upgrade-dns-records-during-tenant-domain-onboarding-platfo-47.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #47. Node.js Upgrade DNS Records During Tenant Domain Onboarding Platform over Customer Zones
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-increase-output-resolution-for-customer-facing-ai-featur-218.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #218. Breaking: Increase Output Resolution for Customer-Facing AI Features: Verified Inputs</a></li><li style="margin-bottom:5px;"><a href="prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-219.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #219. Prompt cache efficiency: why your AI requests must read to save</a></li><li style="margin-bottom:5px;"><a href="reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-own-220.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #220. Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)</a></li><li style="margin-bottom:5px;"><a href="three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-pyt-221.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #221. Three Ways to Get &quot;Below Normal&quot; Wrong: Arctic Ice Data in Plain Python</a></li><li style="margin-bottom:5px;"><a href="industry-news-showdev-building-a-zero-server-exif-stripper-e2ee-n-222.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #222. Industry News: Showdev: Building a Zero-Server EXIF Stripper, E2EE Notes, and No-SIM P2P Chat (NOdP2P)</a></li><li style="margin-bottom:5px;"><a href="pulsepilot-adaptive-a-live-breathing-pacer-driven-by-the-presage--223.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #223. PulsePilot Adaptive — a live breathing pacer driven by the Presage SmartSpectra SDK</a></li><li style="margin-bottom:5px;"><a href="the-k3s-api-server-that-advertised-two-dead-ips-224.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #224. The k3s API server that advertised two dead IPs</a></li><li style="margin-bottom:5px;"><a href="from-one-off-actor-run-to-a-weekly-spreadsheet-scheduling-apify-r-225.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #225. From one-off Actor run to a weekly spreadsheet: scheduling Apify runs with n8n and Make</a></li><li style="margin-bottom:5px;"><a href="monitor-portuguese-brand-reputation-on-portal-da-queixa-with-n8n--226.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #226. Monitor Portuguese Brand Reputation on Portal da Queixa with n8n and Apify</a></li><li style="margin-bottom:5px;"><a href="get-newly-incorporated-spanish-companies-from-borme-into-google-s-227.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #227. Get Newly Incorporated Spanish Companies from BORME into Google Sheets Every Morning (n8n + Apify)</a></li><li style="margin-bottom:5px;"><a href="latest-update-benchmark-the-decision-not-just-the-model-openvino--228.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #228. Latest Update: Benchmark the Decision, Not Just the Model: OpenVINO Latency vs Throughput</a></li><li style="margin-bottom:5px;"><a href="latest-update-10-classic-books-perfect-to-read-more-than-once-195.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #195. Latest Update: 10 Classic Books Perfect To Read More Than Once</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

@@ -5,9 +5,44 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:45:20 +0700</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 19:45:20 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:18:03 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 05:18:03 +0700</pubDate>
     
+            <item>
+                <title>Breaking: Increase Output Resolution for Customer-Facing AI Features: Verified Inputs</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-increase-output-resolution-for-customer-facing-ai-featur-218.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/breaking-increase-output-resolution-for-customer-facing-ai-featur-218.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:14:32 +0700</pubDate>
+                <description>Short answer: treat resolution as a backend recovery workflow. Validate the source image and model modality before calling an upscaler, send the documented image field to POST /v1/ai/image/upscale, retry 429 responses with bounded exponential backoff and the same idempotency key,...</description>
+            </item>
+            <item>
+                <title>Prompt cache efficiency: why your AI requests must read to save</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-219.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-219.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:14:08 +0700</pubDate>
+                <description>You are likely losing ninety percent of your prompt caching value right now because you’re focused on the write, not the read. A prompt cache is not a permanent storage bucket; it is a fleeting, high-speed window that only provides value when a subsequent request actively consume...</description>
+            </item>
+            <item>
+                <title>Get Newly Incorporated Spanish Companies from BORME into Google Sheets Every Morning (n8n + Apify)</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-227.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-227.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:11:46 +0700</pubDate>
+                <description>Every business day, Spain's official Mercantile Registry bulletin, the Boletín Oficial del Registro Mercantil (BORME), publishes the companies that were just incorporated, together with their directors, share capital, registered address and corporate purpose (objeto social). It h...</description>
+            </item>
+            <item>
+                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--202.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--202.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
+                <description>In a recent development, as we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming services ri...</description>
+            </item>
+            <item>
+                <title>Pope Leo XIV Again Warns of AI in Christmas Day Message</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/pope-leo-xiv-again-warns-of-ai-in-christmas-day-message-190.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/pope-leo-xiv-again-warns-of-ai-in-christmas-day-message-190.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:19:39 +0700</pubDate>
+                <description>Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff’s Christmas Day message. The pope previously used his first encyclical, “Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence,” to examine the dangers of ...</description>
+            </item>
             <item>
                 <title>Breaking: Why Is My Website Not Showing Up on Google? 7 Checks to Fix It</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-why-is-my-website-not-showing-up-on-google-7-checks-to-f-146.html</link>
@@ -77,13 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-your-ai-coach-just-got-real-building-an-autonomous--44.html</guid>
                 <pubDate>Fri, 25 Dec 2026 07:19:00 +0700</pubDate>
                 <description>We are currently living in the era of "quantified self," yet most of us are drowning in data without any actionable insights. You track your HRV (Heart Rate Variability), your sleep stages, and your steps, but does your environment actually adapt to that data? Probably not. In th...</description>
-            </item>
-            <item>
-                <title>3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-an-13.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-an-13.html</guid>
-                <pubDate>Fri, 25 Dec 2026 07:15:02 +0700</pubDate>
-                <description>By Reuben Gregg Brewer – Dec 24, 2026 at 7:15PM EST. 10 stocks we like better than Nextpower ›. Artificial intelligence (AI) uses incredible amounts of electricity. That's causing material strain on the U.S. power grid, to the point where consumers and politicians are pushing bac...</description>
             </item>
 </channel>
 </rss>
