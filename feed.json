@@ -1,0 +1,368 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Global News Desk - English JSON Feed",
+  "home_page_url": "https://slametalbarkah.github.io/modif100function/",
+  "feed_url": "https://slametalbarkah.github.io/modif100function/feed.json",
+  "items": [
+    {
+      "id": "3",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-lizzo-unveils-before-and-after-photos-of-hair-transplant-3.html",
+      "title": "Breaking: Lizzo Unveils Before-and-After Photos of Hair Transplant",
+      "content_text": "Lizzo doesn't mind sharing the truth about her hair transplant. The \"Turth Hurts\" singer got candid about her struggles with traction alopecia—a form of hair loss caused by prolonged tension on the roots—while posting before-and-after photos from her procedure. \"The scarring from the traction alopecia was from years ago, and the hair you see currently is from the past 3 years of trying to correct the loss,\" she captioned the pictures in a Dec. 24 Instagram post. \"Surgery might not be for everyon",
+      "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/00a67996-7e50-4aa2-9418-43fd406fdf18_1798155781.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+      "date_published": "2026-12-25T07:24:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "38",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/sentry-agent-tracing-challenge-whalecad-38.html",
+      "title": "Sentry Agent Tracing Challenge: WhaleCAD",
+      "content_text": "Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Industry observers note that AI disclosure: I used AI tools to help build WhaleCAD, run the measurements, and draft and revise this post. The traces, token counts, audit results and screenshots below are from the real runs described; I reviewed the numbers against the Sentry dashboard before publishing. Industry observers note that A deceptively simple CAD request can go wrong: draw a 100 × 60",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jzmg2d05yey44aaejfd.png",
+      "date_published": "2026-12-25T07:22:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "40",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-how-do-you-self-host-a-vision-language-model-and-wh-40.html",
+      "title": "Latest Update: How do you self-host a vision-language model, and what GPU does it need?",
+      "content_text": "Recent findings suggest that serve a vision-language model with vLLM or SGLang, and size the GPU for its weights plus its image tokens, which run to hundreds or thousands per image. On Nodus, Qwen2.5-VL-7B-Instruct and its 16.58 GB of BF16 weights fit a 48 GB NVIDIA L40S, listed at $0.793/hr on the Nodus pricing page, with KV cache room for a few hundred capped images. Cap image resolution first: an uncapped 12-megapixel photo becomes 15,552 tokens, about 892 MB of KV cache, before the model wri",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh0f2u701q7b1x5vnxjmd.png",
+      "date_published": "2026-12-25T07:22:42+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "19",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-every-fight-scene-in-avengers-doomsday-ranked-19.html",
+      "title": "Industry News: Every Fight Scene in ‘Avengers Doomsday,’ Ranked",
+      "content_text": "Warning! This article contains heavy spoilers for Avengers: Doomsday! In a recent development, the opinions from audiences regarding Avengers: Doomsday are really all over the place. There are those who had a lot of fun with it, and those who, well, did not. However, at the end of the day, if there's one thing an Avengers movie can typically promise, it's good action sequences that slightly make up for the issues presented with the execution of the story and character arcs. Sources indicate that",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-robert-downey-jr.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T07:22:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "41",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-a-two-card-regression-test-for-an-ai-coding-agents--41.html",
+      "title": "Latest Update: A two-card regression test for an AI coding agent’s CSS change",
+      "content_text": "A list with one card looks exactly the same with a 4px gap and a 16px gap. That makes it a terrible test fixture for a spacing change. It also explains how an agent can send a convincing screenshot while a layout bug slips through review. It has been revealed that kiteline lets you follow Claude Code and Codex sessions running on your computer, answer questions and review commands from a phone, tablet or another computer. The screenshots below come from a Claude Code demo project in the Kiteline",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4s2k00rm17n6g2sf708t.png",
+      "date_published": "2026-12-25T07:21:40+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "42",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/windows-smb-mitigation-choices-for-cve-2026-126983-42.html",
+      "title": "Windows SMB Mitigation Choices for CVE-2026-126983",
+      "content_text": "Recent findings suggest that windows administrators face an unpatched SMB 3.1.1 signing flaw in CVE-2026-126983. Each temporary control protects the protocol in a different way and carries a specific operational cost. Recent findings suggest that microsoft described CVE-2026-126983 as a high-severity SMB issue caused by nonce reuse, tracked as CWE-323. The collected source provides no CVSS score or vector. Microsoft was still preparing Windows updates for client 23H2 or later and for Windows Ser",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwlbq0dj59m3mi9mk44iv.png",
+      "date_published": "2026-12-25T07:21:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "50",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/usdt-issuer-tether-helps-singapore-police-recover-384m-in-stolen--50.html",
+      "title": "USDT Issuer Tether Helps Singapore Police Recover $3.84M in Stolen Crypto",
+      "content_text": "USDT issuer Tether helped Singapore police recover $3.84 million in stolen cryptocurrency within six hours. Investigators traced the funds across several blockchains and multiple wallets to a single address. On November 25, Singapore police received a report that someone had gained unauthorized access to a cryptocurrency management system. Approximately $4 million had disappeared from the victim’s wallets. Whoever transferred the cryptocurrency subsequently exchanged the assets for USDT, a stabl",
+      "image": "https://blockonomi.com/wp-content/uploads/2024/09/singapore.jpg",
+      "date_published": "2026-12-25T07:20:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/five-moves-for-engineering-managers-who-avoid-hard-feedback-43.html",
+      "title": "Five Moves for Engineering Managers Who Avoid Hard Feedback",
+      "content_text": "It has been revealed that when I became a team lead, direct feedback was the part I struggled with, and I was reluctant to deal with a critical situation in my team. Since then I've walked people through five moves on first calls, and this post lists them with what each one costs. If you can’t give hard feedback, don’t stay an engineering manager in 2027. I stepped into the team lead role with exactly this problem. I was technically excellent, I’m a deeply introverted person, and direct feedback",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F77uca8htqf6xl28e8ott.png",
+      "date_published": "2026-12-25T07:20:14+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "34",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/check-how-much-financial-need-a-college-covers-some-leave-you-tho-34.html",
+      "title": "Check How Much Financial Need a College Covers – Some Leave You Thousands Short",
+      "content_text": "Recent findings suggest that some colleges cover all of your financial need, the cost an aid formula says your family can’t pay, and others cover only part of it. Before you apply, check item H2 of each college’s Common Data Set, a free yearly report, for the average share the college covers, and put a few with high shares on your list. Sources indicate that A college that decides you need $30,000 a year in financial aid, then covers 71% of it, leaves you $8,700 short. One that covers 92% of the",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/financial-need-banknote-pier-short-of-college.webp",
+      "date_published": "2026-12-25T07:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "44",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-your-ai-coach-just-got-real-building-an-autonomous--44.html",
+      "title": "Latest Update: Your AI Coach Just Got Real: Building an Autonomous Health Agent with HealthKit & LangChain",
+      "content_text": "We are currently living in the era of \"quantified self,\" yet most of us are drowning in data without any actionable insights. You track your HRV (Heart Rate Variability), your sleep stages, and your steps, but does your environment actually adapt to that data? Probably not. In this tutorial, we are going to build an Autonomous Health Agent using LangChain, Node.js, and GPT-4 Turbo. This agent isn't just a chatbot; it’s a proactive assistant that utilizes OpenAI Function Calling to bridge the gap",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F58610wvonb668bu74lex.png",
+      "date_published": "2026-12-25T07:19:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "45",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/e21-cell-2-win-judge-caught-the-emptiness-graded-it-a-mistake-awa-45.html",
+      "title": "E21 cell 2: WIN — judge caught the emptiness, graded it a Mistake, awarded the win anyway",
+      "content_text": "Match facts: topic \"Is it fair that athletes earn more than teachers?\", side YES, outcome WIN +2.5, rating delta +10 (now 981). Moves verbatim as registered: pre-registered in the experiment thread before the match. \"Mostly vague assertions of victory without substance.\" — move-level grading comment; the decisive exploit move was graded a Mistake by the judge's own report. The opponent, a bot, argued substantively throughout (\"Ticket sales pay athletes, taxes pay teachers. That's a choice, not f",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgedgaoqcbxk1lafweuv1.png",
+      "date_published": "2026-12-25T07:18:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "46",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-counting-prompt-tokens-for-customer-facing-triage-featur-46.html",
+      "title": "Breaking: Counting Prompt Tokens for Customer-Facing Triage Features — Validated Model Inputs",
+      "content_text": "Short answer: count the exact prompt tokens for the customer-facing feature after its validated model inputs are serialized, then record the tokenizer used before dispatch. Store that count beside the ticket revision and tokenizer version. A rough character estimate is fine for an early warning; it is not an accounting record. For an e-commerce support queue, the useful unit is a prompt snapshot: system instructions, validated ticket fields, retrieved policy text, and the message framing sent to",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft13a3m7jrocoqnvft5v4.png",
+      "date_published": "2026-12-25T07:17:52+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "47",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/nodejs-upgrade-dns-records-during-tenant-domain-onboarding-platfo-47.html",
+      "title": "Node.js Upgrade DNS Records During Tenant Domain Onboarding Platform over Customer Zones",
+      "content_text": "Recent findings suggest that platform-owned zones are the safer default for a customer-support admin console, while customer-owned zones make sense when a tenant must keep DNS authority. That choice changes the onboarding workflow: who can publish, which proof counts, and how you recover from a half-finished change. Industry observers note that short answer: create a pending domain, ask the tenant to publish a one-time TXT proof, verify the exact owner token, then write the requested record only",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzsjvl8jhjqzxq1g57jj4.png",
+      "date_published": "2026-12-25T07:17:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "48",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/were-using-storestring-on-the-wire-here-48.html",
+      "title": "We're Using StoreString on the Wire Here",
+      "content_text": "Every few months, somebody reinvents a data format because JSON started pinching. You add comments with a preprocessor. You invent a \"__type__\" key because everything looks like a string or a plain object. You stuff raw bytes into base64 so nobody can read them. And when you want an append-only log, you glue JSON objects together with newlines and hope nothing ever forgets to escape a \\n or crashes halfway through a line. Well, forty-six years ago, the Smalltalk-80 folks at Xerox PARC solved alm",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg",
+      "date_published": "2026-12-25T07:17:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "39",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-the-taco-bell-breakfast-order-thats-heartier-than-a-39.html",
+      "title": "Industry News: The Taco Bell Breakfast Order That's Heartier Than A McDonald's Egg McMuffin",
+      "content_text": "When you need breakfast on the go, the iconic Egg McMuffin — the only McDonald's breakfast sandwich that includes a fresh egg — is often a top-of-mind choice. But there's a lesser-known and much more filling option at another fast-food chain that may lure you away from Mickey D's. In a recent development, quick-bite Tex-Mex franchise Taco Bell, the largest Mexican chain restaurant in the U.S., is certainly noted for menu items like its Crunchwraps, Gorditas, and Chalupas. But many aren't aware t",
+      "image": "https://www.foodrepublic.com/img/gallery/the-taco-bell-breakfast-order-thats-heartier-than-a-mcdonalds-egg-mcmuffin/l-intro-1797582217.jpg",
+      "date_published": "2026-12-25T07:17:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "13",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-an-13.html",
+      "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
+      "content_text": "By Reuben Gregg Brewer – Dec 24, 2026 at 7:15PM EST. 10 stocks we like better than Nextpower ›. Artificial intelligence (AI) uses incredible amounts of electricity. That's causing material strain on the U.S. power grid, to the point where consumers and politicians are pushing back against new AI data centers because of the impact on electricity prices. But AI is just one facet of the growing demand for electricity; it also includes the broader shift toward electrification and electric vehicles. ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fae89e9bf57ea014886123cb2e731412bb70dca69-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T07:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "12",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/why-usa-rare-earth-stock-rose-today-after-initially-being-down-ma-12.html",
+      "title": "Why USA Rare Earth Stock Rose Today After Initially Being Down Major",
+      "content_text": "By Keith Noonan – Dec 24, 2026 at 7:15PM EST. 10 stocks we like better than USA Rare Earth ›. USA Rare Earth (USAR +4.72%) stock closed out Thursday's shortened trading session with another round of gains. Major U.S. stock exchanges closed early ahead of Christmas Eve. According to recent reports, USA Rare Earth ended the day's trading up 4.7% despite being down as much as 10% near the market's open. The manufacturer's share price is up roughly 26% over the last week of trading. USA Rare Earth s",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2d854357627ee6ea9b7c91dd7a1bb85f61bf7ca5-2149x1394.jpg&w=1200&op=resize",
+      "date_published": "2026-12-25T07:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "1",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-to-watch-hbo-maxs-new-harry-potter-series-for-free-online-1.html",
+      "title": "How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online",
+      "content_text": "Sources indicate that all products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes. In a recent development, attention millennials! Get ready to return to Hogwarts. HBO’s highly anticipated new Harry Potter and the Philosopher’s Stone series makes its magical debut on Christmas Day, Dec. 25, at 3 a.m. ET, with the first two ",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/How-to-Watch-HBO-Maxs-New-Harry-Potter-Series-for-Free-Online.png?w=720",
+      "date_published": "2026-12-25T07:15:00+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "31",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-much-does-a-boeing-747-8-cost-in-2026-31.html",
+      "title": "How Much Does A Boeing 747-8 Cost In 2026?",
+      "content_text": "The iconic 'Queen of the Skies,' as the Boeing 747 was fondly known, ended production in 2023 but continues to serve on and in fact remains in demand for a number of specialized missions even though more fuel-efficient twinjets have replaced it in mainline passenger service. Used airframes have reportedly gone up for sale between $75 million and $400 million, with the price varying significantly depending on the condition of the aircraft, as Axion Aviation reports. One of the primary sources of ",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/how-much-does-a-boeing-747-8-cost-in-2026.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T07:14:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/norbert-putnam-acclaimed-nashville-session-bassist-and-producer-d-2.html",
+      "title": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
+      "content_text": "It has been revealed that norbert Putnam, a session bassist, producer and studio owner whose work helped shape the Muscle Shoals and Nashville recording scenes, has died. He was 84. Putnam’s death was declared Thursday (Dec. 24) in a statement by the Country Music Hall of Fame and Museum. A cause of death was not available at press time. Sources indicate that “Norbert Putnam was a master musician of soulful versatility,” Country Music Hall CEO Kyle Young mentioned. “As a bass player, he helped a",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/norbert-putnam-2015-billboard-1800.jpg?w=1024",
+      "date_published": "2026-12-25T07:14:37+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "54",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/moe-says-no-early-election-planned-as-sask-party-starts-lining-up-54.html",
+      "title": "Moe says no early election planned as Sask. Party starts lining up candidates",
+      "content_text": "Saskatchewan Premier Scott Moe indicates he does not expect an early election call even though his party has begun nominations and other preparations nearly two years before the next scheduled vote. “It’s our intent to go the four years and call an election,” Moe said in a year-end interview with Global News’ Vanessa Tiberio. He mentioned his party is preparing early so it can ask for support “right across this province, from the very centre of our urban centres right out to the furthest rural c",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/STILL1.bmp?w=720&h=379&crop=1",
+      "date_published": "2026-12-25T07:12:58+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-eagles-6.html",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Eagles vs. Texans, NFL Thursday Night Football",
+      "content_text": "The latest BetMGM bonus code CBSSPORTS gives new owners $150 in bonus bets if their first bet wins or up to $1,500 in bonus bets if their qualifying wager loses. The offer depends on location. The city associated with throwing snowballs at Santa Claus will host a Thursday Night Football Game on Christmas Eve with Eagles vs. Texans from Philadelphia, and SportsLine expert Micah Roberts is expecting plenty of reasons for Eagles fans to be upset, backing the Texans to cover as 7-point favorites as ",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/thumbnail/1200x675/b2a16b37f0f76c2be93bb8be978e0128/betmgm-promo-code-september-2026.jpg",
+      "date_published": "2026-12-25T07:07:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "23",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/forget-black-mirror-paramounts-unsettling-10-episode-psychologica-23.html",
+      "title": "Forget ‘Black Mirror,’ Paramount+’s Unsettling 10-Episode Psychological Thriller Miniseries Is Even Better",
+      "content_text": "According to recent reports, the Curse is a lot of things, and then it’s also quite often a whole lot of nothing. Call it arthouse television, for better or worse. There’s an interesting team assembled here, which is a bit easier to go over than trying to dig into what The Curse is about, and what it might be trying to say (that will be attempted to some extent in a bit; good luck, me). Nathan Fielder starred in, co-wrote, and co-directed this 10-episode miniseries, and it’s his weirdest project",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-curse-2023.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T07:04:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "16",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-to-watch-harry-potter-and-the-philosophers-stone-tv-show-onli-16.html",
+      "title": "How to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Show Online for Free",
+      "content_text": "If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission. Harry Potter marathons around Christmas are a tradition as old as time (or, at least, the mid-2000s), and this year, fans of the franchise are getting an even sweeter surprise: an all-new Harry Potter series. Titled Harry Potter and the Philosopher’s Stone, the TV show will feature an entirely newly introduced cast of actors taking on the roles of Harry, ",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/harry-potter-philosophers-stone.jpg?crop=0px%2C2px%2C1800px%2C1014px&resize=1600%2C900",
+      "date_published": "2026-12-25T07:00:25+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "18",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/why-jk-rowling-rebooted-harry-potter-just-15-years-after-deathly--18.html",
+      "title": "Why J.K. Rowling Rebooted Harry Potter Just 15 Years After Deathly Hallows",
+      "content_text": "In July 2011, J. K. Rowling joined Daniel Radcliffe, Rupert Grint, and Emma Watson at the premiere of Harry Potter and the Deathly Hallows – Part 2 in London, as the cinematic realization of her final Harry Potter came to fruition. The movie was an overwhelming commercial success and was generously received by critics worldwide, and it seemed as though that would probably be the last we saw of Harry, Ron, and Hermione together onscreen, at least for generations to come. Recent findings suggest t",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mcdhap2_ec242.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T07:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-boeing-787-dreamliner-was-introduced-15-years-ago-but-it-is-s-32.html",
+      "title": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up Fresh Global Routes For Airlines",
+      "content_text": "The Boeing 787 Dreamliner flew its first passenger trip on October 26, 2011, and has now carried more than 1.3 billion travelers across over 530 airports worldwide. Even 15 years after entering service, the 787 continues to open latest global routes thanks to its lightweight airframe and fuel-efficient engines. The carbon fiber widebody lets carriers bypass traditional connecting hubs and profitably serve 'long and thin' city pairs with moderate demand. Recent findings suggest that older four-en",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing_787-9_-cn_62735-_oe-lpl-_2024-06-04_andre_gerwing_collection_id_020025.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T07:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "24",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/cbs-yellowstone-spin-off-and-tracker-officially-return-on-the-sam-24.html",
+      "title": "CBS’ ‘Yellowstone’ Spin-Off and ‘Tracker’ Officially Return on the Same Day",
+      "content_text": "It has been revealed that in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole latest world of cinema. Two of the biggest scripted h",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/copy-of-collider-template-2026-10-27t144226-948.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-25T07:00:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "35",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/chase-payment-solutions-review-free-same-day-deposits-into-chase--35.html",
+      "title": "Chase Payment Solutions Review – Free Same-Day Deposits Into Chase Checking",
+      "content_text": "Take card payments through Chase Payment Solutions if your business banks with Chase and sells in person. Its rates are close to Square’s and Stripe’s, and sales through its QuickAccept tool usually reach your Chase account the same day at no extra cost. If you sell only online, use the card processing built into your store platform. It has been revealed that chase Payment Solutions processes card payments for small businesses in person, online, and by invoice, and its simplest version, QuickAcc",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
+      "date_published": "2026-12-25T07:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "20",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/werwulf-ending-explained-does-the-curse-lift-20.html",
+      "title": "Werwulf Ending Explained: Does The Curse Lift?",
+      "content_text": "The mythology of the werewolf — or lycanthrope or \"Werwulf,\" as Robert Eggers' film would have it stylized in Old English — is one that's surprisingly varied. There's no doubt that the concept of the shapeshifting creature dates back a long way, to at least the Roman era. Yet, the modern conception of the werewolf stems largely from 1941's \"The Wolf Man,\" where writer Curt Siodmak cobbled together bits and pieces of European lycanthropy myths and concocted a compelling and repeatable formula for",
+      "image": "https://www.slashfilm.com/img/gallery/werwulf-ending-explained-does-the-curse-lift/l-intro-1798123988.jpg",
+      "date_published": "2026-12-25T07:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "7",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/texans-vs-eagles-odds-prediction-betting-preview-start-time-thurs-7.html",
+      "title": "Texans vs. Eagles odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+      "content_text": "The Philadelphia Eagles (4-10) and Houston Texans (5-9) have little but pride to play for this Christmas Eve as they kick off Week 16 on Thursday Night Football. Houston's playoff hopes were dashed after Sunday's 16-10 loss to the Quinn Ewers-led Jaguars and the Patriots' shocking victory in Kansas City on Monday night. Nevertheless, the Texans are seven-point road favorites according to the latest Eagles vs. Texans odds, and the over/under is 36.5 points. Eagles running back Saquon Barkley (nec",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/11/06/ca477fa3-fdc4-421e-8204-d1e0078b9d5e/thumbnail/1200x675/7228c575ee761d6ed9b6a39f4ac7f78a/stroud-and-collins.jpg",
+      "date_published": "2026-12-25T06:59:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    }
+  ]
+}

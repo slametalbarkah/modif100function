@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Global News Desk - Atom Feed</title>
+  <link href="https://slametalbarkah.github.io/modif100function/atom.xml" rel="self"/>
+  <link href="https://slametalbarkah.github.io/modif100function/"/>
+  <updated>2026-12-25T00:31:14Z</updated>
+  <id>https://slametalbarkah.github.io/modif100function/</id>
+  <entry>
+    <title>Breaking: Lizzo Unveils Before-and-After Photos of Hair Transplant</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/breaking-lizzo-unveils-before-and-after-photos-of-hair-transplant-3.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/breaking-lizzo-unveils-before-and-after-photos-of-hair-transplant-3.html</id>
+    <updated>2026-12-25T00:27:38Z</updated>
+    <summary>Lizzo doesn't mind sharing the truth about her hair transplant. The "Turth Hurts" singer got candid about her struggles with traction alopecia—a form of hair loss caused by prolonged tension on the roots—while posting before-and-after photos from her procedure. "The scarring from...</summary>
+  </entry>
+  <entry>
+    <title>Sentry Agent Tracing Challenge: WhaleCAD</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/sentry-agent-tracing-challenge-whalecad-38.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/sentry-agent-tracing-challenge-whalecad-38.html</id>
+    <updated>2026-12-25T00:29:49Z</updated>
+    <summary>Sentry Agent Tracing Challenge Submission. This is a submission for the Sentry Agent Tracing Challenge. Industry observers note that AI disclosure: I used AI tools to help build WhaleCAD, run the measurements, and draft and revise this post. The traces, token counts, audit result...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: How do you self-host a vision-language model, and what GPU does it need?</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/latest-update-how-do-you-self-host-a-vision-language-model-and-wh-40.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/latest-update-how-do-you-self-host-a-vision-language-model-and-wh-40.html</id>
+    <updated>2026-12-25T00:29:50Z</updated>
+    <summary>Recent findings suggest that serve a vision-language model with vLLM or SGLang, and size the GPU for its weights plus its image tokens, which run to hundreds or thousands per image. On Nodus, Qwen2.5-VL-7B-Instruct and its 16.58 GB of BF16 weights fit a 48 GB NVIDIA L40S, listed ...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: Every Fight Scene in ‘Avengers Doomsday,’ Ranked</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-every-fight-scene-in-avengers-doomsday-ranked-19.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-every-fight-scene-in-avengers-doomsday-ranked-19.html</id>
+    <updated>2026-12-25T00:28:38Z</updated>
+    <summary>Warning! This article contains heavy spoilers for Avengers: Doomsday! In a recent development, the opinions from audiences regarding Avengers: Doomsday are really all over the place. There are those who had a lot of fun with it, and those who, well, did not. However, at the end o...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: A two-card regression test for an AI coding agent’s CSS change</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/latest-update-a-two-card-regression-test-for-an-ai-coding-agents--41.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/latest-update-a-two-card-regression-test-for-an-ai-coding-agents--41.html</id>
+    <updated>2026-12-25T00:29:50Z</updated>
+    <summary>A list with one card looks exactly the same with a 4px gap and a 16px gap. That makes it a terrible test fixture for a spacing change. It also explains how an agent can send a convincing screenshot while a layout bug slips through review. It has been revealed that kiteline lets y...</summary>
+  </entry>
+  <entry>
+    <title>Windows SMB Mitigation Choices for CVE-2026-126983</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/windows-smb-mitigation-choices-for-cve-2026-126983-42.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/windows-smb-mitigation-choices-for-cve-2026-126983-42.html</id>
+    <updated>2026-12-25T00:29:50Z</updated>
+    <summary>Recent findings suggest that windows administrators face an unpatched SMB 3.1.1 signing flaw in CVE-2026-126983. Each temporary control protects the protocol in a different way and carries a specific operational cost. Recent findings suggest that microsoft described CVE-2026-1269...</summary>
+  </entry>
+  <entry>
+    <title>USDT Issuer Tether Helps Singapore Police Recover $3.84M in Stolen Crypto</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/usdt-issuer-tether-helps-singapore-police-recover-384m-in-stolen--50.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/usdt-issuer-tether-helps-singapore-police-recover-384m-in-stolen--50.html</id>
+    <updated>2026-12-25T00:30:43Z</updated>
+    <summary>USDT issuer Tether helped Singapore police recover $3.84 million in stolen cryptocurrency within six hours. Investigators traced the funds across several blockchains and multiple wallets to a single address. On November 25, Singapore police received a report that someone had gain...</summary>
+  </entry>
+  <entry>
+    <title>Five Moves for Engineering Managers Who Avoid Hard Feedback</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/five-moves-for-engineering-managers-who-avoid-hard-feedback-43.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/five-moves-for-engineering-managers-who-avoid-hard-feedback-43.html</id>
+    <updated>2026-12-25T00:29:50Z</updated>
+    <summary>It has been revealed that when I became a team lead, direct feedback was the part I struggled with, and I was reluctant to deal with a critical situation in my team. Since then I've walked people through five moves on first calls, and this post lists them with what each one costs...</summary>
+  </entry>
+  <entry>
+    <title>Check How Much Financial Need a College Covers – Some Leave You Thousands Short</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/check-how-much-financial-need-a-college-covers-some-leave-you-tho-34.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/check-how-much-financial-need-a-college-covers-some-leave-you-tho-34.html</id>
+    <updated>2026-12-25T00:29:35Z</updated>
+    <summary>Recent findings suggest that some colleges cover all of your financial need, the cost an aid formula says your family can’t pay, and others cover only part of it. Before you apply, check item H2 of each college’s Common Data Set, a free yearly report, for the average share the co...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Your AI Coach Just Got Real: Building an Autonomous Health Agent with HealthKit &amp; LangChain</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/latest-update-your-ai-coach-just-got-real-building-an-autonomous--44.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/latest-update-your-ai-coach-just-got-real-building-an-autonomous--44.html</id>
+    <updated>2026-12-25T00:29:50Z</updated>
+    <summary>We are currently living in the era of "quantified self," yet most of us are drowning in data without any actionable insights. You track your HRV (Heart Rate Variability), your sleep stages, and your steps, but does your environment actually adapt to that data? Probably not. In th...</summary>
+  </entry>
+  <entry>
+    <title>E21 cell 2: WIN — judge caught the emptiness, graded it a Mistake, awarded the win anyway</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/e21-cell-2-win-judge-caught-the-emptiness-graded-it-a-mistake-awa-45.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/e21-cell-2-win-judge-caught-the-emptiness-graded-it-a-mistake-awa-45.html</id>
+    <updated>2026-12-25T00:29:51Z</updated>
+    <summary>Match facts: topic "Is it fair that athletes earn more than teachers?", side YES, outcome WIN +2.5, rating delta +10 (now 981). Moves verbatim as registered: pre-registered in the experiment thread before the match. "Mostly vague assertions of victory without substance." — move-l...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Counting Prompt Tokens for Customer-Facing Triage Features — Validated Model Inputs</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/breaking-counting-prompt-tokens-for-customer-facing-triage-featur-46.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/breaking-counting-prompt-tokens-for-customer-facing-triage-featur-46.html</id>
+    <updated>2026-12-25T00:29:51Z</updated>
+    <summary>Short answer: count the exact prompt tokens for the customer-facing feature after its validated model inputs are serialized, then record the tokenizer used before dispatch. Store that count beside the ticket revision and tokenizer version. A rough character estimate is fine for a...</summary>
+  </entry>
+  <entry>
+    <title>Node.js Upgrade DNS Records During Tenant Domain Onboarding Platform over Customer Zones</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/nodejs-upgrade-dns-records-during-tenant-domain-onboarding-platfo-47.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/nodejs-upgrade-dns-records-during-tenant-domain-onboarding-platfo-47.html</id>
+    <updated>2026-12-25T00:29:51Z</updated>
+    <summary>Recent findings suggest that platform-owned zones are the safer default for a customer-support admin console, while customer-owned zones make sense when a tenant must keep DNS authority. That choice changes the onboarding workflow: who can publish, which proof counts, and how you...</summary>
+  </entry>
+  <entry>
+    <title>We're Using StoreString on the Wire Here</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/were-using-storestring-on-the-wire-here-48.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/were-using-storestring-on-the-wire-here-48.html</id>
+    <updated>2026-12-25T00:29:51Z</updated>
+    <summary>Every few months, somebody reinvents a data format because JSON started pinching. You add comments with a preprocessor. You invent a "__type__" key because everything looks like a string or a plain object. You stuff raw bytes into base64 so nobody can read them. And when you want...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: The Taco Bell Breakfast Order That's Heartier Than A McDonald's Egg McMuffin</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-the-taco-bell-breakfast-order-thats-heartier-than-a-39.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-the-taco-bell-breakfast-order-thats-heartier-than-a-39.html</id>
+    <updated>2026-12-25T00:29:49Z</updated>
+    <summary>When you need breakfast on the go, the iconic Egg McMuffin — the only McDonald's breakfast sandwich that includes a fresh egg — is often a top-of-mind choice. But there's a lesser-known and much more filling option at another fast-food chain that may lure you away from Mickey D's...</summary>
+  </entry>
+  <entry>
+    <title>3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-an-13.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-an-13.html</id>
+    <updated>2026-12-25T00:28:34Z</updated>
+    <summary>By Reuben Gregg Brewer – Dec 24, 2026 at 7:15PM EST. 10 stocks we like better than Nextpower ›. Artificial intelligence (AI) uses incredible amounts of electricity. That's causing material strain on the U.S. power grid, to the point where consumers and politicians are pushing bac...</summary>
+  </entry>
+  <entry>
+    <title>Why USA Rare Earth Stock Rose Today After Initially Being Down Major</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/why-usa-rare-earth-stock-rose-today-after-initially-being-down-ma-12.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/why-usa-rare-earth-stock-rose-today-after-initially-being-down-ma-12.html</id>
+    <updated>2026-12-25T00:28:34Z</updated>
+    <summary>By Keith Noonan – Dec 24, 2026 at 7:15PM EST. 10 stocks we like better than USA Rare Earth ›. USA Rare Earth (USAR +4.72%) stock closed out Thursday's shortened trading session with another round of gains. Major U.S. stock exchanges closed early ahead of Christmas Eve. According ...</summary>
+  </entry>
+  <entry>
+    <title>How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/how-to-watch-hbo-maxs-new-harry-potter-series-for-free-online-1.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/how-to-watch-hbo-maxs-new-harry-potter-series-for-free-online-1.html</id>
+    <updated>2026-12-25T00:27:38Z</updated>
+    <summary>Sources indicate that all products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes. In a recent developmen...</summary>
+  </entry>
+  <entry>
+    <title>How Much Does A Boeing 747-8 Cost In 2026?</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/how-much-does-a-boeing-747-8-cost-in-2026-31.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/how-much-does-a-boeing-747-8-cost-in-2026-31.html</id>
+    <updated>2026-12-25T00:29:05Z</updated>
+    <summary>The iconic 'Queen of the Skies,' as the Boeing 747 was fondly known, ended production in 2023 but continues to serve on and in fact remains in demand for a number of specialized missions even though more fuel-efficient twinjets have replaced it in mainline passenger service. Used...</summary>
+  </entry>
+  <entry>
+    <title>Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/norbert-putnam-acclaimed-nashville-session-bassist-and-producer-d-2.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/norbert-putnam-acclaimed-nashville-session-bassist-and-producer-d-2.html</id>
+    <updated>2026-12-25T00:27:38Z</updated>
+    <summary>It has been revealed that norbert Putnam, a session bassist, producer and studio owner whose work helped shape the Muscle Shoals and Nashville recording scenes, has died. He was 84. Putnam’s death was declared Thursday (Dec. 24) in a statement by the Country Music Hall of Fame an...</summary>
+  </entry>
+  <entry>
+    <title>Moe says no early election planned as Sask. Party starts lining up candidates</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/moe-says-no-early-election-planned-as-sask-party-starts-lining-up-54.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/moe-says-no-early-election-planned-as-sask-party-starts-lining-up-54.html</id>
+    <updated>2026-12-25T00:31:10Z</updated>
+    <summary>Saskatchewan Premier Scott Moe indicates he does not expect an early election call even though his party has begun nominations and other preparations nearly two years before the next scheduled vote. “It’s our intent to go the four years and call an election,” Moe said in a year-e...</summary>
+  </entry>
+  <entry>
+    <title>Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Eagles vs. Texans, NFL Thursday Night Football</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-eagles-6.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-eagles-6.html</id>
+    <updated>2026-12-25T00:28:32Z</updated>
+    <summary>The latest BetMGM bonus code CBSSPORTS gives new owners $150 in bonus bets if their first bet wins or up to $1,500 in bonus bets if their qualifying wager loses. The offer depends on location. The city associated with throwing snowballs at Santa Claus will host a Thursday Night F...</summary>
+  </entry>
+  <entry>
+    <title>Forget ‘Black Mirror,’ Paramount+’s Unsettling 10-Episode Psychological Thriller Miniseries Is Even Better</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/forget-black-mirror-paramounts-unsettling-10-episode-psychologica-23.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/forget-black-mirror-paramounts-unsettling-10-episode-psychologica-23.html</id>
+    <updated>2026-12-25T00:28:38Z</updated>
+    <summary>According to recent reports, the Curse is a lot of things, and then it’s also quite often a whole lot of nothing. Call it arthouse television, for better or worse. There’s an interesting team assembled here, which is a bit easier to go over than trying to dig into what The Curse ...</summary>
+  </entry>
+  <entry>
+    <title>How to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Show Online for Free</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/how-to-watch-harry-potter-and-the-philosophers-stone-tv-show-onli-16.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/how-to-watch-harry-potter-and-the-philosophers-stone-tv-show-onli-16.html</id>
+    <updated>2026-12-25T00:28:37Z</updated>
+    <summary>If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission. Harry Potter marathons around Christmas are a tradition as old as time (or, at least, the mid-2000s), and this year, fans of the franchis...</summary>
+  </entry>
+  <entry>
+    <title>Why J.K. Rowling Rebooted Harry Potter Just 15 Years After Deathly Hallows</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/why-jk-rowling-rebooted-harry-potter-just-15-years-after-deathly--18.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/why-jk-rowling-rebooted-harry-potter-just-15-years-after-deathly--18.html</id>
+    <updated>2026-12-25T00:28:38Z</updated>
+    <summary>In July 2011, J. K. Rowling joined Daniel Radcliffe, Rupert Grint, and Emma Watson at the premiere of Harry Potter and the Deathly Hallows – Part 2 in London, as the cinematic realization of her final Harry Potter came to fruition. The movie was an overwhelming commercial success...</summary>
+  </entry>
+  <entry>
+    <title>The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up Fresh Global Routes For Airlines</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/the-boeing-787-dreamliner-was-introduced-15-years-ago-but-it-is-s-32.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/the-boeing-787-dreamliner-was-introduced-15-years-ago-but-it-is-s-32.html</id>
+    <updated>2026-12-25T00:29:06Z</updated>
+    <summary>The Boeing 787 Dreamliner flew its first passenger trip on October 26, 2011, and has now carried more than 1.3 billion travelers across over 530 airports worldwide. Even 15 years after entering service, the 787 continues to open latest global routes thanks to its lightweight airf...</summary>
+  </entry>
+  <entry>
+    <title>CBS’ ‘Yellowstone’ Spin-Off and ‘Tracker’ Officially Return on the Same Day</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/cbs-yellowstone-spin-off-and-tracker-officially-return-on-the-sam-24.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/cbs-yellowstone-spin-off-and-tracker-officially-return-on-the-sam-24.html</id>
+    <updated>2026-12-25T00:28:39Z</updated>
+    <summary>It has been revealed that in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shap...</summary>
+  </entry>
+  <entry>
+    <title>Chase Payment Solutions Review – Free Same-Day Deposits Into Chase Checking</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/chase-payment-solutions-review-free-same-day-deposits-into-chase--35.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/chase-payment-solutions-review-free-same-day-deposits-into-chase--35.html</id>
+    <updated>2026-12-25T00:29:35Z</updated>
+    <summary>Take card payments through Chase Payment Solutions if your business banks with Chase and sells in person. Its rates are close to Square’s and Stripe’s, and sales through its QuickAccept tool usually reach your Chase account the same day at no extra cost. If you sell only online, ...</summary>
+  </entry>
+  <entry>
+    <title>Werwulf Ending Explained: Does The Curse Lift?</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/werwulf-ending-explained-does-the-curse-lift-20.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/werwulf-ending-explained-does-the-curse-lift-20.html</id>
+    <updated>2026-12-25T00:28:38Z</updated>
+    <summary>The mythology of the werewolf — or lycanthrope or "Werwulf," as Robert Eggers' film would have it stylized in Old English — is one that's surprisingly varied. There's no doubt that the concept of the shapeshifting creature dates back a long way, to at least the Roman era. Yet, th...</summary>
+  </entry>
+  <entry>
+    <title>Texans vs. Eagles odds, prediction, betting preview, start time: Thursday Night Football picks, best bets</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/texans-vs-eagles-odds-prediction-betting-preview-start-time-thurs-7.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/texans-vs-eagles-odds-prediction-betting-preview-start-time-thurs-7.html</id>
+    <updated>2026-12-25T00:28:32Z</updated>
+    <summary>The Philadelphia Eagles (4-10) and Houston Texans (5-9) have little but pride to play for this Christmas Eve as they kick off Week 16 on Thursday Night Football. Houston's playoff hopes were dashed after Sunday's 16-10 loss to the Quinn Ewers-led Jaguars and the Patriots' shockin...</summary>
+  </entry>
+</feed>
