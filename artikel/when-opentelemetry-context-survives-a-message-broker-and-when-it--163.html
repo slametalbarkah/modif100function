@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>When OpenTelemetry context survives a message broker, and when it doesn’t</title>
+    <meta name="description" content="Posted on December 25, 2026 by Joe Horsnell, Signadot. CNCF projects highlighted in this post. It has been revealed that A request comes in over HTTP, a se">
+    <meta name="keywords" content="opentelemetry, context, survives, message, broker, doesn">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="When OpenTelemetry context survives a message broker, and when it doesn’t">
+    <meta property="og:description" content="Posted on December 25, 2026 by Joe Horsnell, Signadot. CNCF projects highlighted in this post. It has been revealed that A request comes in over HTTP, a se">
+    <meta property="og:image" content="https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-19.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-25T19:44:40+07:00">
+    <meta name="pubdate" content="2026-12-25T19:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "When OpenTelemetry context survives a message broker, and when it doesn’t", "image": ["https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-19.jpg"], "datePublished": "2026-12-25T19:00:00+07:00", "dateModified": "2026-12-25T19:44:40+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "When OpenTelemetry context survives a message broker, and when it doesn’t", "item": "https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding When OpenTelemetry context survives a message broker, and when it doesn’t?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different trace, and the baggage that said which tenant the request belonged to has"}}, {"@type": "Question", "name": "What are the key details about When OpenTelemetry context survives a message broker, and when it doesn’t?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that context propagation is how information about a request travels through a distributed system, alongside the request itself. Distributed tracing depends on it, and so does anything that reads W3C baggage, for example to route a request or to work out which tenant it belongs t"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "When OpenTelemetry context survives a message broker, and when it doesn’t", "url": "https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-25T19:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-25T19:44:40+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="11 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="When OpenTelemetry context survives a message broker, and when it doesn’t">
+    <meta name="twitter:description" content="Posted on December 25, 2026 by Joe Horsnell, Signadot. CNCF projects highlighted in this post. It has been revealed that A request comes in over HTTP, a se">
+    <meta name="twitter:image" content="https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-19.jpg">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-19.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="When OpenTelemetry context survives a message broker, and when it doesn’t">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="opentelemetry, context, survives, message, broker, doesn">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>When OpenTelemetry context survives a message broker, and when it doesn’t</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>When OpenTelemetry context survives a message broker, and wh</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Cncf</strong> &bull; 📅 <time datetime="2026-12-25T19:00:00+07:00">25 Dec 2026, 19:00 (45 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 11 min read (2152 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=When OpenTelemetry context survives a message broker, and when it doesn’t%20https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=When OpenTelemetry context survives a message broker, and when it doesn’t&url=https://slametalbarkah.github.io/modif100function/artikel/when-opentelemetry-context-survives-a-message-broker-and-when-it--163.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Posted on December 25, 2026
+		by Joe Horsnell, Signadot.</li><li style='margin-bottom:6px;'>It has been revealed that A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up.</li><li style='margin-bottom:6px;'>It has been revealed that context propagation is how information about a request travels through a distributed system, alongside the request itself.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-163" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-163" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-163" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="When OpenTelemetry context survives a message broker, and when it doesn’t" loading="lazy" src="https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-19.jpg" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-163">Posted on December 25, 2026
+		by Joe Horsnell, Signadot.</p>
+<p>CNCF projects highlighted in this post.</p>
+<p>It has been revealed that A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different trace, and the baggage that said which tenant the request belonged to has gone.</p>
+<p>It has been revealed that context propagation is how information about a request travels through a distributed system, alongside the request itself. Distributed tracing depends on it, and so does anything that reads W3C baggage, for example to route a request or to work out which tenant it belongs to.</p>
+<p>Recent findings suggest that for synchronous calls over HTTP and gRPC, OpenTelemetry generally takes care of this for you. In our experience it’s the asynchronous hops, through a message broker like Kafka or RabbitMQ, where things go wrong, and they tend to go wrong quietly.</p>
+<p>Sources indicate that we run into this regularly at Signadot. Our environments use context propagation to route each request to the right version of a service, and most of the teams we work with have Kafka or another message broker somewhere along the way. While helping them work out where context was getting lost, we found it wasn’t always clear what to expect from a particular language, client library and broker, and we couldn’t find a single place to check.</p>
+<p>So we built an open source test harness to find out, and ran it against nine OpenTelemetry setups across eight languages. This post covers what we found for Kafka and RabbitMQ, why it happens and what you can do about it.</p>
+<p>According to recent reports, in summary, publishing works nearly everywhere: eight of the nine setups write the trace context and baggage into both Kafka and RabbitMQ messages. Consuming is where it gets lost. In five of the nine, a request that arrives as a message loses its trace, its baggage or both, on at least one of the two brokers. Only Java and Node.js passed everything with no code changes. Go and Rust also passed, but only where we wired up the propagation by hand.</p>
+<p>Recent findings suggest that for context to make it across a broker, three things have to happen. First, the producer has to write the current context into the message, as Kafka record headers or AMQP message headers. Then the consumer has to read those headers back out when it receives the message. Finally, and this is the part that gets missed, that context has to be made the current context for the code that handles the message, so that whatever the handler calls next carries it onwards.</p>
+<p>Extracting the headers isn’t enough. The context also has to be current when the handler runs.</p>
+<p>Recent findings suggest that the W3C Trace Context and Baggage specs are written in terms of HTTP headers. OpenTelemetry uses the same header names inside messages, but what happens on the consuming side is largely left to each instrumentation library.</p>
+<p>In a recent development, for each language we wrote a deliberately naive relay application. It receives a message over one protocol and, from inside the handler or consumer callback, sends a newly introduced one over another. It never touches the headers itself, so anything that turns up downstream was carried by the instrumentation. An uninstrumented test driver sends in known traceparent, tracestate and baggage values, and an uninstrumented sink records every header that comes out. Kafka (3.9.1) and RabbitMQ (3.13) are real brokers running in containers.</p>
+<p>Recent findings suggest that three outcomes matter for this post: a pass, where the value arrived intact, a fail, where it didn’t arrive at all, and a new trace, where a traceparent did arrive but with a different trace ID. That last one is the most misleading, because everything looks fine in a tracing UI.</p>
+<p>Sources indicate that we attached OpenTelemetry in the way the docs describe for each language, with OTEL_PROPAGATORS=tracecontext,baggage. The exceptions are the hand-wired Go and Rust setups, where the application calls the propagator API itself, so a pass there only shows that the API works when you do the wiring.</p>
+<p>The results are from 14 December 2026. Each relay makes its outbound call directly from the handler, so if your service hands work off to a thread pool or a background job, you can lose the context even where we show a pass.</p>
+<p>According to recent reports, in the table below, “publish” means a request that comes in over HTTP or gRPC and results in a message being published. “Consume” means a message being consumed, followed by any outbound call.</p>
+<p>Industry observers note that A few of these need a caveat. Ruby’s publish results are for requests that come in over HTTP. Its gRPC server isn’t instrumented, so anything that starts from gRPC begins a fresh trace. And PHP’s Kafka consume result is for an outbound HTTP call, which is the only outbound client its instrumentation covers. PHP’s RabbitMQ consume result also depends on the outbound call: HTTP starts a new trace, and the other three protocols carry no trace context at all. Its publish results are for HTTP only, as there’s no gRPC server in the PHP test application.</p>
+<p>It has been revealed that wherever a latest trace is started, the tracestate entry we sent is lost as well. These results are from run-2026-12-14.2, and the raw headers behind every one are published with the run.</p>
+<p>There are two reasons behind nearly all of the failures above, and in most cases the instrumentation is doing what it was designed to do.</p>
+<p>Industry observers note that the first is that OpenTelemetry’s messaging semantic conventions recommend span links, rather than a parent-child relationship, as the default way to connect a producer to its consumers. That makes sense for a batch of messages, which has many producers and so no single correct parent. For a single message, the conventions also allow the producer’s context to be the parent. But a link on its own doesn’t make the producer’s context current and doesn’t carry baggage, so unless the instrumentation also activates that context, the next outbound call starts a newly introduced trace.</p>
+<p>The second is the shape of the client library’s API. If the library calls your code via a callback, the instrumentation can extract the context, make it current and then call your handler. If your code fetches the next message itself, that call has returned before your handler runs, so the instrumentation has to leave the right context active afterwards. That’s harder, but PHP’s Kafka instrumentation does it. A callback is no guarantee either: Ruby’s bunny instrumentation has one and still keeps the producer only as a link.</p>
+<p id="sec-mid-163">Python is a nice illustration of this, because it does both. The pika instrumentation (RabbitMQ) wraps the callback and attaches the context, and it passes every test. The confluent-kafka instrumentation wraps poll() and makes its own consumer span current, with the producer only as a link, so every hop that starts from Kafka begins a upcoming trace without the baggage. That’s the same language and the same SDK, with the result decided entirely by the client library.</p>
+<p>It has been revealed that both Python instrumentations make a context current. Only pika’s is the producer’s.</p>
+<p>None of this is unique to OpenTelemetry: asynchronous messaging is hard for any tracing tool, because each one has to decide how to carry context from a message into the code that handles it.</p>
+<p>Recent findings suggest that rabbitMQ via pika works. The confluent-kafka (2.16.2) behaviour described above was first reported back in February 2023 (python-contrib #1674), and on a similar issue with aiokafka, a maintainer’s advice was to attach the context yourself (#3465).</p>
+<p>Recent findings suggest that for Kafka (Confluent.Kafka 2.16.0), the auto-instrumentation has deliberately not used the producer as the parent of the consumer span since version 1.7.0, in line with the semantic conventions (dotnet-instrumentation #3434), so this one is by design. To continue the trace, extract from the record headers with Propagators.DefaultTextMapPropagator, set Baggage.Current, and start your processing activity with the extracted parent. Register your ActivitySource name in OTEL_DOTNET_AUTO_TRACES_ADDITIONAL_SOURCES, or the processing activity won’t be picked up.</p>
+<p>RabbitMQ (RabbitMQ.Client 7.3.0) is a bit different, because the propagation is done by the client library itself rather than by OpenTelemetry. It picks up the trace ID and trace state but not the baggage, so the trace continues and the baggage is dropped. There’s an open issue for that (dotnet-instrumentation #3662). Until that is fixed, extract the baggage from the message headers yourself and set Baggage.Current.</p>
+<p>Kafka via rdkafka works. With bunny (3.6.0), the parent of the consumer span is a local receive span, and the producer is only kept as a link. There’s been an glitch open for this since June 2023 (ruby-contrib #526). To fix it, call OpenTelemetry.propagation.extract on the delivery headers and wrap the consumer block in OpenTelemetry::Context.with_current.</p>
+<p>Industry observers note that consuming from Kafka works. Publishing to Kafka only injects the headers if you call producev() with its optional $headers argument, even if that’s just an empty array, which is an easy one to miss. There’s no instrumentation at all for php-amqplib, so nothing is propagated for RabbitMQ in either direction. You’ll need to inject on publish and extract on consume by hand, using the propagator API.</p>
+<p>Publishing works without any source changes, because the producer call takes a context.Context. Consuming doesn’t yet, because the consume loop is your own code running with a background context. There’s an upstream proposal to cover message processing at compile time, starting with at least one Kafka client (go-compile-contrib #74). Until that lands, extract from the message headers in your consume loop with otel.GetTextMapPropagator() and pass the resulting context to your outbound calls.</p>
+<p>Industry observers note that A pass is only a pass for the versions we tested. For example, a Node.js application using amqplib 2.x got no RabbitMQ propagation at all (and no warning) until auto-instrumentations-node 0.78.0 widened its supported version range in July 2026 (js-contrib PR #3573).</p>
+<p>You can’t rely on your traces to tell you whether this is working, because a tracing backend can only show you the context that made it through. The only way to know for sure is to look at the headers.</p>
+<p>For a single consumer, you can do this by hand. Publish a message to the topic or queue that your service consumes, with traceparent and baggage headers set to values you know:.</p>
+<p>Run it without instrumentation, so the headers arrive exactly as written, and swap in your own topic and message body. Then point the outbound call that your handler makes at something that logs the request headers it receives. If you see the same trace ID (with a newly introduced span ID), the trace was continued. If the trace ID is different, a new trace was started. And if there’s no baggage header, the baggage was lost, which can happen even when the trace was continued.</p>
+<p>According to recent reports, the test harness does the same thing automatically, for all 16 combinations of protocol. You’ll need Docker (with Compose) and Go 1.26 or later:.</p>
+<p>Each run records the headers that were sent, the headers that arrived and the outcome for each one. You can pin your own library versions in the relay application to try out an upgrade before you roll it out, then compare the two runs to see whether any hop has changed.</p>
+<p>Industry observers note that the fix is essentially the same in every language. You extract the context from the message headers yourself, and make it current before your handler runs. For Python with confluent-kafka, a small wrapper does the job:.</p>
+<p>Industry observers note that any outbound calls made from inside handler will now continue the producer’s trace and carry its baggage. The sections above cover the fixes for the other languages.</p>
+<p>You probably don’t want to do this everywhere. For consumers that process messages in batches, links are still the better way to model the trace. Activate the context per message where something downstream depends on it, eg routing or tenancy decisions based on baggage.</p>
+<p>If you’re affected by one of these gaps, it’s also worth adding your use case to the relevant upstream glitch (linked above).</p>
+<p>Whether your context makes it through a message broker comes down to the client library and the version of the instrumentation, more than the language or OpenTelemetry itself. Consuming is the part to test, and where it doesn’t work, the fix is usually only a few lines of your own code. We re-run the tests automatically as new versions are released, so these results will change (hopefully for the better).</p>
+<p id="sec-end-163">In a recent development, full results and the open-source harness, maintained by Signadot, are at contextpropagation.io. Corrections and contributions are welcome.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-how-to-read-an-iso-8583-message-by-hand-mti-bitmap-fi-155.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: How to read an ISO 8583 message by hand: MTI, bitmap, fields</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Cncf</strong> on <time datetime="2026-12-25T19:00:00+07:00">25 Dec 2026, 19:00 (45 mins ago)</time>. <a href="https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="the-long-fight-for-ukraine-169.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #169. The long fight for Ukraine</a></div>
+        <div><a href="a-new-uae-law-could-give-cfd-brokers-a-cheaper-way-into-the-mainl-160.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #160. A New UAE Law Could Give CFD Brokers a Cheaper Way Into &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-how-to-read-an-iso-8583-message-by-hand-mti-bitmap-fi-155.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #155. Tech Report: How to read an ISO 8583 message by hand: MTI, bitmap, fields
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-why-is-my-website-not-showing-up-on-google-7-checks-to-f-146.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #146. Breaking: Why Is My Website Not Showing Up on Google? 7 Checks to Fix It</a></li><li style="margin-bottom:5px;"><a href="tech-report-grounded-or-useless-why-my-tourism-bot-refuses-to-ans-145.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #145. Tech Report: Grounded or Useless: Why My Tourism Bot Refuses to Answer</a></li><li style="margin-bottom:5px;"><a href="does-the-script-that-publishes-my-articles-look-like-the-bot-devt-144.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #144. Does the Script That Publishes My Articles Look Like the Bot Dev.to Already Blocks?</a></li><li style="margin-bottom:5px;"><a href="the-eight-weeks-after-the-three-day-launch-147.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #147. The Eight Weeks After the Three-Day Launch</a></li><li style="margin-bottom:5px;"><a href="latest-update-i-shipped-a-storefront-in-72-hours-with-no-cart-and-148.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #148. Latest Update: I Shipped a Storefront in 72 Hours With No Cart and No Payment Provider</a></li><li style="margin-bottom:5px;"><a href="the-local-seo-system-turn-your-google-business-profile-into-reven-150.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #150. The Local SEO System: Turn Your Google Business Profile Into Revenue, Not Just Rankings</a></li><li style="margin-bottom:5px;"><a href="one-core-three-faces-why-i-split-a-town-into-three-websites-149.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #149. One Core, Three Faces: Why I Split a Town Into Three Websites</a></li><li style="margin-bottom:5px;"><a href="four-companies-one-vibe-coder-project-manager-how-i-split-code-do-152.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #152. Four Companies, One Vibe Coder - Project Manager: How I Split Code, Domains and Invoices</a></li><li style="margin-bottom:5px;"><a href="cannot-schedule-newly-introduced-futures-after-interpreter-shutdo-153.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #153. cannot schedule newly introduced futures after interpreter shutdown: the pool was never closed</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-read-an-iso-8583-message-by-hand-mti-bitmap-fi-155.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #155. Tech Report: How to read an ISO 8583 message by hand: MTI, bitmap, fields</a></li><li style="margin-bottom:5px;"><a href="industry-news-i-showed-my-ai-triager-what-the-page-looked-like-it-157.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #157. Industry News: I showed my AI triager what the page looked like. It fixed two answers and broke two.</a></li><li style="margin-bottom:5px;"><a href="forward-testing-where-backtests-go-to-tell-the-truth-159.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #159. Forward Testing, Where Backtests Go to Tell the Truth</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
