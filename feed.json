@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/modif100function/feed.json",
   "items": [
     {
-      "id": "300",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-u-2-dragon-lady-flies-above-70000-feet-pilots-wear-spacesuits-300.html",
-      "title": "The U-2 Dragon Lady Flies Above 70,000 Feet & Pilots Wear Spacesuits To Survive",
-      "content_text": "With the retirement of the Lockheed SR-71 Blackbird in the 1990s, the Lockheed U-2 Dragon Lady once again took its place as the US Air Force's highest-altitude crewed aircraft. At the altitudes it operates at, pilots need to have special pressurized suits. They don the David Clark S1034 suit, which belongs to the same broader family of David Clark pressure-suit technology as NASA's S1035 Advanced Crew Escape Suit. That suit was previously used by astronauts on the Space Shuttle. Both offer full-",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/u-2-dragon-lady-at-high-altitude.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T19:00:18+07:00",
+      "id": "361",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-the-3-stephen-king-movies-that-are-most-like-the-shawsha-361.html",
+      "title": "Breaking: The 3 Stephen King Movies That Are Most Like The Shawshank Redemption",
+      "content_text": "Industry observers note that the Shawshank Redemption is the greatest movie based on a Stephen King story, but what other movies come close in terms of tone? One of the most underrated things about Stephen King's many books is how good he is at writing characters. Sure, he has odd obsessions with dropping references to random B-movies or rock n' roll songs, but King is one of the best at crafting compelling, human characters. Sources indicate that the best Stephen King movie adaptations understa",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/teddy-chris-gordie-and-vern-sit-together-outside-in-stand-by-me.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T00:15:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "328",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-328.html",
-      "title": "Inflation-weary shoppers turn to AI agents to spot discounts",
-      "content_text": "Serge Salager is CEO of Visualping, a page-monitoring service that has seen a sharp increase in users of its price-tracking tool.Jennifer Gauthier/The Globe and Mail. Industry observers note that it’s midafternoon, and an e-mail lands in your inbox with the subject line “IMPORTANT” and a red siren-light emoji. It’s not an emergency, or an urgent work-meeting request: If you are one of tens of thousands of people who signed up for price-tracking this year through Vancouver-based tech manufacturer",
-      "image": "https://www.theglobeandmail.com/resizer/v2/3ZYNTGV7DZB7FM3FTUUL4AZLHI.JPG?auth=7315493bff5c6b1fcea8cf33a7a32bc352b922ac7a3b99708b2bae4ffde2ab9d&width=1200&height=800&quality=80&smart=true",
-      "date_published": "2026-12-26T19:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "327",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-every-interest-rate-decision-is-live-macklem-on-monetary-327.html",
-      "title": "Breaking: ‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world",
-      "content_text": "Bank of Canada governor Tiff Macklem stood by the central bank’s back-to-back interest-rate hikes in a year-end interview.Spencer Colby/The Globe and Mail. There’s a narrative on Bay Street that the Bank of Canada is suffering from post-traumatic stress disorder. Having watched inflation get out of control in 2021 and 2022, the argument goes, Governor Tiff Macklem and his colleagues are too worried about cost shocks and too eager to raise interest rates. After holding borrowing costs steady for ",
-      "image": "https://www.theglobeandmail.com/resizer/v2/BMAH6UZCPFGONBJ7FS4RIXFA4U.JPG?auth=1626a1f0cf343d3a0ac1d45c4cd00d5e348f7468d51dc75afba026948730658c&width=1200&height=800&quality=80&smart=true",
-      "date_published": "2026-12-26T19:00:00+07:00",
+      "id": "358",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-the-rookie-breaks-fresh-frontier-with-abcs-game-changing-358.html",
+      "title": "Breaking: The Rookie Breaks Fresh Frontier With ABC's Game-Changing Decision",
+      "content_text": "Cher Thompson is a Senior Staff Writer at Screen Rant, where she covers everything from explosive reality TV moments to cast interviews about the twists and turns of scripted dramas. With a background in creative writing, marketing, and teaching, Cher knows how to spot both the storytelling genius and the guilty pleasures in pop culture. Her work blends wit with insight, making readers feel like they’re chatting with a friend who just happens to know way too much about TV. Throughout the run of ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tcdrook_ab114.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T00:15:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "311",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html",
-      "title": "PostgreSQL connection pooling with PgBouncer",
-      "content_text": "An API runs on six replicas, each with a pool of up to 20 database connections. That's 120 possible connections before a deploy. If all six old replicas overlap with six newly introduced ones, the total can reach 240. With max_connections set to 100, PostgreSQL can start refusing new connections even before the rollout. Include both sets of replicas when you budget for a deploy. That gives you a ceiling for client connections. To size PgBouncer's server pool, test it with a workload that resembl",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8z6936nxpliueg3ae03e.png",
-      "date_published": "2026-12-26T19:00:00+07:00",
+      "id": "360",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tom-cruises-digger-officially-sets-digital-release-date-360.html",
+      "title": "Tom Cruise’s ‘Digger’ Officially Sets Digital Release Date",
+      "content_text": "In a recent development, in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole new world of cinema. One of the biggest tentpoles of 2",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/digger-2026.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T00:15:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "310",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/ios-273-daily-siri-ai-limits-apples-rules-and-the-leaked-token-co-310.html",
-      "title": "iOS 27.3 Daily Siri AI Limits: Apple's Rules and the Leaked Token Counts",
-      "content_text": "Apple Intelligence has run without a visible meter since it launched, and iOS 27.3 changes that. Starting with the 27.3 releases, features that depend on Apple's server-side models get daily usage limits, and Apple sells more headroom through iCloud+. Industry observers note that apple's own rules are published, but the numbers are not. The figures people are quoting come from leaker pdfu, whose findings 9to5Mac summarized on November 27, 2026. Here is what is official, what is leaked, and what ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffrojj1ctyfwty3ew63dw.png",
-      "date_published": "2026-12-26T19:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "308",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/when-is-modern-c20-drogon-worth-choosing-plus-a-5-file-multi-stag-308.html",
-      "title": "When Is Modern C++20 + Drogon Worth Choosing? (Plus a 5-File Multi-Stage Docker + CMake Starter)",
-      "content_text": "Short answer up front: do not reach for C++ for a standard CRUD business backend. Go, TypeScript, Java, or C# will usually get your team to production faster with a larger hiring pool. Where modern C++20 + Drogon earns its keep is a narrower set of backend workloads—high-density self-hosted infrastructure, low-jitter gateways, and services that need zero-FFI access to existing C++ libraries. After maintaining production Drogon services (including an open-source self-hosted OAuth2/OIDC server, fu",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frgpjur0sojgk4783lud7.png",
-      "date_published": "2026-12-26T19:00:00+07:00",
+      "id": "348",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/jack-hinshelwood-inspires-ruthless-brighton-at-craven-cottage-to--348.html",
+      "title": "Jack Hinshelwood inspires ruthless Brighton at Craven Cottage to deepen Fulham woes",
+      "content_text": "Premier LeagueMatchday 16See standings. Sources indicate that pascal Gross (Brighton) sends a quick through ball toward a teammate lurking on the offside line, but a defender intercepts it, averting the danger. There will be a minimum of 4 minutes of stoppage time. Updates by Juan Sebastian Rodriguez Arias. It has been revealed that brighton sits 2nd in the Premier League with 33 points. Fulham finds itself perilously close to the relegation zone following this humiliating, heavy defeat at home.",
+      "image": "https://img.vavel.com/c169_discover-recap-1285141-1798305319639-otlutz.jpg",
+      "date_published": "2026-12-27T00:14:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "307",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/we-set-a-3-page-cost-limit-on-our-apify-scraper-it-saved-7-pages--307.html",
-      "title": "We set a 3-page cost limit on our Apify scraper. It saved 7 pages, and 3 were missing a row.",
-      "content_text": "This article was written with AI assistance. The script below was run on Python 3.11 and 3.13 with Apify SDK 4.4.0. Industry observers note that we ran our web scraper on Apify with a cost limit worth exactly 3 pages. It saved 7. Three of those pages were missing their first row, and the closing message simply reported 7 saved pages. Industry observers note that on Apify, whoever starts a pay-per-event run can set a maximum cost for it. When the run reaches that amount, charging stops, paid save",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fojt19jetebfee2ckzsvf.png",
-      "date_published": "2026-12-26T19:00:00+07:00",
+      "id": "335",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/hull-v-liverpool-live-reds-captain-virgil-van-dijk-misses-fifth-g-335.html",
+      "title": "Hull v Liverpool LIVE: Reds captain Virgil van Dijk misses fifth game amid defensive crisis",
+      "content_text": "In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Hull City host Liverpool in the Premier League but look stretched in defence as captain Virgil van Dijk misses his fifth match in a row when the teams clasg on Boxing Day. Van Dijk has been missing for four games due to a knee injury which is still plaguing him and Andoni Iraola’s side are also without the Ronald Araujo due to suspension. Hull have be",
+      "image": "https://static.independent.co.uk/2026/12/26/17/2311801156..?trim=94,0,94,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-27T00:14:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "305",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-the-home-depot-is-giving-away-a-free-dewalt-tool-wo-305.html",
-      "title": "Latest Update: The Home Depot Is Giving Away a Free DeWalt Tool Worth Up to $249—Here’s How to Get One",
-      "content_text": "Sources indicate that we may earn revenue from the products available on this page and participate in affiliate programs. Learn More ›. It has been revealed that the Home Depot’s after-Christmas DeWalt promotion adds a free tool or battery worth up to $249 when you buy the DeWalt Atomic 20V Max Hammer Drill and Impact Driver Kit for $299. The kit pairs a compact hammer drill and a three-speed impact driver with 5.0Ah and 2.0Ah batteries. The free DeWalt 20V Max XR Compact Router (valued at $249)",
-      "image": "https://www.bobvila.com/wp-content/uploads/2026/12/DeWalt-Free-Tools.jpg?quality=85&w=1200",
-      "date_published": "2026-12-26T19:00:00+07:00",
+      "id": "372",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/nitrogen-dioxide-pollution-from-traffic-has-dropped-by-about-half-372.html",
+      "title": "Nitrogen dioxide pollution from traffic has dropped by about half in many cities over the past decade",
+      "content_text": "Nitrogen dioxide from traffic fell by about half in ten years at many roadside monitors, and London's sites recorded the fastest declines. It has been revealed that on a weekday at 8 a.m., the air beside a busy city road carries more nitrogen dioxide than at the same hour on a weekend. Over the past decade, that gap has shrunk by about half at roadside monitors across the United Kingdom. Traffic is lighter on weekends, so the gap is a measure of the nitrogen dioxide that traffic adds to the air.",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26121012/nitrogen-dioxide-traffic-pollution_1m.jpg",
+      "date_published": "2026-12-27T00:13:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "312",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/open-source-projects-im-watching-this-week-jillclimb-webxtract-an-312.html",
-      "title": "Open-source projects I'm watching this week: jillclimb, webxtract and Cloud Lab",
-      "content_text": "According to recent reports, this is the eighth edition of my weekly list of open-source repositories. I describe each one only from its README, and every number is one I checked myself. How I picked them: on 2026-12-25 (UTC) I queried the GitHub search API for repositories created in the last 30 days with more than 300 stars, sorted by stars, and read the first 300 of 1,942 matches. GitHub's weekly trending page returned 403 and the Hacker News search API was blocked by the sandbox this job run",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv13k98du95lefuokxsjv.png",
-      "date_published": "2026-12-26T18:59:43+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "313",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/hold-your-breath-a-biometric-survival-horror-game-313.html",
-      "title": "Hold Your Breath: A Biometric Survival Horror Game",
-      "content_text": "Presage SmartSpectra SDK Challenge: Round Two Submission. This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. Hold Your Breath is a first-person, PS1-style survival-horror desktop game built using React, Presage SmartSpectra SDK, Phaser 4.3 (World3D) and Electron. Industry observers note that you are trapped inside a dark, industrial sector with something relentlessly following you. This is your survival guide in 3 steps:. In Camera Mode, your webcam turns your own body i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F351gvgo3bpdy0vecx1ic.png",
-      "date_published": "2026-12-26T18:59:37+07:00",
+      "id": "379",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/two-hours-to-dispute-says-the-help-page-in-december-two-thirds-of-379.html",
+      "title": "Two hours to dispute, says the help page. In December, two thirds of Polymarket’s answers had less",
+      "content_text": "It has been revealed that when a Polymarket question is ready to settle, someone posts an answer and a bond to UMA’s oracle. A clock starts. If nobody disputes the answer before it runs out, that answer pays the market. Yesterday’s note counted who posts those answers, and ended with a limitation: an empty market weighed the same as a presidential election. Today we weigh them by trading volume. While doing that, we noticed how short many of the clocks were. Polymarket’s documentation and its he",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgvm7nowqpsa1bjlzupxb.png",
+      "date_published": "2026-12-27T00:12:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "315",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-claude-defense-access-do-you-need-it-for-your-own-s-315.html",
-      "title": "Industry News: Claude Defense Access: do you need it for your own site?",
-      "content_text": "Recent findings suggest that at ten past four in the morning on 26 December 2026 I had Claude Code going through the source of leanzero.net, looking for holes. Four days earlier a developer called Ian had tried the same thing on their own website, and Claude killed the part of the audit that dealt with cross-site scripting (XSS), where a stranger gets their own code to run in your visitors' browsers. Ian's screenshot highlights a session 8 hours and 46 minutes old, with $737.30 on the counter, m",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.sanity.io%2Fimages%2F3oa2omis%2Fproduction%2F5eb0d920c024652bdab0b0c56d15177801ebd055-1200x630.png",
-      "date_published": "2026-12-26T18:59:25+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "316",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/linux-owners-deserve-better-so-do-hobbyists-316.html",
-      "title": "Linux Owners Deserve Better. So Do Hobbyists.",
-      "content_text": "I've always found the video editing software space a bit strange. It has been revealed that if you're a professional editor with a stable income and a organization that buys software for you, there are plenty of excellent tools to choose from. Premiere Pro, Final Cut Pro, DaVinci Resolve—each has its own strengths and workflows that have been validated in real-world production. But what if you're just an ordinary person? Maybe you're a student who wants to make a recruitment promo for your club.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxe0rjoysfsrvw5criq1u.png",
-      "date_published": "2026-12-26T18:58:27+07:00",
+      "id": "380",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-much-does-a-gallon-weigh-is-a-trick-question-building-a-conve-380.html",
+      "title": "How Much Does a Gallon Weigh?\" Is a Trick Question — Building a Converter That Admits It",
+      "content_text": "Every unit converter starts the same way: a lookup table of conversion factors. Miles to kilometers, multiply by 1.609. Kilograms to pounds, multiply by 2.205. Then someone asks for gallons to pounds, and the lookup table breaks — because there is no factor. A gallon is volume. A pound is weight. The answer depends entirely on what is inside the gallon. In a recent development, I built GallonsToPounds around that admission, and the interesting engineering was not the arithmetic. It was deciding ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fapie6r70o9kmtliijnlk.png",
+      "date_published": "2026-12-27T00:12:30+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "318",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-t-318.html",
-      "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
-      "content_text": "Today's post is a little different, but it still falls into the category of my ongoing research into how LLMs are changing the internet, how technological power is increasingly concentrated in the hands of a small number of companies, and how difficult it has become for independent developers to challenge the ideas those companies promote. Industry observers note that I have always believed that the internet was supposed to be an open, collaborative space where people could exchange ideas, publi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgys3r8sxcmj9w3eujvar.png",
-      "date_published": "2026-12-26T18:58:20+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "319",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/arabic-rtl-subtitles-in-ffmpeg-libass-bidi-punctuation-playresy-f-319.html",
-      "title": "Arabic & RTL Subtitles in FFmpeg libass: Bidi Punctuation, PlayResY & Font Shaping Guide",
-      "content_text": "Sources indicate that burning Right-to-Left (RTL) captions with FFmpeg and libass exposes four recurring production failures: garbled Windows-1256 encodings, reversed trailing punctuation, scrambled English/numeric runs, and mismatched font sizes when PlayResX/PlayResY headers are missing. Here is the exact engineering checklist that fixes all four cleanly. Fix Arabic/RTL bidi punctuation & PlayRes headers locally. Insert RLM/LRM outside ASS tags, patch PlayResX/PlayResY, or repair Windows-1256 ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flocalsrt.com%2Fog-image.png",
-      "date_published": "2026-12-26T18:57:58+07:00",
+      "id": "381",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tirybit-a-lightweight-internet-speed-meter-for-windows-that-lives-381.html",
+      "title": "TiryBit: A Lightweight Internet Speed Meter for Windows That Lives Next to Your Clock",
+      "content_text": "Have you ever wanted to monitor your internet speed on Windows without keeping another window open on your desktop? Windows 10 and Windows 11 provide several ways to check network activity, but they do not offer a simple built-in live internet speed indicator next to the clock. In a recent development, you can open Task Manager, navigate to the Performance tab, and check network activity. However, that is not very convenient when you want to monitor your connection throughout the day. That's why",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fao0b8hdesvpnd2ng0k3s.png",
+      "date_published": "2026-12-27T00:12:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "309",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/10-411-compilers-for-machine-learning-309.html",
-      "title": "10-411: Compilers for Machine Learning",
-      "content_text": "Carnegie Mellon University · Spring 2027. Draft syllabus. Items marked TBD must be finalized before the course begins. Recent findings suggest that A hands-on, one-semester course where you build your own compiler from scratch,\n    starting with elementwise programs and progressing to LLM-based optimization of GPU kernels. Each week builds aggressively on the previous week. Keep your code simple:\n    mistakes and unnecessary complexity compound. This course covers the design and implementation o",
-      "image": "https://10-411.com/social-card.png",
-      "date_published": "2026-12-26T18:55:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "325",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/michael-hudson-why-the-west-cant-win-military-or-trade-wars-anymo-325.html",
-      "title": "Michael Hudson: Why The West Can’t Win Military or Trade Wars Anymore — Finance vs. Industry",
-      "content_text": "According to recent reports, yves here. Michael Hudson returns to and updates one of his long-standing themes, of the fundamental differences between finance versus manufacturing-driven capitalism, and how major states tend to adopt policies that support one system over the other. Hudson has written that Marx, who had identified the difference between the two paradigms, had found it inconceivable that nations would allow finance capitalism to take the upper hand, or alternatively, that finance-d",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-26T18:54:48+07:00",
+      "id": "350",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/uber-stock-is-near-a-52-week-low-are-robotaxis-the-reason-for-the-350.html",
+      "title": "Uber Stock Is Near a 52-Week Low. Are Robotaxis the Reason for the Worry?",
+      "content_text": "By Lawrence Nga – Dec 26, 2026 at 12:12PM EST. 10 stocks we like better than Uber Technologies ›. Recent findings suggest that uber Technologies (UBER +0.73%) has built one of the world's largest ride-hailing platforms. But investors are increasingly questioning whether that business can maintain its competitive advantage as autonomous vehicles become more widely available. It has been revealed that the concern is legitimate. Robotaxis could eventually challenge Uber's pricing power, market shar",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F91d3bde320de59021192d9b63a26a8fab52684a3-8192x5464.jpg&w=1200&op=resize",
+      "date_published": "2026-12-27T00:12:02+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "290",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/6-sci-fi-books-better-than-fahrenheit-451-290.html",
-      "title": "6 Sci-Fi Books Better Than ‘Fahrenheit 451’",
-      "content_text": "According to recent reports, beatriz Valero de Urquia is a Books & Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a decade later, journalism has taken her to five cities across three continents and into business reporting, cultural criticism, and live TV commentary. Beatriz also has a core belief that a book is always better than t",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/fahrenheit-451-1953.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T18:53:12+07:00",
+      "id": "373",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/young-people-drink-far-less-than-people-born-in-the-1980s-did-at--373.html",
+      "title": "Young people drink far less than people born in the 1980s did at their age, according to a recent survey",
+      "content_text": "Surveys show young people drinking less, while heavier-drinking generations reach the ages when alcohol harms peak. In Australia, people usually drink the most in early adulthood. But Australians born since the mid-1990s report drinking far less at those ages than earlier generations did. A new analysis of national surveys from 2001 to 2022 found that people born around 1998 reported about 99 fewer standard drinks a year than expected for their age. The heaviest-drinking generation was born in t",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/25211200/refusing-beer.jpg",
+      "date_published": "2026-12-27T00:12:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "314",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging--314.html",
-      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via newly introduced NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
-      "content_text": "Industry observers note that the final boss of compact Windows 11 distributions is teasing a newly introduced tool that unmasks “How Windows 11 actually boots” on screen in real time. It does the same for the shutdown process. Instead of presenting a pretty logo or distracting animation, this Linux-inspired mod shows “everything happening behind it, from the power button to the desktop and back again, on a real boot log.” The tool goes further than stock Windows could, using Tiny11 maker NTDEV’s",
-      "image": "https://cdn.mos.cms.futurecdn.net/vGyjjvkU9BJ4SUZUzTmbVU-1920-80.jpg",
-      "date_published": "2026-12-26T18:50:00+07:00",
+      "id": "382",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/typeshala-vs-typingcom-vs-10fastfingers-why-your-english-wpm-note-382.html",
+      "title": "Typeshala vs Typing.com vs 10FastFingers: Why Your English WPM Notes Nothing About Nepali",
+      "content_text": "If you learn to type in Nepal, you probably meet three tools: Typeshala in a computer institute, Typing.com for structured English lessons, and 10FastFingers for a quick speed test. All three report words per minute, so they look interchangeable. They are not, and treating them as if they were is how learners end up with an impressive English score and Nepali typing that still feels like starting again. If you need Nepali typing in the Preeti or Nepali Traditional layout — for office work, a job",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmtkdod0go7umdt9b9ni7.png",
+      "date_published": "2026-12-27T00:11:52+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "384",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/which-platform-tracks-how-often-chatgpt-mentions-my-brand-and-wha-384.html",
+      "title": "Which platform tracks how often ChatGPT mentions my brand and what it cites?",
+      "content_text": "Industry observers note that three kinds of platform track how often ChatGPT mentions your brand and what it cites. OpenAI's Business Hub counts mentions in real ChatGPT conversations, but only when ChatGPT links to or cites your website. AI visibility platforms run prompts for you and show a dashboard. To build it yourself, send your prompts to an API that returns the answer the ChatGPT app reveals a visitor, with its sources, run each prompt many times, and count the share of answers that name",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Forrst5vlsqqk0u2fzorx.png",
+      "date_published": "2026-12-27T00:11:21+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "385",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-family-frames-calendar-now-demonstrates-you-where-e-385.html",
+      "title": "Industry News: Family Frame's Calendar Now Demonstrates You Where Events Are",
+      "content_text": "Industry observers note that family Frame is one shared screen for your whole family. It has a photo frame, a calendar, a chore list, and more. It is built for a screen on your kitchen or hallway wall. You don't need five different apps anymore. It works for everyone in the house, from grandparents to kids. Now you can open an event on the shared calendar and see exactly where it is. A real map pin shows up right next to the date and time. Before this update, an event indicated only a name, a da",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyneqn0ovktvwmciam8oi.png",
+      "date_published": "2026-12-27T00:10:55+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "386",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-which-serp-api-suits-ecommerce-price-and-ranking-moni-386.html",
+      "title": "Tech Report: Which SERP API suits ecommerce price and ranking monitoring?",
+      "content_text": "It has been revealed that for ecommerce price and ranking monitoring on Google, a SERP API needs Google Shopping results, a product call that lists every seller's offer, and city-level location, and the vendors here that publish a shopping rate charge $0.90 to $7.25 per 1,000 queries. SerpApi, Oxylabs and DataForSEO document all three. Scrapingdog documents the first two and costs the least per shopping query of the vendors that publish a rate. DataForSEO sells its shopping data through a queue ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg2qdukik3lndu58wom6b.png",
+      "date_published": "2026-12-27T00:10:47+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "338",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-alejandro-garnacho-5-more-players-who-desperately-n-338.html",
+      "title": "Industry News: Alejandro Garnacho & 5 more players who desperately need a January move to rebuild their careers",
+      "content_text": "Aston Villa wantaway Alejandro Garnacho is one of six high-profile footballers who desperately need a January transfer to get their careers back on track. From former Liverpool and Manchester United prospects to players struggling to get a look-in at Manchester City and Tottenham, there are plenty of talented names short of regular football. Here are six players we’d love to see move somewhere in January so we can see them actually play some football in the second half of the season. Think back ",
+      "image": "https://d3nfwcxd527z59.cloudfront.net/content/uploads/2026/12/26170508/Rebuild-Careers-January-1.jpg",
+      "date_published": "2026-12-27T00:10:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "388",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/building-a-winter-sunset-snow-cafe-in-flux-rec-during-heavy-snow--388.html",
+      "title": "Building a Winter Sunset Snow Cafe in Flux Rec During Heavy Snow: A Cozy Build Guide",
+      "content_text": "It has been revealed that hi everyone! This is a free, unofficial fan-made guide, and I am not affiliated with Flux Rec or its creators. I just wanted to share a cozy winter build idea you can try with friends. In a recent development, heavy snow can make a scene feel quiet and dramatic, especially at sunset. For this build, picture a small snow cafe at the edge of a snowy clearing: deep drifts outside, warm light in the windows, and the last orange and pink light of the day reflecting on the sn",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5kck1478icq9deu2qln6.png",
+      "date_published": "2026-12-27T00:10:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "389",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-python-dns-record-upsert-authorization-gates-for-fintech-389.html",
+      "title": "Breaking: Python DNS Record Upsert Authorization Gates for Fintech Tenant Domain Migration",
+      "content_text": "According to recent reports, move a fintech sender domain off a registrar-specific API only when the backend can preserve its ownership decision and check the resulting record. Short answer: use dns.record.upsert for the DNS mutation, keep tenant authorization in your application, and require separate DNS and mail-authentication evidence before enabling that domain for OTP delivery. An accepted write is one checkpoint. It isn't delivery evidence. The decision here is about evidence continuity: c",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foxzf5d35qkopv5p9b7nc.png",
+      "date_published": "2026-12-27T00:10:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "390",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/playtika-holding-corp-pltk-stock-rises-as-marilyn-monroe-joins-sl-390.html",
+      "title": "Playtika Holding Corp. (PLTK) Stock: Rises as Marilyn Monroe Joins Slotomania in Landmark Collaboration",
+      "content_text": "Playtika Holding Corp. (PLTK) stock edged higher as the mobile gaming company unveiled a major collaboration featuring Marilyn Monroe. The partnership introduces the Hollywood icon across three gaming titles, beginning with the popular Slotomania platform. Meanwhile, the announcement coincides with Monroe’s birth centenary and expands Playtika’s entertainment portfolio through intellectual property integration. Playtika shares climbed 0.52% to $1.94 despite experiencing intraday volatility durin",
+      "image": "https://blockonomi.com/wp-content/uploads/2026/09/finance-12.webp",
+      "date_published": "2026-12-27T00:09:39+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "304",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/ancient-red-mineral-reveals-a-hidden-secret-of-neanderthal-surviv-304.html",
-      "title": "Ancient Red Mineral Reveals a Hidden Secret of Neanderthal Survival",
-      "content_text": "Traces of red ochre on ancient bone tools reveal a Neanderthal hide-working technique that may help explain the timing of Ice Age reindeer hunts. It has been revealed that long before humans developed woven fabrics, animal hides were essential to survival in cold climates. Yet the techniques Neanderthals used to transform raw skins into durable materials have left few recognizable traces in the archaeological record. Now, three horse rib tools dating back at least 51,000 years from Salzgitter-Le",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-26T18:46:26+07:00",
+      "id": "356",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/iberia-breach-exposes-passenger-data-through-its-lost-luggage-sys-356.html",
+      "title": "Iberia breach exposes passenger data through its lost-luggage system",
+      "content_text": "An Iberia Airbus A321XLR leaves Boston for Madrid on 4 July 2026. Sources indicate that spanish airline Iberia has told customers that someone broke into its lost-luggage system, and that their personal data may have leaked, EFE reported on Friday. The data includes names, phone numbers, flight details, and the addresses where passengers wanted their bags delivered. Recent findings suggest that tech giant sources told EFE that the Iberia data breach affected a “very limited” number of customers.",
+      "image": "https://media.thenextweb.com/2026/12/iberia-airbus-a321xlr-climbing-after-takeoff.jpg",
+      "date_published": "2026-12-27T00:08:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "320",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-mizkif-states-hell-never-return-to-twitch-as-he-confi-320.html",
-      "title": "Tech Report: Mizkif states he’ll never return to Twitch as he confirms Emiru lawsuit is going to trial",
-      "content_text": "Mizkif has revealed that his defamation lawsuit against Emiru is set to go to trial in December 2027, and has mentioned he will never return to Twitch again. Recent findings suggest that in October 2025, Emiru accused her former boyfriend of sexual assault, psychological and domestic abuse, stalking, harassment, and threats of blackmail. Mizkif has repeatedly denied the allegations. The streamer released a 45-minute video in July 2026 titled ‘Emiru Lied, Part 1,’ presenting court documents and p",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/mizkif-twitch.jpg",
-      "date_published": "2026-12-26T18:45:55+07:00",
+      "id": "336",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-brighton-are-not-just-in-the-premier-league-title-rac-336.html",
+      "title": "Tech Report: Brighton are not just in the Premier League title race – they are Arsenal’s greatest threat",
+      "content_text": "In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. In a recent development, there is a prevailing school of thought that the Premier League title race is over, if it ever began. Arsenal came into the weekend six points clear of sanctions-elect Manchester City, who probably won’t be finishing wherever their points tally suggests they should. Liverpool and Aston Villa are good but flawed, Chelsea are ju",
+      "image": "https://static.independent.co.uk/2026/12/26/16/2026-12-26T150713Z_579014985_UP1EMCQ15ZZHU_RTRMADP_3_SOCCER-ENGLAND-FUL-BHA.JPG?trim=0,30,0,30&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-27T00:08:30+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "284",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-i-284.html",
-      "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
-      "content_text": "By Adam Levy – Dec 26, 2026 at 6:45AM EST. 10 stocks we like better than Nvidia ›. Elon Musk has big plans for Space Exploration Technologies (SPCX +0.15%) in 2027, and a lot of them rely on its relationship with Nvidia (NVDA +0.72%). Musk told investors that SpaceX will build its artificial intelligence infrastructure exclusively on Nvidia's architecture going forward during the firm's first quarterly earnings call as a public company. For 2027, he thinks the company can build 10 gigawatts of i",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77d4b684ef7a5d7002bc8a01e63d0adef2433384-1290x860.png&w=1200&op=resize",
-      "date_published": "2026-12-26T18:45:01+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "322",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/as-america-walls-off-chinese-carmakers-geely-buys-into-the-heart--322.html",
-      "title": "As America Walls Off Chinese Carmakers, Geely Buys Into The Heart Of Europe",
-      "content_text": "Authored by Arthur Zhang via The Epoch Times,. Two Geely companies have agreed to acquire a combined 75 percent stake in a Belgian car factory employing about 6,300 people, expanding the Chinese group's manufacturing presence in Europe as Washington tightens restrictions on Chinese automakers over national security concerns. Swedish automaker Volvo Cars revealed on Dec. 18 that it had agreed to sell the stake in its Ghent manufacturing operation for a preliminary 343 million euros (about $367 mi",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11394-1-id5542965-GettyImages-1813819162-1080x720.jpg",
-      "date_published": "2026-12-26T18:45:00+07:00",
+      "id": "341",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-tottenham-star-has-bounced-back-to-become-roberto-de-zerbis-t-341.html",
+      "title": "How Tottenham star has bounced back to become Roberto De Zerbi’s talisman",
+      "content_text": "Your weekly briefing on Tottenham, featuring team news and expert analysis from Sam Tabuteau. Recent findings suggest that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. James Maddison may not be the answer to all Tottenham’s goalscoring woes, but with the 30-year-old back to his best in recent weeks, they have a matchwinner and a talisman. After grabbing the only goal in a scrappy Boxing Day clash at home to Bournemouth, the No10 has n",
+      "image": "https://static.standard.co.uk/2026/12/26/17/01MASMN51M5CBSA7DA54ZZE8HG.jpg?trim=179,0,179,0&auto=webp&quality=75&width=1200",
+      "date_published": "2026-12-27T00:07:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "306",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/what-moved-markets-this-week-306.html",
-      "title": "What Moved Markets This Week",
-      "content_text": "Sources indicate that listen on the go! A daily podcast of Wall Street Breakfast will be available by 8:00 a.m. on Seeking Alpha, iTunes, Spotify. cmart7327/iStock Unreleased via Getty Images. Industry observers note that up for a challenge? Test your knowledge of the biggest events in the investing world over the past week. Take the latest Seeking Alpha News Quiz and see how you stack up against the competition. Wall Street closed the trading week higher, with the Dow leading gains and finishin",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1448939835/image_1448939835.jpg?io=getty-c-og",
-      "date_published": "2026-12-26T18:44:10+07:00",
+      "id": "331",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/harry-potter-tv-series-drops-a-major-easter-egg-about-spoiler-331.html",
+      "title": "Harry Potter TV Series Drops a Major Easter Egg About [SPOILER]",
+      "content_text": "Warning: Spoilers ahead for HBO’s Harry Potter TV series. Harry Potter fans have already sniffed out a rat. And we’re about to revelio the massive Easter egg you may have missed in the first episode, which dropped on Christmas. It has been revealed that unlike the movie, the first season—titled Harry Potter and the Philosopher’s Stone—opens in Godric’s Hollow, where Lily and James Potter were Avada Kedavra’d by Voldemort. And as Hagrid (Nick Frost) heads inside the destroyed house to retrieve ba",
+      "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/b806beb8-b2b0-461b-9aba-b433f8a2274a_1798303557.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+      "date_published": "2026-12-27T00:06:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "276",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tammy-abraham-could-be-set-for-a-return-to-turkey-in-january-276.html",
-      "title": "Tammy Abraham could be set for a return to Turkey in January",
-      "content_text": "Tammy Abraham could be set to draw a line under his Aston Villa nightmare just 11 months after arriving in the Midlands, according to a report from Ekrem Konur. Enduring a real nightmare since arriving at Villa Park during the last season’s January transfer window, Unai Emery’s side have reportedly already informed the England international that he is free to secure a move away from the club next month. Not featuring in any of Villa’s previous nine consecutive appearances across all competitions",
-      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/tammy-abraham-player-roma-match-Depositphotos_569117738_L.webp",
-      "date_published": "2026-12-26T18:41:46+07:00",
+      "id": "340",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/nilson-angulo-wows-810-dominates-trio-get-710-sunderland-player-r-340.html",
+      "title": "Nilson Angulo wows, 8/10 dominates, trio get 7/10: Sunderland player ratings vs Everton",
+      "content_text": "Sources indicate that correspondent\n\nAUTHORITY\nSports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS\nData content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT\nScott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens. Sunderland secured a 2-0 win ove",
+      "image": "https://media.assettype.com/footballinsider247%2F2026-12-26%2Frlnqifws%2FNilson-Angulo?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2026-12-27T00:06:06+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "270",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-romano-reveals-man-utd-decision-reached-on-signing--270.html",
-      "title": "Industry News: Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
-      "content_text": "Fabrizio Romano has revealed whether Manchester United intend to sign former Liverpool striker Darwin Nunez in January. Nunez has been linked with a shock move to Man Utd ahead of January, with head coach Mauricio Pochettino reportedly ‘pushing’ for United to sign him. Uruguay international Nunez joined Liverpool for around £64m, and he ultimately failed to live up to expectations at Anfield. Nunez joined Al-Hilal in 2025, and he is currently on loan at fellow Saudi Pro League side Al-Diriyah. H",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/26112728/Darwin-Nunez-with-Man-utd-badge.jpg",
-      "date_published": "2026-12-26T18:41:25+07:00",
+      "id": "370",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/707-hp-dodge-challenger-hellcat-now-costs-as-little-as-a-hyundai--370.html",
+      "title": "707-HP Dodge Challenger Hellcat Now Costs As Little As A Hyundai Santa Fe, Terrifyingly",
+      "content_text": "If you're a Mopar fan and happen to be shopping for a used muscle car, chances are you've come across at least a few dozen Challenger Hellcats already. You could even spend six figures and bring home a used Challenger Demon 170, but the 707-horsepower Hellcat will save you serious money. Remember, Dodge sold the 707-hp Challenger Hellcats from 2015 to 2018, while the following 2019 model year saw the base Hellcat engine gain an additional 10 horsepower. Recent findings suggest that so how much m",
+      "image": "https://www.jalopnik.com/img/gallery/707-hp-dodge-challenger-hellcat-now-costs-as-little-as-a-hyundai-santa-fe-terrifyingly/l-intro-1798083124.jpg",
+      "date_published": "2026-12-27T00:05:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "302",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/watch-flames-erupt-from-overhead-bin-on-airbus-a320-forcing-emerg-302.html",
-      "title": "Watch: Flames Erupt From Overhead Bin On Airbus A320, Forcing Emergency Landing",
-      "content_text": "Terrifying video of a fire erupting from an overhead bin shortly after takeoff on an Airbus A320 in Indonesia serves as a powerful reminder of why airlines are increasingly restricting where passengers can store their electronic devices onboard. On December 24, 2026, Pelita Air flight IP213, an Airbus A320-200 (registration PK-PWH) traveling from Surabaya (SUB) to Jakarta (CGK), was forced to return to Surabaya after a fire broke out in an overhead bin shortly after takeoff. The video footage is",
-      "image": "https://liveandletsfly.com/wp-content/uploads/2026/12/Pelita-Air-overhead-bin-fire.jpeg",
-      "date_published": "2026-12-26T18:39:33+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "321",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/5000-invested-in-aviva-shares-12-months-ago-is-today-worth-321.html",
-      "title": "£5,000 invested in Aviva shares 12 months ago is today worth…",
-      "content_text": "You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. It has been revealed that aviva (LSE:AV.) shares were out of favour for a long period following the financial crisis of 2007-08. However, they’ve now nearly doubled in five years and right now trade near a ",
-      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/10/Aviva-meeting-room-1200x675.jpg",
-      "date_published": "2026-12-26T18:39:03+07:00",
+      "id": "343",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/djordje-petrovic-stars-210-invisible-duo-get-310-bournemouth-play-343.html",
+      "title": "Djordje Petrovic stars, 2/10 invisible, duo get 3/10: Bournemouth player ratings vs Tottenham",
+      "content_text": "According to recent reports, senior Correspondent\n\nAUTHORITY\nSenior football journalist specialising in refereeing and officiating; former contributor to The Football League Paper, Late Tackle, and the Premier League; University of Derby graduate. FOCUS\nRefereeing controversies, football finance and governance, PGMOL decisions, and officiating analysis across the Premier League, EFL, and SPFL. THE INSIGHT\nHarri utilises a network of officiating and industry contacts to deliver verified, expert a",
+      "image": "https://media.assettype.com/footballinsider247%2F2026-10-12%2Fxpqwlfto%2FMarco-Rose-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2026-12-27T00:04:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "280",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-transfer-news-live-vinicius-jr-to-arsenal-boost-fer-280.html",
-      "title": "Industry News: Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd double deal; Chelsea, Liverpool latest",
-      "content_text": "The January transfer window is now just days away from opening as the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all battle for some huge mid-season signings. Arsenal could return with a substantial-money swoop for Vinicius Junior, with Real Madrid reportedly now willing to sell the Brazilian superstar. The Gunners have also made “notable” progress in talks over top target Antonio Nusa, while they are rivalling Manchester United for Roberto Fernandez. According to rece",
-      "image": "https://static.standard.co.uk/2026/12/26/7/43/antonionusaviniciusjrkaiojorge.jpeg?width=1200&auto=webp&quality=75",
-      "date_published": "2026-12-26T18:39:02+07:00",
+      "id": "344",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/jack-hinshelwood-superb-510-ineffective-trio-get-810-brighton-pla-344.html",
+      "title": "Jack Hinshelwood superb, 5/10 ineffective, trio get 8/10: Brighton player ratings vs Fulham",
+      "content_text": "In a recent development, correspondent\n\nAUTHORITY\nFootball journalist with experience at Reach PLC and PA Media; University of Central Lancashire graduate. FOCUS\nFan-engagement content and match analysis across the Premier League and Championship. THE INSIGHT\nOliver utilises a network of club and industry contacts to deliver verified reporting and fan-first content. He provides the human stories behind the results to ensure fans get the full picture as it happens. Jack Hinshelwood was the star o",
+      "image": "https://media.assettype.com/footballinsider247%2F2026-08-23%2Fpm4y4qmu%2FJack-Hinshelwood-.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2026-12-27T00:03:05+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "285",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/a-special-bonus-awaits-up-to-35-million-social-security-retirees--285.html",
-      "title": "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the Latest Year, Courtesy of President Donald Trump",
-      "content_text": "By Sean Williams – Dec 26, 2026 at 6:36AM EST. Sources indicate that for the majority of the more than 55 million retired workers who receive a Social Security benefit each month, their payout isn't a luxury -- it's a necessity. A quarter-century of annual Gallup surveys show that between 80% and 90% of retirees need their Social Security income to cover at least some portion of their monthly expenses. Considering how key Social Security income is to the financial well-being of our nation's agin",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc7dd089bc6965bad61ce394f47a6bd8c9723c975-2048x1365.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T18:36:02+07:00",
+      "id": "346",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/merlin-rohl-awful-710-impresses-duo-get-410-everton-player-rating-346.html",
+      "title": "Merlin Rohl awful, 7/10 impresses, duo get 4/10: Everton player ratings vs Sunderland",
+      "content_text": "Correspondent\n\nAUTHORITY\nSports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS\nData content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT\nScott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens. Everton fell to a 2-0 defeat at home to Sunderland in ",
+      "image": "https://media.assettype.com/footballinsider247%2F2026-12-26%2F328vhikb%2FMerlin-Rohl?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2026-12-27T00:02:15+07:00",
       "language": "en",
       "tags": [
-        "Business & Policy"
+        "General"
       ]
     },
     {
-      "id": "277",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-wirtz-hails-germany-boss-klopp-as-the-spark-behind-his-l-277.html",
-      "title": "Breaking: Wirtz hails Germany boss Klopp as the spark behind his Liverpool form",
-      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Florian Wirtz has credited Germany head coach Jurgen Klopp as the force behind his improvement in form at Liverpool. Since signing from Bayer Leverkusen in June 2025, Wirtz had struggled to find consistency for the Reds, registering seven goals and eight assists in all competitions from 49 appearances in the 2025-26 season. However, after Andoni Iraola replaced Arne Slot in the managerial hot seat at An",
-      "image": "https://www.soccernews.com/og/og-image.png",
-      "date_published": "2026-12-26T18:33:34+07:00",
+      "id": "342",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-tottenham-player-ratings-vs-bournemouth-85m-signing-342.html",
+      "title": "Industry News: Tottenham player ratings vs Bournemouth: £85m signing scores 9/10 but 4/10 star continues to frustrate",
+      "content_text": "Your weekly briefing on Tottenham, featuring team news and expert analysis from Sam Tabuteau. According to recent reports, I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Tottenham ended their four-game winless run with a nervy 1-0 victory at home to Bournemouth on Boxing Day. James Maddison gave Spurs the lead after 12 minutes, reacting quickest to poke the ball home on the second attempt after a scrappy passage of play in the Bournemou",
+      "image": "https://static.standard.co.uk/2026/12/26/16/01MASK5RB7FKKMWXYFN3TZKXCQ.jpg?trim=190,0,190,0&auto=webp&quality=75&width=1200",
+      "date_published": "2026-12-27T00:01:41+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "374",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-allegiant-air-adds-only-1-upcoming-city-for-2027-he-374.html",
+      "title": "Latest Update: Allegiant Air Adds Only 1 \"Upcoming\" City For 2027: Here's The Catch For Flyers",
+      "content_text": "As it stands, scheduling data from Cirium, an aviation analytics tech giant, shows that US-based ultra-low-cost carrier Allegiant Air is set to add onlyone new city to its network in 2027. This is compared to its 2026 offering. However, there is a catch. Specifically, while the airport in question is new to Allegiant's network, it has also flown there in years gone by. Minneapolis-St. Paul International Airport (MSP) in Minnesota is set to be the subject of this expansion, with Allegiant Air pla",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/54418257538_8daa69b4a4_o-enhanced_cropped.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T00:01:18+07:00",
       "language": "en",
       "tags": [
         "General"
