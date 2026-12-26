@@ -5,9 +5,16 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:18:03 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 05:18:03 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:32:30 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 10:32:30 +0700</pubDate>
     
+            <item>
+                <title>PlayStation Plus Members Have 10 Days Left To Claim 2 Iconic Gaming Classics</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/playstation-plus-members-have-10-days-left-to-claim-2-iconic-gami-244.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/playstation-plus-members-have-10-days-left-to-claim-2-iconic-gami-244.html</guid>
+                <pubDate>Sat, 26 Dec 2026 10:09:33 +0700</pubDate>
+                <description>Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking n...</description>
+            </item>
             <item>
                 <title>Prediction: This Will Be the Top-Performing "Magnificent Seven" Stock in 2027 (Hint: It's Not Nvidia)</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-181.html</link>
@@ -49,20 +56,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-amd-zen-1-to-zen-4-cpus-to-get-performance-boost-af-158.html</guid>
                 <pubDate>Fri, 25 Dec 2026 18:44:57 +0700</pubDate>
                 <description>It has been revealed that linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster. Meta engineer Kiryl Shutsemau’s patch dubbed x86/mm: Remove the zapped-entry checks works its memory magic on AMD processors based on Zen 1, 2, 3, a...</description>
-            </item>
-            <item>
-                <title>Latest Update: How do you self-host a vision-language model, and what GPU does it need?</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/latest-update-how-do-you-self-host-a-vision-language-model-and-wh-40.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-how-do-you-self-host-a-vision-language-model-and-wh-40.html</guid>
-                <pubDate>Fri, 25 Dec 2026 07:22:42 +0700</pubDate>
-                <description>Recent findings suggest that serve a vision-language model with vLLM or SGLang, and size the GPU for its weights plus its image tokens, which run to hundreds or thousands per image. On Nodus, Qwen2.5-VL-7B-Instruct and its 16.58 GB of BF16 weights fit a 48 GB NVIDIA L40S, listed ...</description>
-            </item>
-            <item>
-                <title>Trump indicates he will sign chip-focused Export Controls Modernization Act</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/trump-indicates-he-will-sign-chip-focused-export-controls-moderni-29.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/trump-indicates-he-will-sign-chip-focused-export-controls-moderni-29.html</guid>
-                <pubDate>Fri, 25 Dec 2026 06:42:30 +0700</pubDate>
-                <description>UPDATED 18:42 EST / DECEMBER 24 2026. U.S. President Donald Trump today said he looks to sign the chip export legislation passed by Congress on Monday. Industry observers note that “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News...</description>
             </item>
 </channel>
 </rss>

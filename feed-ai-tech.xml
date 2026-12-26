@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:18:03 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 05:18:03 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:32:30 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 10:32:30 +0700</pubDate>
     
+            <item>
+                <title>Latest Update: We Timed vLLM on 5 Rented Cloud GPUs (95 Runs): Where the KV-Cache Cliff Breaks Consumer Cards</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/latest-update-we-timed-vllm-on-5-rented-cloud-gpus-95-runs-where--254.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-we-timed-vllm-on-5-rented-cloud-gpus-95-runs-where--254.html</guid>
+                <pubDate>Sat, 26 Dec 2026 10:28:29 +0700</pubDate>
+                <description>In a recent development, every GPU benchmark chart on the internet mixes engines, prompt lengths, quantization builds, and concurrency levels. When you are picking a cloud GPU to serve an open-weight LLM in production, two questions actually decide your monthly bill:. On December...</description>
+            </item>
+            <item>
+                <title>Claude 3D Builds Beta: Describe an Object, Simulate It, Then Print It</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/claude-3d-builds-beta-describe-an-object-simulate-it-then-print-i-256.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/claude-3d-builds-beta-describe-an-object-simulate-it-then-print-i-256.html</guid>
+                <pubDate>Sat, 26 Dec 2026 10:26:58 +0700</pubDate>
+                <description>Industry observers note that claude 3D Builds beta turns a plain description into a 3D model you can change, test in a simulation, and export for a 3D printer. Anthropic launched it on December 21, 2026 as a new type of artifact, available in beta on Claude Pro, Max, and Ultra ai...</description>
+            </item>
             <item>
                 <title>Breaking: Increase Output Resolution for Customer-Facing AI Features: Verified Inputs</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-increase-output-resolution-for-customer-facing-ai-featur-218.html</link>
@@ -98,20 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/3-stocks-for-2027-with-moats-ai-cant-copy-96.html</guid>
                 <pubDate>Fri, 25 Dec 2026 18:45:02 +0700</pubDate>
                 <description>By Neil Patel – Dec 25, 2026 at 6:45AM EST. 10 stocks we like better than Ferrari ›. It has been revealed that artificial intelligence (AI) gets all the attention these days. Investors are chasing the companies that build it, and they're nervous about the ones it might replace. A...</description>
-            </item>
-            <item>
-                <title>Latest Update: A two-card regression test for an AI coding agent’s CSS change</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/latest-update-a-two-card-regression-test-for-an-ai-coding-agents--41.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-a-two-card-regression-test-for-an-ai-coding-agents--41.html</guid>
-                <pubDate>Fri, 25 Dec 2026 07:21:40 +0700</pubDate>
-                <description>A list with one card looks exactly the same with a 4px gap and a 16px gap. That makes it a terrible test fixture for a spacing change. It also explains how an agent can send a convincing screenshot while a layout bug slips through review. It has been revealed that kiteline lets y...</description>
-            </item>
-            <item>
-                <title>Latest Update: Your AI Coach Just Got Real: Building an Autonomous Health Agent with HealthKit &amp; LangChain</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/latest-update-your-ai-coach-just-got-real-building-an-autonomous--44.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-your-ai-coach-just-got-real-building-an-autonomous--44.html</guid>
-                <pubDate>Fri, 25 Dec 2026 07:19:00 +0700</pubDate>
-                <description>We are currently living in the era of "quantified self," yet most of us are drowning in data without any actionable insights. You track your HRV (Heart Rate Variability), your sleep stages, and your steps, but does your environment actually adapt to that data? Probably not. In th...</description>
             </item>
 </channel>
 </rss>
