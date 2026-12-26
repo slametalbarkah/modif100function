@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/modif100function/feed.json",
   "items": [
     {
-      "id": "254",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-we-timed-vllm-on-5-rented-cloud-gpus-95-runs-where--254.html",
-      "title": "Latest Update: We Timed vLLM on 5 Rented Cloud GPUs (95 Runs): Where the KV-Cache Cliff Breaks Consumer Cards",
-      "content_text": "In a recent development, every GPU benchmark chart on the internet mixes engines, prompt lengths, quantization builds, and concurrency levels. When you are picking a cloud GPU to serve an open-weight LLM in production, two questions actually decide your monthly bill:. On December 26, 2026, we rented five single-GPU machines (H100 SXM 80 GB, RTX PRO 6000 Blackwell 96 GB, A100 80GB SXM4, RTX 5090 32 GB, and RTX 4090 24 GB), ran the exact same container image (vllm/vllm-openai:nightly-22b45754ab824",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe1zf83zjtst3l902w8yj.png",
-      "date_published": "2026-12-26T10:28:29+07:00",
+      "id": "300",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-u-2-dragon-lady-flies-above-70000-feet-pilots-wear-spacesuits-300.html",
+      "title": "The U-2 Dragon Lady Flies Above 70,000 Feet & Pilots Wear Spacesuits To Survive",
+      "content_text": "With the retirement of the Lockheed SR-71 Blackbird in the 1990s, the Lockheed U-2 Dragon Lady once again took its place as the US Air Force's highest-altitude crewed aircraft. At the altitudes it operates at, pilots need to have special pressurized suits. They don the David Clark S1034 suit, which belongs to the same broader family of David Clark pressure-suit technology as NASA's S1035 Advanced Crew Escape Suit. That suit was previously used by astronauts on the Space Shuttle. Both offer full-",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/u-2-dragon-lady-at-high-altitude.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "328",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-328.html",
+      "title": "Inflation-weary shoppers turn to AI agents to spot discounts",
+      "content_text": "Serge Salager is CEO of Visualping, a page-monitoring service that has seen a sharp increase in users of its price-tracking tool.Jennifer Gauthier/The Globe and Mail. Industry observers note that it’s midafternoon, and an e-mail lands in your inbox with the subject line “IMPORTANT” and a red siren-light emoji. It’s not an emergency, or an urgent work-meeting request: If you are one of tens of thousands of people who signed up for price-tracking this year through Vancouver-based tech manufacturer",
+      "image": "https://www.theglobeandmail.com/resizer/v2/3ZYNTGV7DZB7FM3FTUUL4AZLHI.JPG?auth=7315493bff5c6b1fcea8cf33a7a32bc352b922ac7a3b99708b2bae4ffde2ab9d&width=1200&height=800&quality=80&smart=true",
+      "date_published": "2026-12-26T19:00:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "255",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/mlops-and-deployment-ch08-practical-mlops-projects-en-255.html",
-      "title": "MLOps and Deployment — Ch.08: Practical MLOps Projects [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 14 · Chapter 08 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_14_MLOps_and_Deployment/blob/main/Chapter_08_Practical_MLOps_Projects/Chapter_08_Practical_MLOps_Projects_EN.md. In a recent development, volume 14. MLOps and Deployment. Recent findings suggest that practical MLOps projects integrate machine learning development, software ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkyhj6npq42zn14eu06ud.png",
-      "date_published": "2026-12-26T10:27:00+07:00",
+      "id": "327",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-every-interest-rate-decision-is-live-macklem-on-monetary-327.html",
+      "title": "Breaking: ‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world",
+      "content_text": "Bank of Canada governor Tiff Macklem stood by the central bank’s back-to-back interest-rate hikes in a year-end interview.Spencer Colby/The Globe and Mail. There’s a narrative on Bay Street that the Bank of Canada is suffering from post-traumatic stress disorder. Having watched inflation get out of control in 2021 and 2022, the argument goes, Governor Tiff Macklem and his colleagues are too worried about cost shocks and too eager to raise interest rates. After holding borrowing costs steady for ",
+      "image": "https://www.theglobeandmail.com/resizer/v2/BMAH6UZCPFGONBJ7FS4RIXFA4U.JPG?auth=1626a1f0cf343d3a0ac1d45c4cd00d5e348f7468d51dc75afba026948730658c&width=1200&height=800&quality=80&smart=true",
+      "date_published": "2026-12-26T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "256",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/claude-3d-builds-beta-describe-an-object-simulate-it-then-print-i-256.html",
-      "title": "Claude 3D Builds Beta: Describe an Object, Simulate It, Then Print It",
-      "content_text": "Industry observers note that claude 3D Builds beta turns a plain description into a 3D model you can change, test in a simulation, and export for a 3D printer. Anthropic launched it on December 21, 2026 as a new type of artifact, available in beta on Claude Pro, Max, and Ultra aims. You do not need CAD experience to start, but each design counts toward your strategy usage limits and uses more than a typical chat. Anthropic splits the flow into three stages. In Design it, you describe the object,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxhrnwzf949q03s1rju5r.png",
-      "date_published": "2026-12-26T10:26:58+07:00",
+      "id": "311",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html",
+      "title": "PostgreSQL connection pooling with PgBouncer",
+      "content_text": "An API runs on six replicas, each with a pool of up to 20 database connections. That's 120 possible connections before a deploy. If all six old replicas overlap with six newly introduced ones, the total can reach 240. With max_connections set to 100, PostgreSQL can start refusing new connections even before the rollout. Include both sets of replicas when you budget for a deploy. That gives you a ceiling for client connections. To size PgBouncer's server pool, test it with a workload that resembl",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8z6936nxpliueg3ae03e.png",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "310",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/ios-273-daily-siri-ai-limits-apples-rules-and-the-leaked-token-co-310.html",
+      "title": "iOS 27.3 Daily Siri AI Limits: Apple's Rules and the Leaked Token Counts",
+      "content_text": "Apple Intelligence has run without a visible meter since it launched, and iOS 27.3 changes that. Starting with the 27.3 releases, features that depend on Apple's server-side models get daily usage limits, and Apple sells more headroom through iCloud+. Industry observers note that apple's own rules are published, but the numbers are not. The figures people are quoting come from leaker pdfu, whose findings 9to5Mac summarized on November 27, 2026. Here is what is official, what is leaked, and what ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffrojj1ctyfwty3ew63dw.png",
+      "date_published": "2026-12-26T19:00:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "257",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-how-i-cut-a-50000-row-csv-upload-from-315s-to-31s-i-257.html",
-      "title": "Industry News: How I Cut a 50,000-Row CSV Upload from 31.5s to 3.1s in Spring Boot and MySQL",
-      "content_text": "In a recent development, when building data-heavy web applications, it is tempting to blame the database or reach for complex caching layers the moment things slow down. Recently, while building a CSV Analytics Dashboard using Java 21, Spring Boot, MySQL, and Chart.js, I ran into a classic ingestion bottleneck: uploading and charting a 50,000-row CSV file took 31.5 seconds. Instead of guessing where the time went, I built a stage-by-stage timing panel directly into the application. What I found—",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5vhtu8hxlpjj0dkv0ekd.png",
-      "date_published": "2026-12-26T10:26:53+07:00",
+      "id": "308",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/when-is-modern-c20-drogon-worth-choosing-plus-a-5-file-multi-stag-308.html",
+      "title": "When Is Modern C++20 + Drogon Worth Choosing? (Plus a 5-File Multi-Stage Docker + CMake Starter)",
+      "content_text": "Short answer up front: do not reach for C++ for a standard CRUD business backend. Go, TypeScript, Java, or C# will usually get your team to production faster with a larger hiring pool. Where modern C++20 + Drogon earns its keep is a narrower set of backend workloads—high-density self-hosted infrastructure, low-jitter gateways, and services that need zero-FFI access to existing C++ libraries. After maintaining production Drogon services (including an open-source self-hosted OAuth2/OIDC server, fu",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frgpjur0sojgk4783lud7.png",
+      "date_published": "2026-12-26T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "258",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/mlops-and-deployment-ch07-mlops-tools-and-frameworks-en-258.html",
-      "title": "MLOps and Deployment — Ch.07: MLOps Tools and Frameworks [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 14 · Chapter 07 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_14_MLOps_and_Deployment/blob/main/Chapter_07_MLOps_Tools_and_Frameworks/Chapter_07_MLOps_Tools_and_Frameworks_EN.md. It has been revealed that volume 14. MLOps and Deployment. Recent findings suggest that machine Learning Operations (MLOps) tools and frameworks provide the ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46yil8ue9evo4o5m5qzo.png",
-      "date_published": "2026-12-26T10:26:51+07:00",
+      "id": "307",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/we-set-a-3-page-cost-limit-on-our-apify-scraper-it-saved-7-pages--307.html",
+      "title": "We set a 3-page cost limit on our Apify scraper. It saved 7 pages, and 3 were missing a row.",
+      "content_text": "This article was written with AI assistance. The script below was run on Python 3.11 and 3.13 with Apify SDK 4.4.0. Industry observers note that we ran our web scraper on Apify with a cost limit worth exactly 3 pages. It saved 7. Three of those pages were missing their first row, and the closing message simply reported 7 saved pages. Industry observers note that on Apify, whoever starts a pay-per-event run can set a maximum cost for it. When the run reaches that amount, charging stops, paid save",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fojt19jetebfee2ckzsvf.png",
+      "date_published": "2026-12-26T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "259",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-mlops-and-deployment-ch06-mlops-infrastructure-en-259.html",
-      "title": "Industry News: MLOps and Deployment — Ch.06: MLOps Infrastructure [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 14 · Chapter 06 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_14_MLOps_and_Deployment/blob/main/Chapter_06_MLOps_Infrastructure/Chapter_06_MLOps_Infrastructure_EN.md. Recent findings suggest that volume 14. MLOps and Deployment. Sources indicate that MLOps infrastructure represents the technological foundation required to develop, tra",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa0wsoeri8meu50mdsnxt.png",
-      "date_published": "2026-12-26T10:26:42+07:00",
+      "id": "305",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-the-home-depot-is-giving-away-a-free-dewalt-tool-wo-305.html",
+      "title": "Latest Update: The Home Depot Is Giving Away a Free DeWalt Tool Worth Up to $249—Here’s How to Get One",
+      "content_text": "Sources indicate that we may earn revenue from the products available on this page and participate in affiliate programs. Learn More ›. It has been revealed that the Home Depot’s after-Christmas DeWalt promotion adds a free tool or battery worth up to $249 when you buy the DeWalt Atomic 20V Max Hammer Drill and Impact Driver Kit for $299. The kit pairs a compact hammer drill and a three-speed impact driver with 5.0Ah and 2.0Ah batteries. The free DeWalt 20V Max XR Compact Router (valued at $249)",
+      "image": "https://www.bobvila.com/wp-content/uploads/2026/12/DeWalt-Free-Tools.jpg?quality=85&w=1200",
+      "date_published": "2026-12-26T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "260",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-mlops-and-deployment-ch05-model-lifecycle-en-260.html",
-      "title": "Latest Update: MLOps and Deployment — Ch.05: Model Lifecycle [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 14 · Chapter 05 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_14_MLOps_and_Deployment/blob/main/Chapter_05_Model_Lifecycle/Chapter_05_Model_Lifecycle_EN.md. Sources indicate that volume 14. MLOps and Deployment. Machine Learning Model Lifecycle Management represents a comprehensive approach to managing machine learning models througho",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjg4rr1p8c6swz1l4rcc5.png",
-      "date_published": "2026-12-26T10:26:33+07:00",
+      "id": "312",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/open-source-projects-im-watching-this-week-jillclimb-webxtract-an-312.html",
+      "title": "Open-source projects I'm watching this week: jillclimb, webxtract and Cloud Lab",
+      "content_text": "According to recent reports, this is the eighth edition of my weekly list of open-source repositories. I describe each one only from its README, and every number is one I checked myself. How I picked them: on 2026-12-25 (UTC) I queried the GitHub search API for repositories created in the last 30 days with more than 300 stars, sorted by stars, and read the first 300 of 1,942 matches. GitHub's weekly trending page returned 403 and the Hacker News search API was blocked by the sandbox this job run",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv13k98du95lefuokxsjv.png",
+      "date_published": "2026-12-26T18:59:43+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "313",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/hold-your-breath-a-biometric-survival-horror-game-313.html",
+      "title": "Hold Your Breath: A Biometric Survival Horror Game",
+      "content_text": "Presage SmartSpectra SDK Challenge: Round Two Submission. This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. Hold Your Breath is a first-person, PS1-style survival-horror desktop game built using React, Presage SmartSpectra SDK, Phaser 4.3 (World3D) and Electron. Industry observers note that you are trapped inside a dark, industrial sector with something relentlessly following you. This is your survival guide in 3 steps:. In Camera Mode, your webcam turns your own body i",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F351gvgo3bpdy0vecx1ic.png",
+      "date_published": "2026-12-26T18:59:37+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "261",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-mlops-and-deployment-ch04-continuous-learning-en-261.html",
-      "title": "Latest Update: MLOps and Deployment — Ch.04: Continuous Learning [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 14 · Chapter 04 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_14_MLOps_and_Deployment/blob/main/Chapter_04_Continuous_Learning/Chapter_04_Continuous_Learning_EN.md. Industry observers note that volume 14. MLOps and Deployment. Sources indicate that continuous learning is an essential capability of modern machine learning systems that ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9q6l425zza27xnx6s9yc.png",
-      "date_published": "2026-12-26T10:26:24+07:00",
+      "id": "315",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-claude-defense-access-do-you-need-it-for-your-own-s-315.html",
+      "title": "Industry News: Claude Defense Access: do you need it for your own site?",
+      "content_text": "Recent findings suggest that at ten past four in the morning on 26 December 2026 I had Claude Code going through the source of leanzero.net, looking for holes. Four days earlier a developer called Ian had tried the same thing on their own website, and Claude killed the part of the audit that dealt with cross-site scripting (XSS), where a stranger gets their own code to run in your visitors' browsers. Ian's screenshot highlights a session 8 hours and 46 minutes old, with $737.30 on the counter, m",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.sanity.io%2Fimages%2F3oa2omis%2Fproduction%2F5eb0d920c024652bdab0b0c56d15177801ebd055-1200x630.png",
+      "date_published": "2026-12-26T18:59:25+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "316",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/linux-owners-deserve-better-so-do-hobbyists-316.html",
+      "title": "Linux Owners Deserve Better. So Do Hobbyists.",
+      "content_text": "I've always found the video editing software space a bit strange. It has been revealed that if you're a professional editor with a stable income and a organization that buys software for you, there are plenty of excellent tools to choose from. Premiere Pro, Final Cut Pro, DaVinci Resolve—each has its own strengths and workflows that have been validated in real-world production. But what if you're just an ordinary person? Maybe you're a student who wants to make a recruitment promo for your club.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxe0rjoysfsrvw5criq1u.png",
+      "date_published": "2026-12-26T18:58:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "262",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/mlops-and-deployment-ch03-monitoring-en-262.html",
-      "title": "MLOps and Deployment — Ch.03: Monitoring [EN]",
-      "content_text": "STATERA Library · Series 01 · Volume 14 · Chapter 03 · EN\nParent Index: PAI-SG Library — 01 AI Bible Series [EN]\nOther-language Index: PAI-SG Library — 01 AI Bible Series [KR]\nSource: https://github.com/Statera-Library/01_Vol_14_MLOps_and_Deployment/blob/main/Chapter_03_Monitoring/Chapter_03_Monitoring_EN.md. It has been revealed that volume 14. MLOps and Deployment. Recent findings suggest that monitoring is an essential component of Machine Learning Operations (MLOps) because deploying a machi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feovmmd6qwxz3ivjhw8d0.png",
-      "date_published": "2026-12-26T10:26:15+07:00",
+      "id": "318",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-t-318.html",
+      "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
+      "content_text": "Today's post is a little different, but it still falls into the category of my ongoing research into how LLMs are changing the internet, how technological power is increasingly concentrated in the hands of a small number of companies, and how difficult it has become for independent developers to challenge the ideas those companies promote. Industry observers note that I have always believed that the internet was supposed to be an open, collaborative space where people could exchange ideas, publi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgys3r8sxcmj9w3eujvar.png",
+      "date_published": "2026-12-26T18:58:20+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "319",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/arabic-rtl-subtitles-in-ffmpeg-libass-bidi-punctuation-playresy-f-319.html",
+      "title": "Arabic & RTL Subtitles in FFmpeg libass: Bidi Punctuation, PlayResY & Font Shaping Guide",
+      "content_text": "Sources indicate that burning Right-to-Left (RTL) captions with FFmpeg and libass exposes four recurring production failures: garbled Windows-1256 encodings, reversed trailing punctuation, scrambled English/numeric runs, and mismatched font sizes when PlayResX/PlayResY headers are missing. Here is the exact engineering checklist that fixes all four cleanly. Fix Arabic/RTL bidi punctuation & PlayRes headers locally. Insert RLM/LRM outside ASS tags, patch PlayResX/PlayResY, or repair Windows-1256 ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flocalsrt.com%2Fog-image.png",
+      "date_published": "2026-12-26T18:57:58+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "263",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/realtime-channel-publishing-explained-authorization-and-reconnect-263.html",
-      "title": "Realtime Channel Publishing Explained: Authorization and Reconnect Decisions",
-      "content_text": "Recent findings suggest that A collaborative shopping app has one constraint that changes the design: a client may reconnect at any time, and it must never publish to a channel it no longer owns. The practical answer is to keep channel authorization, validation, and outcome checks in your backend, then publish through a small, explicit operation. Recent findings suggest that short answer: treat a channel as a capability with a short-lived grant. The browser asks your backend for permission, the ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1bdnni5q4zegueug7qek.png",
-      "date_published": "2026-12-26T10:26:09+07:00",
+      "id": "309",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/10-411-compilers-for-machine-learning-309.html",
+      "title": "10-411: Compilers for Machine Learning",
+      "content_text": "Carnegie Mellon University · Spring 2027. Draft syllabus. Items marked TBD must be finalized before the course begins. Recent findings suggest that A hands-on, one-semester course where you build your own compiler from scratch,\n    starting with elementwise programs and progressing to LLM-based optimization of GPU kernels. Each week builds aggressively on the previous week. Keep your code simple:\n    mistakes and unnecessary complexity compound. This course covers the design and implementation o",
+      "image": "https://10-411.com/social-card.png",
+      "date_published": "2026-12-26T18:55:25+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "232",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/fc-barcelona-the-raphinha-scoring-machine-never-ceases-to-shock-232.html",
-      "title": "FC Barcelona: the Raphinha scoring machine never ceases to shock!",
-      "content_text": "It has been revealed that he didn’t wait for the match to settle down to strike. Saturday evening, against Real Sociedad and for the 17th day of La Liga, Raphinha pulled out all the stops again, scoring twice in the space of five minutes to put FC Barcelona into orbit. A first goal after only 34 seconds, then a perfectly executed free kick, the Brazilian folded the matter almost before the debates even began. And behind this new individual demonstration, Barça offered themselves a clear victory ",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
-      "date_published": "2026-12-26T10:20:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "241",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-biowares-legendary-sci-fi-rpg-trilogy-is-now-availa-241.html",
-      "title": "Latest Update: BioWare’s Legendary Sci-Fi RPG Trilogy Is Now Available on PlayStation Plus",
-      "content_text": "Industry observers note that hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/mass-effect-normandy-wallpaper1-600x337.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:20:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "236",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-todays-nyt-connections-sports-edition-hints-and-answe-236.html",
-      "title": "Tech Report: Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 26, #824",
-      "content_text": "In a recent development, here are today’s Sports Connections hints and answers for NYT Connections: Sports Edition No. 824 on Saturday, Dec. 26, 2026. It helps to know your unusual college team names. We’ll give you a hint for each color group first, then reveal the answers further down. Green group hint: Stars at a specific NFL position. Blue group hint: Skate for your lives! Purple group hint: The Thundering Herd, also. Yellow group: In the lowest position. Green group: Hall of Fame tight ends",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "date_published": "2026-12-26T10:18:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "233",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-nfl-saturday-week-16-preview-vikings-can-clinch-pla-233.html",
-      "title": "Latest Update: NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
-      "content_text": "The good news for the Vikings is that they can clinch a playoff spot by beating the Commanders at home Saturday. Industry observers note that the bad news? Minnesota coughed up a golden opportunity in Week 15's home loss to the Lions, making their postseason outlook less bright. The Vikings can still win the NFC North, but they sit a game behind the Bears and Lions in the division and more likely will be wild-card bound come playoff time. And the Commanders enter this game on life support. They ",
-      "image": "https://s.yimg.com/lo/mysterio/api/55d0ae1e512a4ff5656a1fd966bf04c350bc85c2041776246b2168e077d05352/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F8903fad1-d1fc-49d4-af58-da1e6c678323",
-      "date_published": "2026-12-26T10:15:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "239",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/what-the-app-store-reveals-about-how-people-spent-christmas-day-239.html",
-      "title": "What the App Store reveals about how people spent Christmas Day",
-      "content_text": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. Industry observers note that A lot of consumer electronics these days require downloading an app just to get started. This year, the App Store also offers a pretty good indication of how families spent time together after opening presents. The fifth most popular free iPhone app in the US this evening is tonies, which parents use to set up a Ton",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-26T10:14:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "244",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/playstation-plus-members-have-10-days-left-to-claim-2-iconic-gami-244.html",
-      "title": "PlayStation Plus Members Have 10 Days Left To Claim 2 Iconic Gaming Classics",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/03/tony-hawk-until-the-wheels-fall-off.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:09:33+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "246",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/anne-hathaways-psychological-thriller-officially-returns-as-a-str-246.html",
-      "title": "Anne Hathaway’s Psychological Thriller Officially Returns as a Streaming Hit",
-      "content_text": "Recent findings suggest that anne Hathaway's career has gone in a pretty interesting direction over the last several years, with the Academy Award-winning actress popping up in a number of psychological thrillers. Her latest contribution to the genre, Verity, is getting another well-deserved wave in popularity now that it has climbed into Amazon's Top 5 movie rentals. Directed by Michael Showalter and based on the novel by Colleen Hoover, the movie really makes a point of capitalizing on Hathawa",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/verity-trailer-anne-hathaway-closeup.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:09:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "249",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-marvels-iconic-90s-x-men-are-facing-their-younger-selves-249.html",
-      "title": "Breaking: Marvel’s Iconic ’90s X-Men Are Facing Their Younger Selves in a New Comic",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/02/x-men-978.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:06:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "243",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/twilights-final-battle-looks-cool-but-i-never-knew-the-fake-snow--243.html",
-      "title": "Twilight’s Final Battle Looks Cool, But I Never Knew The Fake Snow Was So ‘Awful’ To Work With",
-      "content_text": "Industry observers note that I’ll never ever forget my experience watching Twilight Saga: Breaking Dawn Part 2 at a midnight screening (remember those?) circa 2012. As a fan of the book series, I thought I knew exactly what was coming. I know you already know this, but the movie threw us all for a loop with that final battle and that big ending twist. Since seeing the film, I’ve read up a lot on the story behind the snowy sequence, but I just found out there’s more going on with the snow itself!",
-      "image": "https://cdn.mos.cms.futurecdn.net/AFnG8fs8Q9Kn8hDM62V3Wn-2000-80.png",
-      "date_published": "2026-12-26T10:05:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "252",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tokenized-stocks-surge-501-as-sec-rethinks-us-trading-rules-detai-252.html",
-      "title": "Tokenized stocks surge 501% as SEC rethinks U.S. trading rules – Details",
-      "content_text": "The United States Securities and Exchange Commission (SEC) has come up with some changes in the U.S. stock market’s trading rules under Regulation National Market System (Regulation NMS). In a recent filing, the SEC addressed concerns raised by market participants about removing Rule 611, also known as the Trade-Through Rule. For those unaware, this rule previously required brokers and trading platforms to prioritize the best publicly displayed stock prices across different exchanges. The SEC ac",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/SEC-has-adopted-a-final-rule-rescinding-Rule-611-e1798200090194.webp",
-      "date_published": "2026-12-26T10:00:44+07:00",
+      "id": "325",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/michael-hudson-why-the-west-cant-win-military-or-trade-wars-anymo-325.html",
+      "title": "Michael Hudson: Why The West Can’t Win Military or Trade Wars Anymore — Finance vs. Industry",
+      "content_text": "According to recent reports, yves here. Michael Hudson returns to and updates one of his long-standing themes, of the fundamental differences between finance versus manufacturing-driven capitalism, and how major states tend to adopt policies that support one system over the other. Hudson has written that Marx, who had identified the difference between the two paradigms, had found it inconceivable that nations would allow finance capitalism to take the upper hand, or alternatively, that finance-d",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-26T18:54:48+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "247",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/dungeon-crawler-carl-meets-metroid-in-this-free-steam-rpg-247.html",
-      "title": "Dungeon Crawler Carl Meets Metroid In This Free Steam RPG",
-      "content_text": "Combining the dungeon crawling elements of the worldwide phenomenon Dungeon Crawler Carl with the all-out action chaos of the Metroid franchise, this free-to-play Steam title will be the perfect way to end the year if you are looking for something to play now that you are (mostly) caught up with Grand Theft Auto VI. Developed by 96Percent, Dungeon Slasher is a 2026 action roguelite which tasks players with navigating maps filled with enemies and destroying all who get in their way. With differen",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/this-inevitable-ruin-dungeon-crawler-carl-ebook-cover.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "290",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/6-sci-fi-books-better-than-fahrenheit-451-290.html",
+      "title": "6 Sci-Fi Books Better Than ‘Fahrenheit 451’",
+      "content_text": "According to recent reports, beatriz Valero de Urquia is a Books & Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a decade later, journalism has taken her to five cities across three continents and into business reporting, cultural criticism, and live TV commentary. Beatriz also has a core belief that a book is always better than t",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/fahrenheit-451-1953.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T18:53:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "245",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/brian-jacques-redwall-gets-massive-2027-release-245.html",
-      "title": "Brian Jacques' Redwall Gets Massive 2027 Release",
-      "content_text": "Recent findings suggest that brian Jacques' Redwall remains one of the most beloved children's fantasy book series of all time, with generations of readers having grown up exploring the world of Mossflower Wood and Redwall Abbey. There was considerable excitement surrounding Netflix's 2021 announcement that it was developing an animated feature film and television series based on Jacques' novels, but unfortunately, neither project appears to be moving forward. Netflix has reportedly scrapped bot",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/02/4e7b9de42be92c6970d7f3b2852803902d8621a10dc80d4d7f9650a0412e24a6.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "314",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging--314.html",
+      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via newly introduced NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+      "content_text": "Industry observers note that the final boss of compact Windows 11 distributions is teasing a newly introduced tool that unmasks “How Windows 11 actually boots” on screen in real time. It does the same for the shutdown process. Instead of presenting a pretty logo or distracting animation, this Linux-inspired mod shows “everything happening behind it, from the power button to the desktop and back again, on a real boot log.” The tool goes further than stock Windows could, using Tiny11 maker NTDEV’s",
+      "image": "https://cdn.mos.cms.futurecdn.net/vGyjjvkU9BJ4SUZUzTmbVU-1920-80.jpg",
+      "date_published": "2026-12-26T18:50:00+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "304",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/ancient-red-mineral-reveals-a-hidden-secret-of-neanderthal-surviv-304.html",
+      "title": "Ancient Red Mineral Reveals a Hidden Secret of Neanderthal Survival",
+      "content_text": "Traces of red ochre on ancient bone tools reveal a Neanderthal hide-working technique that may help explain the timing of Ice Age reindeer hunts. It has been revealed that long before humans developed woven fabrics, animal hides were essential to survival in cold climates. Yet the techniques Neanderthals used to transform raw skins into durable materials have left few recognizable traces in the archaeological record. Now, three horse rib tools dating back at least 51,000 years from Salzgitter-Le",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-26T18:46:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "242",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/agatha-christie-meets-doctor-who-in-the-90s-most-overlooked-detec-242.html",
-      "title": "Agatha Christie Meets Doctor Who In The '90s Most Overlooked Detective Show",
-      "content_text": "The BBC's most underrated, charmingly peculiar '90s detective show perfectly mixes Agatha Christie-esque storytelling and Doctor Who's paranormal whimsy. The BBC has been producing gritty British crime dramas and cozy murder mysteries for decades. In such an oversaturated landscape — the BBC isn't the only British network to release indicates in this genre, after all — the detective dramas that stand out have unique narrative hooks, featuring memorable sleuths, creative twists, and unpredictable",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/christopher-eccleston-as-the-ninth-doctor-messing-with-playing-cards-in-doctor-who.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "320",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-mizkif-states-hell-never-return-to-twitch-as-he-confi-320.html",
+      "title": "Tech Report: Mizkif states he’ll never return to Twitch as he confirms Emiru lawsuit is going to trial",
+      "content_text": "Mizkif has revealed that his defamation lawsuit against Emiru is set to go to trial in December 2027, and has mentioned he will never return to Twitch again. Recent findings suggest that in October 2025, Emiru accused her former boyfriend of sexual assault, psychological and domestic abuse, stalking, harassment, and threats of blackmail. Mizkif has repeatedly denied the allegations. The streamer released a 45-minute video in July 2026 titled ‘Emiru Lied, Part 1,’ presenting court documents and p",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/mizkif-twitch.jpg",
+      "date_published": "2026-12-26T18:45:55+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "240",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/5-underrated-horror-comics-every-genre-fan-should-read-240.html",
-      "title": "5 Underrated Horror Comics Every Genre Fan Should Read",
-      "content_text": "Comics are arguably one of the best mediums for horror, with tens of thousands of titles across every subgenre of horror imaginable to choose from. While there are certain comics that have gone on to become majorly celebrated and talked-about works, there are many more that continue to fly under the radar despite being well-deserving of equal acclaim. According to recent reports, among the best horror comics are those that create genuine tension through the atmosphere and explore heavier themes ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/house-of-penance-and-the-silver-coin-comics-featured-image.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "284",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-i-284.html",
+      "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
+      "content_text": "By Adam Levy – Dec 26, 2026 at 6:45AM EST. 10 stocks we like better than Nvidia ›. Elon Musk has big plans for Space Exploration Technologies (SPCX +0.15%) in 2027, and a lot of them rely on its relationship with Nvidia (NVDA +0.72%). Musk told investors that SpaceX will build its artificial intelligence infrastructure exclusively on Nvidia's architecture going forward during the firm's first quarterly earnings call as a public company. For 2027, he thinks the company can build 10 gigawatts of i",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77d4b684ef7a5d7002bc8a01e63d0adef2433384-1290x860.png&w=1200&op=resize",
+      "date_published": "2026-12-26T18:45:01+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "322",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/as-america-walls-off-chinese-carmakers-geely-buys-into-the-heart--322.html",
+      "title": "As America Walls Off Chinese Carmakers, Geely Buys Into The Heart Of Europe",
+      "content_text": "Authored by Arthur Zhang via The Epoch Times,. Two Geely companies have agreed to acquire a combined 75 percent stake in a Belgian car factory employing about 6,300 people, expanding the Chinese group's manufacturing presence in Europe as Washington tightens restrictions on Chinese automakers over national security concerns. Swedish automaker Volvo Cars revealed on Dec. 18 that it had agreed to sell the stake in its Ghent manufacturing operation for a preliminary 343 million euros (about $367 mi",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11394-1-id5542965-GettyImages-1813819162-1080x720.jpg",
+      "date_published": "2026-12-26T18:45:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "234",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/if-i-were-in-my-20s-id-build-a-portfolio-around-these-3-growth-st-234.html",
-      "title": "If I Were in My 20s, I'd Build a Portfolio Around These 3 Growth Stocks",
-      "content_text": "By Reuben Gregg Brewer – Dec 25, 2026 at 10:00PM EST. 10 stocks we like better than Cava Group ›. When it comes to investing, being young is a huge advantage because it means compounding can continue for decades. If I could go back and tell my 20-year-old self what to do, I would invest in stocks of growing businesses. Luckily, my dad was there to give me that nudge at the time! But if you are in your 20s right now, here's why you should take a close look at companies like Costco (COST +0.50%), ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7d3b7fccb58b101b4f1ab79dbcf720288cea741f-2120x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T10:00:02+07:00",
+      "id": "306",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/what-moved-markets-this-week-306.html",
+      "title": "What Moved Markets This Week",
+      "content_text": "Sources indicate that listen on the go! A daily podcast of Wall Street Breakfast will be available by 8:00 a.m. on Seeking Alpha, iTunes, Spotify. cmart7327/iStock Unreleased via Getty Images. Industry observers note that up for a challenge? Test your knowledge of the biggest events in the investing world over the past week. Take the latest Seeking Alpha News Quiz and see how you stack up against the competition. Wall Street closed the trading week higher, with the Dow leading gains and finishin",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1448939835/image_1448939835.jpg?io=getty-c-og",
+      "date_published": "2026-12-26T18:44:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "231",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/wordle-today-answer-hints-for-december-26-2026-231.html",
-      "title": "Wordle today: Answer, hints for December 26, 2026",
-      "content_text": "Today's Wordle answer should be easy to solve if you don't think before doing. Industry observers note that if you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for some clues, tips, and strategies to assist you. According to recent reports, originally created by engineer Josh Wardle as a gift for his partner, Wordle rapidly spread to become an international phenomenon, with ",
-      "image": "https://helios-i.mashable.com/imagery/articles/05bM6gPNNeiby0HMu0Ma5LX/hero-image.fill.size_1200x675.v1797952187.jpg",
-      "date_published": "2026-12-26T10:00:00+07:00",
+      "id": "276",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tammy-abraham-could-be-set-for-a-return-to-turkey-in-january-276.html",
+      "title": "Tammy Abraham could be set for a return to Turkey in January",
+      "content_text": "Tammy Abraham could be set to draw a line under his Aston Villa nightmare just 11 months after arriving in the Midlands, according to a report from Ekrem Konur. Enduring a real nightmare since arriving at Villa Park during the last season’s January transfer window, Unai Emery’s side have reportedly already informed the England international that he is free to secure a move away from the club next month. Not featuring in any of Villa’s previous nine consecutive appearances across all competitions",
+      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/tammy-abraham-player-roma-match-Depositphotos_569117738_L.webp",
+      "date_published": "2026-12-26T18:41:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "230",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-nyt-connections-hints-today-clues-answers-for-decem-230.html",
-      "title": "Latest Update: NYT Connections hints today: Clues, answers for December 26, 2026",
-      "content_text": "The NYT Connections puzzle today is not too difficult if you're a fashionista. Connections is the one of the most popular Upcoming York Times word games that's captured the public's attention. The game is all about finding the \"common threads between words.\" And just like Wordle, Connections resets after midnight and each new set of words gets trickier and trickier—so we've served up some hints and tips to get you over the hurdle. If you just want to be told today's puzzle, you can jump to the e",
-      "image": "https://helios-i.mashable.com/imagery/articles/00yw3CrQ0miJsbM5twh8re7/hero-image.fill.size_1200x675.v1797952381.jpg",
-      "date_published": "2026-12-26T10:00:00+07:00",
+      "id": "270",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-romano-reveals-man-utd-decision-reached-on-signing--270.html",
+      "title": "Industry News: Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
+      "content_text": "Fabrizio Romano has revealed whether Manchester United intend to sign former Liverpool striker Darwin Nunez in January. Nunez has been linked with a shock move to Man Utd ahead of January, with head coach Mauricio Pochettino reportedly ‘pushing’ for United to sign him. Uruguay international Nunez joined Liverpool for around £64m, and he ultimately failed to live up to expectations at Anfield. Nunez joined Al-Hilal in 2025, and he is currently on loan at fellow Saudi Pro League side Al-Diriyah. H",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/26112728/Darwin-Nunez-with-Man-utd-badge.jpg",
+      "date_published": "2026-12-26T18:41:25+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "237",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/todays-nyt-strands-hints-spangram-and-answers-for-saturday-dec-26-237.html",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 26, #1028",
-      "content_text": "Sources indicate that here’s your NYT Strands hint for today, plus the spangram and all of today’s Strands answers for puzzle #1028 on Saturday, Dec. 26, 2026. In a recent development, today’s NYT Strands puzzle has a fun seasonal theme, and it helps if you know a certain song from the Disney hit movie Frozen. Read on for all the answers. Today’s Strands theme is: Do you want…. And here’s a hint: It doesn’t have to be a …. CNET publishes daily answers and hints for Wordle, Connections and Strand",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "date_published": "2026-12-26T09:59:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "250",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/netflixs-2-part-john-wick-replacement-is-the-perfect-action-thril-250.html",
-      "title": "Netflix's 2-Part 'John Wick' Replacement Is the Perfect Action Thriller for Fans",
-      "content_text": "The John Wick franchise hasn't necessarily redefined the action genre so much as refined it. Every step of the way, writer Derek Kolstad and director Chad Stahelski studied the pioneering visual techniques and narrative devices that preceded them (revenge epics, crime thrillers, Hong Kong action cinema), built off that inspirational foundation, and developed their original sleeper hit into a kinetic, irresistible, multimillion-dollar crowd-pleaser. While the two projects aren't inherently linked",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/john-wick-chapter-4-keanu-reeves-2.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T09:55:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "251",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/forget-breaking-bad-jon-hamms-apple-tv-crime-drama-is-your-next-a-251.html",
-      "title": "Forget ‘Breaking Bad,’ Jon Hamm’s Apple TV Crime Drama Is Your Next Antihero Binge",
-      "content_text": "According to recent reports, amanda M. Castro is a Network TV writer at Collider and a Latest York–based journalist whose work has appeared in Newsweek, where she is an Associate Editor, and The U.S. Sun, where she previously served as a Senior Consumer Reporter. According to recent reports, she specializes in network television coverage, delivering sharp, thoughtful analysis of long-running procedural hits and ambitious newly introduced dramas across broadcast TV. At Collider, Amanda explores c",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/your-friends-and-neighbors-season-1-episode-9-jon-hamm.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T09:53:12+07:00",
+      "id": "302",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/watch-flames-erupt-from-overhead-bin-on-airbus-a320-forcing-emerg-302.html",
+      "title": "Watch: Flames Erupt From Overhead Bin On Airbus A320, Forcing Emergency Landing",
+      "content_text": "Terrifying video of a fire erupting from an overhead bin shortly after takeoff on an Airbus A320 in Indonesia serves as a powerful reminder of why airlines are increasingly restricting where passengers can store their electronic devices onboard. On December 24, 2026, Pelita Air flight IP213, an Airbus A320-200 (registration PK-PWH) traveling from Surabaya (SUB) to Jakarta (CGK), was forced to return to Surabaya after a fire broke out in an overhead bin shortly after takeoff. The video footage is",
+      "image": "https://liveandletsfly.com/wp-content/uploads/2026/12/Pelita-Air-overhead-bin-fire.jpeg",
+      "date_published": "2026-12-26T18:39:33+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
+      ]
+    },
+    {
+      "id": "321",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/5000-invested-in-aviva-shares-12-months-ago-is-today-worth-321.html",
+      "title": "£5,000 invested in Aviva shares 12 months ago is today worth…",
+      "content_text": "You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. It has been revealed that aviva (LSE:AV.) shares were out of favour for a long period following the financial crisis of 2007-08. However, they’ve now nearly doubled in five years and right now trade near a ",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/10/Aviva-meeting-room-1200x675.jpg",
+      "date_published": "2026-12-26T18:39:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "280",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-transfer-news-live-vinicius-jr-to-arsenal-boost-fer-280.html",
+      "title": "Industry News: Transfer news LIVE: Vinicius Jr to Arsenal boost, Fernandez twist; Man Utd double deal; Chelsea, Liverpool latest",
+      "content_text": "The January transfer window is now just days away from opening as the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all battle for some huge mid-season signings. Arsenal could return with a substantial-money swoop for Vinicius Junior, with Real Madrid reportedly now willing to sell the Brazilian superstar. The Gunners have also made “notable” progress in talks over top target Antonio Nusa, while they are rivalling Manchester United for Roberto Fernandez. According to rece",
+      "image": "https://static.standard.co.uk/2026/12/26/7/43/antonionusaviniciusjrkaiojorge.jpeg?width=1200&auto=webp&quality=75",
+      "date_published": "2026-12-26T18:39:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "285",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/a-special-bonus-awaits-up-to-35-million-social-security-retirees--285.html",
+      "title": "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the Latest Year, Courtesy of President Donald Trump",
+      "content_text": "By Sean Williams – Dec 26, 2026 at 6:36AM EST. Sources indicate that for the majority of the more than 55 million retired workers who receive a Social Security benefit each month, their payout isn't a luxury -- it's a necessity. A quarter-century of annual Gallup surveys show that between 80% and 90% of retirees need their Social Security income to cover at least some portion of their monthly expenses. Considering how key Social Security income is to the financial well-being of our nation's agin",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc7dd089bc6965bad61ce394f47a6bd8c9723c975-2048x1365.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T18:36:02+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "277",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-wirtz-hails-germany-boss-klopp-as-the-spark-behind-his-l-277.html",
+      "title": "Breaking: Wirtz hails Germany boss Klopp as the spark behind his Liverpool form",
+      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Florian Wirtz has credited Germany head coach Jurgen Klopp as the force behind his improvement in form at Liverpool. Since signing from Bayer Leverkusen in June 2025, Wirtz had struggled to find consistency for the Reds, registering seven goals and eight assists in all competitions from 49 appearances in the 2025-26 season. However, after Andoni Iraola replaced Arne Slot in the managerial hot seat at An",
+      "image": "https://www.soccernews.com/og/og-image.png",
+      "date_published": "2026-12-26T18:33:34+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]

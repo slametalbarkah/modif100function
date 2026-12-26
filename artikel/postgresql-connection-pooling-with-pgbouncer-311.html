@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PostgreSQL connection pooling with PgBouncer</title>
+    <meta name="description" content="An API runs on six replicas, each with a pool of up to 20 database connections. That's 120 possible connections before a deploy. If all six old replicas ov">
+    <meta name="keywords" content="postgresql, connection, pooling, pgbouncer">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="PostgreSQL connection pooling with PgBouncer">
+    <meta property="og:description" content="An API runs on six replicas, each with a pool of up to 20 database connections. That's 120 possible connections before a deploy. If all six old replicas ov">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8z6936nxpliueg3ae03e.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T19:01:20+07:00">
+    <meta name="pubdate" content="2026-12-26T19:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "PostgreSQL connection pooling with PgBouncer", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8z6936nxpliueg3ae03e.png"], "datePublished": "2026-12-26T19:00:00+07:00", "dateModified": "2026-12-26T19:01:20+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "PostgreSQL connection pooling with PgBouncer", "item": "https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding PostgreSQL connection pooling with PgBouncer?", "acceptedAnswer": {"@type": "Answer", "text": "An API runs on six replicas, each with a pool of up to 20 database connections. That's 120 possible connections before a deploy. If all six old replicas overlap with six newly introduced ones, the total can reach 240. With max_connections set to 100, PostgreSQL can start refusing new connections eve"}}, {"@type": "Question", "name": "What are the key details about PostgreSQL connection pooling with PgBouncer?", "acceptedAnswer": {"@type": "Answer", "text": "That gives you a ceiling for client connections. To size PgBouncer's server pool, test it with a workload that resembles your app's. Twenty transactions scanning large tables can keep the database busier than two hundred idle sessions. Raise the client count a step at a time. Once throughput stops i"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "PostgreSQL connection pooling with PgBouncer", "url": "https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T19:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-26T19:01:20+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="8 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PostgreSQL connection pooling with PgBouncer">
+    <meta name="twitter:description" content="An API runs on six replicas, each with a pool of up to 20 database connections. That's 120 possible connections before a deploy. If all six old replicas ov">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8z6936nxpliueg3ae03e.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8z6936nxpliueg3ae03e.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="PostgreSQL connection pooling with PgBouncer">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="postgresql, connection, pooling, pgbouncer">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>PostgreSQL connection pooling with PgBouncer</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>PostgreSQL connection pooling with PgBouncer</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T19:00:00+07:00">26 Dec 2026, 19:00 (2 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 8 min read (1690 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=PostgreSQL connection pooling with PgBouncer%20https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=PostgreSQL connection pooling with PgBouncer&url=https://slametalbarkah.github.io/modif100function/artikel/postgresql-connection-pooling-with-pgbouncer-311.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>An API runs on six replicas, each with a pool of up to 20 database connections.</li><li style='margin-bottom:6px;'>That gives you a ceiling for client connections.</li><li style='margin-bottom:6px;'>PostgreSQL starts a backend process for each client connection.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-311" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-311" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-311" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="PostgreSQL connection pooling with PgBouncer" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8z6936nxpliueg3ae03e.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-311">An API runs on six replicas, each with a pool of up to 20 database connections. That's 120 possible connections before a deploy. If all six old replicas overlap with six newly introduced ones, the total can reach 240. With max_connections set to 100, PostgreSQL can start refusing new connections even before the rollout. Include both sets of replicas when you budget for a deploy.</p>
+<p>That gives you a ceiling for client connections. To size PgBouncer's server pool, test it with a workload that resembles your app's. Twenty transactions scanning large tables can keep the database busier than two hundred idle sessions. Raise the client count a step at a time. Once throughput stops improving and requests take longer, try a smaller pool and check whether it meets your latency target.</p>
+<p>PostgreSQL starts a backend process for each client connection. When a client disconnects, that backend goes away. If a client opens a connection for every request, it repeats the TCP setup, authentication and backend startup each time. An application pool reuses connections within a replica. The database still has to keep a backend for every direct connection those pools hold open.</p>
+<p>Sources indicate that an idle backend keeps its session state, and a session that has already run queries can hold catalog caches and other private memory. Adding up RSS across PostgreSQL processes counts shared memory pages more than once. Active queries can use memory for several sorts and hashes in the same blueprint, and parallel workers can add to that bill. When more backends are ready to run than the CPU can handle at once, they compete for time on the same cores. Some of that time goes into context switches. A backend waiting on its client socket mostly takes up memory and a connection slot.</p>
+<p>Recent findings suggest that suppose an endpoint updates a row and then calls another service before it commits. While that HTTP call is in flight, PostgreSQL still has an open transaction and the row lock stays held. If that call can safely run outside the transaction, moving it frees both the backend and the lock sooner.</p>
+<p>Industry observers note that in transaction mode, a client gets a PostgreSQL backend for the duration of a transaction. When it commits or rolls back, the backend goes back into the pool. The client can leave its connection to PgBouncer open and pick up a different backend for its next transaction. A single statement in autocommit mode has its own transaction.</p>
+<p>Industry observers note that client B can use the backend after client A commits. Both clients stay connected to PgBouncer.</p>
+<p>Check what your driver sends when it opens a connection. A session-level setting that PgBouncer doesn't track can disappear from the app's point of view as soon as the next transaction lands on another backend. For a setting that only needs to last until commit or rollback, use SET LOCAL inside an explicit transaction. A notification listener that uses LISTEN can keep a direct connection or use a session pool. The same applies to code that needs a session advisory lock or a temporary table across transactions.</p>
+<p>It has been revealed that pgBouncer 1.24 can track named prepared statements sent by the driver over the wire protocol when max_prepared_statements is above zero. SQL commands such as PREPARE and EXECUTE go straight to PostgreSQL. If you send them in separate transactions, the second one may reach a backend that never saw the first. Run your app's own query path with several concurrent clients before switching pool modes. A smoke test with one client can keep getting the same backend. Check the PgBouncer compatibility table for the session features your app uses.</p>
+<p>Industry observers note that use a disposable Debian 13 instance with PostgreSQL 17 and PgBouncer 1.24.x from the distribution. Install the package updates and record the versions you run. The lab uses a local PostgreSQL cluster on port 5432. Run the setup against that same cluster throughout. Its authentication rules must accept SCRAM for the test role from 127.0.0.1 over a non-TLS connection.</p>
+<p>Industry observers note that create a login and a database for the benchmark. Enter a test password when psql prompts you. PostgreSQL will store a SCRAM verifier. Keep the benchmark in this database, since pgbench initialization drops any existing tables with its standard names.</p>
+<p>Enter these lines at the psql prompt.</p>
+<p>According to recent reports, back in your shell, copy the SCRAM verifier into PgBouncer's user file. The database entry below leaves the server username unset, so PgBouncer logs in as the client's role. This setup needs the same verifier on both sides. If you change the test password, regenerate customers.txt from PostgreSQL and restart the lab pooler.</p>
+<p>Industry observers note that save this as pgbouncer.ini. The lab keeps both hops on loopback. If the clients, pooler and database run on separate hosts, configure TLS and verify the server on each hop.</p>
+<p id="sec-mid-311">Start PgBouncer in that directory. The command checks that people.txt contains a verifier before starting the pooler. Leave it running while you open another terminal for the workload.</p>
+<p>Industry observers note that pgBouncer accepts up to 160 client connections in the lab. On the PostgreSQL side, default_pool_size normally applies to each database alias and user pair, and max_db_connections caps all pools for the bench_lab alias at 24 combined. Without the second cap, two consumers could each open a pool of 24. When you raise the client limit, check the OS file descriptor limit too. PgBouncer has sockets open on both sides.</p>
+<p>It has been revealed that budget for each alias and each pooler instance pointing at the same PostgreSQL server. Two copies of this configuration can use 48 slots between them. Leave enough slots for tools and jobs that connect to PostgreSQL directly, including migrations and maintenance, as well as the slots PostgreSQL reserves.</p>
+<p>When all 24 backends are busy, a client that needs one queues. After ten seconds in that queue, query_wait_timeout makes PgBouncer disconnect the client. PostgreSQL's statement_timeout starts after the query reaches the database, so it leaves the time in the pool queue uncounted. Set the pool timeout with your app's response deadline in mind. The lab uses bench_app for read-only access to the console, which is enough to run the pool checks below. Give monitoring its own credentials on a shared installation.</p>
+<p>It has been revealed that AWS published a read-heavy pgbench test on an RDS db.m5.large instance with 2 vCPUs and 8 GiB of RAM, using a custom query against a database initialized at scale factor 5,000. Each run used 100 benchmark clients, two pgbench threads and ten minutes of measured time. On the direct path, the 1,000 extra sessions queried the information schema before going idle. For the pooled run, the 1,000 idle clients connected to PgBouncer. PgBouncer ran on the load generator and had a server connection limit of 200 in transaction mode. The table uses TPS excluding initial connection setup.</p>
+<p>According to recent reports, the direct run dropped from about 379 to 207 transactions per second with the extra sessions. In the pooled run, AWS saw only one open PostgreSQL backend for the 1,000 idle clients before the active workload began. With zero extra sessions, throughput was about the same on both paths. To find the point where your own setup starts to queue, vary the number of active clients.</p>
+<p>Open a second Bash terminal and enter the same bench_app password to create a private libpq password file. The environment settings keep both paths on loopback and require SCRAM. Use the same settings for each round.</p>
+<p>Check how many slots the direct run can use. Subtract the reserved slots and other open connections from max_connections, including any backends PgBouncer keeps open after its warm-up. With 100 slots, three reserved for superusers and 24 held by PgBouncer, that leaves 73 before accounting for other connections. Lower the 64-client step if it won't fit. Initialize the database once and warm up both paths.</p>
+<p>The first pass keeps client connections open. The second opens a connection for every transaction, so it includes repeated login and connection setup. Both run the same read-only query, a lookup by primary key in the accounts table. If your app keeps a pool open, start with the first pass when interpreting the results.</p>
+<p>Industry observers note that record throughput and mean latency from the pgbench output next to the mode, port and client count. Mark an aborted run as failed. Repeat with the port order reversed and compare runs at the same client count. If both paths flatten out together, check whether pgbench itself is running out of CPU. In this lab it shares the machine with the servers.</p>
+<p>Recent findings suggest that in these runs, each pgbench client waits for the current transaction to finish before sending the next one. If your service sees bursts of requests, check whether those requests build up in the app before they ever reach PgBouncer.</p>
+<p>It has been revealed that during the highest-concurrency run through PgBouncer, open a third terminal. Sample the pool and check what the PostgreSQL backends are doing at the same time. The lab uses one role for the workload. To inspect other customers' sessions on a shared database, use a monitoring role with permission to see their activity.</p>
+<p>According to recent reports, in SHOW POOLS, cl_waiting counts clients waiting for a backend and sv_idle counts backends ready for a client. For the oldest wait, read maxwait for whole seconds and maxwait_us for the remaining microseconds. If sv_active stays near 24 and the oldest wait keeps growing, look at pg_stat_activity before adding connections. More backends can pile up behind the same lock. If you see sessions idle in transaction, check why the app is leaving those transactions open.</p>
+<p id="sec-end-311">Recent findings suggest that if 64 clients finish about as many transactions as 24 and each transaction takes longer, check CPU, disk and database waits before raising the pool limit. Include the app's own connection pool in that check. A request can sit in the app waiting for a connection while the PgBouncer console demonstrates an empty queue.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/aeza__net/postgresql-connection-pooling-with-pgbouncer-37h2" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-26T19:00:00+07:00">26 Dec 2026, 19:00 (2 mins ago)</time>. <a href="https://dev.to/aeza__net/postgresql-connection-pooling-with-pgbouncer-37h2" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-every-interest-rate-decision-is-live-macklem-on-monetary-327.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #327. Breaking: ‘Every interest-rate decision is live’: Mackl</a></div>
+        <div><a href="ios-273-daily-siri-ai-limits-apples-rules-and-the-leaked-token-co-310.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #310. iOS 27.3 Daily Siri AI Limits: Apple&#x27;s Rules and the Le &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="the-u-2-dragon-lady-flies-above-70000-feet-pilots-wear-spacesuits-300.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300. The U-2 Dragon Lady Flies Above 70,000 Feet & Pilots Wear Spacesuits To Survive
+        </a>
+        
+        <a href="inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-328.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #328. Inflation-weary shoppers turn to AI agents to spot discounts
+        </a>
+        
+        <a href="breaking-every-interest-rate-decision-is-live-macklem-on-monetary-327.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #327. Breaking: ‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world
+        </a>
+        
+        <a href="ios-273-daily-siri-ai-limits-apples-rules-and-the-leaked-token-co-310.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #310. iOS 27.3 Daily Siri AI Limits: Apple's Rules and the Leaked Token Counts
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-u-2-dragon-lady-flies-above-70000-feet-pilots-wear-spacesuits-300.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #300. The U-2 Dragon Lady Flies Above 70,000 Feet &amp; Pilots Wear Spacesuits To Survive</a></li><li style="margin-bottom:5px;"><a href="inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-328.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #328. Inflation-weary shoppers turn to AI agents to spot discounts</a></li><li style="margin-bottom:5px;"><a href="breaking-every-interest-rate-decision-is-live-macklem-on-monetary-327.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #327. Breaking: ‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world</a></li><li style="margin-bottom:5px;"><a href="postgresql-connection-pooling-with-pgbouncer-311.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #311. PostgreSQL connection pooling with PgBouncer</a></li><li style="margin-bottom:5px;"><a href="ios-273-daily-siri-ai-limits-apples-rules-and-the-leaked-token-co-310.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #310. iOS 27.3 Daily Siri AI Limits: Apple&#x27;s Rules and the Leaked Token Counts</a></li><li style="margin-bottom:5px;"><a href="when-is-modern-c20-drogon-worth-choosing-plus-a-5-file-multi-stag-308.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #308. When Is Modern C++20 + Drogon Worth Choosing? (Plus a 5-File Multi-Stage Docker + CMake Starter)</a></li><li style="margin-bottom:5px;"><a href="we-set-a-3-page-cost-limit-on-our-apify-scraper-it-saved-7-pages--307.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #307. We set a 3-page cost limit on our Apify scraper. It saved 7 pages, and 3 were missing a row.</a></li><li style="margin-bottom:5px;"><a href="latest-update-the-home-depot-is-giving-away-a-free-dewalt-tool-wo-305.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #305. Latest Update: The Home Depot Is Giving Away a Free DeWalt Tool Worth Up to $249—Here’s How to Get One</a></li><li style="margin-bottom:5px;"><a href="open-source-projects-im-watching-this-week-jillclimb-webxtract-an-312.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #312. Open-source projects I&#x27;m watching this week: jillclimb, webxtract and Cloud Lab</a></li><li style="margin-bottom:5px;"><a href="hold-your-breath-a-biometric-survival-horror-game-313.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #313. Hold Your Breath: A Biometric Survival Horror Game</a></li><li style="margin-bottom:5px;"><a href="industry-news-claude-defense-access-do-you-need-it-for-your-own-s-315.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #315. Industry News: Claude Defense Access: do you need it for your own site?</a></li><li style="margin-bottom:5px;"><a href="linux-owners-deserve-better-so-do-hobbyists-316.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #316. Linux Owners Deserve Better. So Do Hobbyists.</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
