@@ -5,9 +5,52 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:21:04 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 00:21:04 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:11:43 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 04:11:43 +0700</pubDate>
     
+            <item>
+                <title>Stopping AI Package Slopsquatting in Claude &amp; Cursor with Uncapped OSV.dev CVE Checks over Remote MCP (Zero Signup)</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/stopping-ai-package-slopsquatting-in-claude-cursor-with-uncapped--472.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/stopping-ai-package-slopsquatting-in-claude-cursor-with-uncapped--472.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:03:35 +0700</pubDate>
+                <description>When coding agents install dependencies on their own, two failure modes happen constantly:. I built a lightweight, fail-closed Remote Streamable HTTP MCP endpoint and pay-per-call HTTP 402 (x402 v2) toolset at x402router.com so agents can verify packages against live npm/PyPI reg...</description>
+            </item>
+            <item>
+                <title>Tech Report: Which job can an AI agent start? A 512-case queue test in Python</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-which-job-can-an-ai-agent-start-a-512-case-queue-test-478.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-which-job-can-an-ai-agent-start-a-512-case-queue-test-478.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:01:23 +0700</pubDate>
+                <description>According to recent reports, an idle worker shows up. Chat A has two messages in this order. Can the worker take the second message? In our system, yes. A hold belongs to one message. If you use a strict FIFO queue in which a hold blocks the whole chat, your answer will be differ...</description>
+            </item>
+            <item>
+                <title>82.6% of simulated patient chats ended with AI dropping safe medical advice after pushback</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/826-of-simulated-patient-chats-ended-with-ai-dropping-safe-medica-479.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/826-of-simulated-patient-chats-ended-with-ai-dropping-safe-medica-479.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:00:24 +0700</pubDate>
+                <description>Originally published at https://blog.galascribe.com/82-6-of-simulated-patient-chats-ended-with-ai-dropping-safe-medical-advice-after/. If you argue with a chatbot about your health, you can lose the good advice it gave you first. In a study published in Science, three leading AI ...</description>
+            </item>
+            <item>
+                <title>Breaking: Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a Upcoming Position in This AI Chip Stock Instead</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-michael-burry-sold-his-nvidia-stake-within-a-week-and-he-426.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/breaking-michael-burry-sold-his-nvidia-stake-within-a-week-and-he-426.html</guid>
+                <pubDate>Sun, 27 Dec 2026 03:30:02 +0700</pubDate>
+                <description>By Adam Levy – Dec 26, 2026 at 3:30PM EST. 10 stocks we like better than Broadcom ›. Michael Burry surprised investors when he disclosed that he had closed his bearish put options on Nvidia (NVDA +0.72%) and bought long-dated out-of-the-money call options on the stock instead. Bu...</description>
+            </item>
+            <item>
+                <title>Netflix at QCon AI NY 2026: One Infrastructure, Every Model</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model-473.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model-473.html</guid>
+                <pubDate>Sun, 27 Dec 2026 03:19:00 +0700</pubDate>
+                <description>InfoQ Homepage
+News
+Netflix at QCon AI NY 2026: One Infrastructure, Every Model. Dec 26, 2026
+								
+								
+								
+									
+									4
+									min read. Recent findings suggest that at QCon AI Latest York 2026, Rajat Shah and Fan Yang, staff software engineers on Netflix'...</description>
+            </item>
             <item>
                 <title>Which platform tracks how often ChatGPT mentions my brand and what it cites?</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/which-platform-tracks-how-often-chatgpt-mentions-my-brand-and-wha-384.html</link>
@@ -77,41 +120,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/claude-3d-builds-beta-describe-an-object-simulate-it-then-print-i-256.html</guid>
                 <pubDate>Sat, 26 Dec 2026 10:26:58 +0700</pubDate>
                 <description>Industry observers note that claude 3D Builds beta turns a plain description into a 3D model you can change, test in a simulation, and export for a 3D printer. Anthropic launched it on December 21, 2026 as a new type of artifact, available in beta on Claude Pro, Max, and Ultra ai...</description>
-            </item>
-            <item>
-                <title>Breaking: Increase Output Resolution for Customer-Facing AI Features: Verified Inputs</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-increase-output-resolution-for-customer-facing-ai-featur-218.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/breaking-increase-output-resolution-for-customer-facing-ai-featur-218.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:14:32 +0700</pubDate>
-                <description>Short answer: treat resolution as a backend recovery workflow. Validate the source image and model modality before calling an upscaler, send the documented image field to POST /v1/ai/image/upscale, retry 429 responses with bounded exponential backoff and the same idempotency key,...</description>
-            </item>
-            <item>
-                <title>Prompt cache efficiency: why your AI requests must read to save</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-219.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-219.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:14:08 +0700</pubDate>
-                <description>You are likely losing ninety percent of your prompt caching value right now because you’re focused on the write, not the read. A prompt cache is not a permanent storage bucket; it is a fleeting, high-speed window that only provides value when a subsequent request actively consume...</description>
-            </item>
-            <item>
-                <title>Get Newly Incorporated Spanish Companies from BORME into Google Sheets Every Morning (n8n + Apify)</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-227.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-227.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:11:46 +0700</pubDate>
-                <description>Every business day, Spain's official Mercantile Registry bulletin, the Boletín Oficial del Registro Mercantil (BORME), publishes the companies that were just incorporated, together with their directors, share capital, registered address and corporate purpose (objeto social). It h...</description>
-            </item>
-            <item>
-                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--202.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--202.html</guid>
-                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
-                <description>In a recent development, as we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming services ri...</description>
-            </item>
-            <item>
-                <title>Pope Leo XIV Again Warns of AI in Christmas Day Message</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/pope-leo-xiv-again-warns-of-ai-in-christmas-day-message-190.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/pope-leo-xiv-again-warns-of-ai-in-christmas-day-message-190.html</guid>
-                <pubDate>Sat, 26 Dec 2026 04:19:39 +0700</pubDate>
-                <description>Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff’s Christmas Day message. The pope previously used his first encyclical, “Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence,” to examine the dangers of ...</description>
             </item>
 </channel>
 </rss>
