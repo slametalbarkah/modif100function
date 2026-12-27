@@ -5,9 +5,51 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:15:09 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 19:15:09 +0700</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:41:02 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 04:41:02 +0700</pubDate>
     
+            <item>
+                <title>White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-717.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-717.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:33:18 +0700</pubDate>
+                <description>The White House warned Republican lawmakers that the AI chip bill made a Chinese attack on Taiwan “inevitable.” Axios published the warning on December 27 after obtaining a holiday message sent on President Donald Trump’s behalf. Trump sought emergency talks with House and Senate...</description>
+            </item>
+            <item>
+                <title>Introducing Flisk: We Rolled out 5 Products for Developers, AI Agents, and the Open-Source Community</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/introducing-flisk-we-rolled-out-5-products-for-developers-ai-agen-711.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/introducing-flisk-we-rolled-out-5-products-for-developers-ai-agen-711.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:30:37 +0700</pubDate>
+                <description>Five debuts. Five different problems. One goal: make building, shipping, and managing software easier. Today, we're introducing five products we've launched as part of the Flisk ecosystem. From running AI-generated applications locally to coordinating multiple coding agents, chec...</description>
+            </item>
+            <item>
+                <title>1 Timestamp at Byte 29 Wipes Out 90% of Your LLM Prompt Cache (Interactive Diff)</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/1-timestamp-at-byte-29-wipes-out-90-of-your-llm-prompt-cache-inte-712.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/1-timestamp-at-byte-29-wipes-out-90-of-your-llm-prompt-cache-inte-712.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:30:24 +0700</pubDate>
+                <description>Inject a single ISO timestamp on line 1 of an agent's system prompt, and watch what happens across a 6-turn session with a 4,096-token static policy block:. Industry observers note that every unit test passes. Latency looks normal. A green 200 OK response never warns you that you...</description>
+            </item>
+            <item>
+                <title>Latest Update: AI engineering from scratch learning path: the repo curriculum</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/latest-update-ai-engineering-from-scratch-learning-path-the-repo--713.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-ai-engineering-from-scratch-learning-path-the-repo--713.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:30:21 +0700</pubDate>
+                <description>According to recent reports, AI engineering from scratch is an AI engineering learning path published under the MIT licence in the rohitg00/ai-engineering-from-scratch repository. The README presents it as a free, open-source curriculum: implement model internals, retrieval pipel...</description>
+            </item>
+            <item>
+                <title>I’m a personal trainer. I asked seven AI chatbots to replace me, then had them grade each other</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/im-a-personal-trainer-i-asked-seven-ai-chatbots-to-replace-me-the-715.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/im-a-personal-trainer-i-asked-seven-ai-chatbots-to-replace-me-the-715.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:28:48 +0700</pubDate>
+                <description>That was step one of a chatbot’s advice to a beginner whose right knee had started hurting during squats. Step two, under “Quick knee self-check,” included this:. It has been revealed that slowly squat on your right leg alone (hold on to something). Does it hurt? Where exactly — ...</description>
+            </item>
+            <item>
+                <title>ChatGPT arrived after young workers had already lost ground in AI-exposed jobs</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-693.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-693.html</guid>
+                <pubDate>Mon, 28 Dec 2026 04:00:12 +0700</pubDate>
+                <description>Young US workers were losing ground in occupations now considered most exposed to artificial intelligence before ChatGPT arrived. According to recent reports, in the most AI-exposed occupations, the ratio of workers aged 20 to 24 to those aged 35 to 44 was 15% below its 2014–2019...</description>
+            </item>
             <item>
                 <title>Tech Report: What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps?</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-what-is-the-best-ai-segment-to-invest-in-for-2027-chi-566.html</link>
@@ -70,48 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html</guid>
                 <pubDate>Sun, 27 Dec 2026 09:50:15 +0700</pubDate>
                 <description>This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:. And the same camera, same room, same evening, once Microsoft's and Qualcomm's processing is out of the way:. Recent findings suggest that not the same wave, so don't compare finger by fing...</description>
-            </item>
-            <item>
-                <title>Tech Report: How to find the recurring tasks missing from a handover document before Claude and osFoundry fill the gaps</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-find-the-recurring-tasks-missing-from-a-handov-528.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-find-the-recurring-tasks-missing-from-a-handov-528.html</guid>
-                <pubDate>Sun, 27 Dec 2026 09:48:00 +0700</pubDate>
-                <description>13 of 24. That's how many recurring tasks in a made-up music-school office had no page the next person could read, although the handover document looked nearly done: 14 articles, most of them published. The count comes from a 50-line Python script and two small CSV files. It answ...</description>
-            </item>
-            <item>
-                <title>Tech Report: Google indicates one price, your product page shows another</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-google-indicates-one-price-your-product-page-shows-an-532.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-google-indicates-one-price-your-product-page-shows-an-532.html</guid>
-                <pubDate>Sun, 27 Dec 2026 09:46:36 +0700</pubDate>
-                <description>Sources indicate that A customer sends you a screenshot. Google notes your product is ₹499. Your product page says ₹399. Checkout says ₹399. So why is the customer annoyed? Because in their head, one of those numbers is a lie, and it's usually the one that costs them more. Recent...</description>
-            </item>
-            <item>
-                <title>9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/9-free-local-ai-tools-for-model-fit-gpu-costs-and-llm-apis-531.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/9-free-local-ai-tools-for-model-fit-gpu-costs-and-llm-apis-531.html</guid>
-                <pubDate>Sun, 27 Dec 2026 09:10:01 +0700</pubDate>
-                <description>Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. Sources indicate that 7 Day Free Trial. Cancel Anytime. Can you run a 14B model on a 16 GiB Mac? One Q4_K_M download of Qwen2.5 14B I...</description>
-            </item>
-            <item>
-                <title>Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/heres-what-500-invested-in-anthropic-stock-could-be-worth-by-the--491.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/heres-what-500-invested-in-anthropic-stock-could-be-worth-by-the--491.html</guid>
-                <pubDate>Sun, 27 Dec 2026 09:00:02 +0700</pubDate>
-                <description>By Will Ebiefung – Dec 26, 2026 at 9:00PM EST. 10 stocks we like better than Anthropic ›. Recent findings suggest that generative artificial intelligence (AI) is arguably the most exciting technological development of this generation. And few companies offer as much targeted expo...</description>
-            </item>
-            <item>
-                <title>Stopping AI Package Slopsquatting in Claude &amp; Cursor with Uncapped OSV.dev CVE Checks over Remote MCP (Zero Signup)</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/stopping-ai-package-slopsquatting-in-claude-cursor-with-uncapped--472.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/stopping-ai-package-slopsquatting-in-claude-cursor-with-uncapped--472.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:03:35 +0700</pubDate>
-                <description>When coding agents install dependencies on their own, two failure modes happen constantly:. I built a lightweight, fail-closed Remote Streamable HTTP MCP endpoint and pay-per-call HTTP 402 (x402 v2) toolset at x402router.com so agents can verify packages against live npm/PyPI reg...</description>
-            </item>
-            <item>
-                <title>Tech Report: Which job can an AI agent start? A 512-case queue test in Python</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-which-job-can-an-ai-agent-start-a-512-case-queue-test-478.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-which-job-can-an-ai-agent-start-a-512-case-queue-test-478.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:01:23 +0700</pubDate>
-                <description>According to recent reports, an idle worker shows up. Chat A has two messages in this order. Can the worker take the second message? In our system, yes. A hold belongs to one message. If you use a strict FIFO queue in which a hold blocks the whole chat, your answer will be differ...</description>
             </item>
 </channel>
 </rss>

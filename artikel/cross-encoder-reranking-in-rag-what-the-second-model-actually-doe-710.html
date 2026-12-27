@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cross-Encoder Reranking in RAG: What the Second Model Actually Does</title>
+    <meta name="description" content="Recent findings suggest that A bi-encoder retrieves 50 chunks fast; a cross-encoder reads the query and each chunk together and re-scores them. Here is why">
+    <meta name="keywords" content="cross, encoder, reranking, second, model, actually">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Cross-Encoder Reranking in RAG: What the Second Model Actually Does">
+    <meta property="og:description" content="Recent findings suggest that A bi-encoder retrieves 50 chunks fast; a cross-encoder reads the query and each chunk together and re-scores them. Here is why">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjjmd610r2ssjea6mfty.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T04:39:23+07:00">
+    <meta name="pubdate" content="2026-12-28T04:30:50+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Cross-Encoder Reranking in RAG: What the Second Model Actually Does", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjjmd610r2ssjea6mfty.png"], "datePublished": "2026-12-28T04:30:50+07:00", "dateModified": "2026-12-28T04:39:23+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Cross-Encoder Reranking in RAG: What the Second Model Actually Does", "item": "https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Cross-Encoder Reranking in RAG: What the Second Model Actually Does?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that A bi-encoder retrieves 50 chunks fast; a cross-encoder reads the query and each chunk together and re-scores them. Here is why that two-stage design works."}}, {"@type": "Question", "name": "What are the key details about Cross-Encoder Reranking in RAG: What the Second Model Actually Does?", "acceptedAnswer": {"@type": "Answer", "text": "Retrieval-augmented generation needs to find, out of millions of chunks, the handful that actually answer the question. Doing that in one step is a trade-off no single model wins:."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Cross-Encoder Reranking in RAG: What the Second Model Actually Does", "url": "https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-28T04:30:50+07:00">
+    <meta property="article:modified_time" content="2026-12-28T04:39:23+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="2 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cross-Encoder Reranking in RAG: What the Second Model Actually Does">
+    <meta name="twitter:description" content="Recent findings suggest that A bi-encoder retrieves 50 chunks fast; a cross-encoder reads the query and each chunk together and re-scores them. Here is why">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjjmd610r2ssjea6mfty.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjjmd610r2ssjea6mfty.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cross-Encoder Reranking in RAG: What the Second Model Actually Does">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="cross, encoder, reranking, second, model, actually">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Cross-Encoder Reranking in RAG: What the Second Model Actually Does</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Cross-Encoder Reranking in RAG: What the Second Model Actual</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T04:30:50+07:00">28 Dec 2026, 04:30 (10 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 2 min read (415 words, 📖 Standard, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Cross-Encoder Reranking in RAG: What the Second Model Actually Does%20https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Cross-Encoder Reranking in RAG: What the Second Model Actually Does&url=https://slametalbarkah.github.io/modif100function/artikel/cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that A bi-encoder retrieves 50 chunks fast; a cross-encoder reads the query and each chunk together and re-scores them.</li><li style='margin-bottom:6px;'>Retrieval-augmented generation needs to find, out of millions of chunks, the handful that actually answer the question.</li><li style='margin-bottom:6px;'>It has been revealed that the standard answer is a two-stage pipeline: retrieve a wide shortlist with the bi-encoder, then re-score the shortlist with the cross-encoder.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-710" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-710" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-710" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Cross-Encoder Reranking in RAG: What the Second Model Actually Does" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjjmd610r2ssjea6mfty.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-710">Recent findings suggest that A bi-encoder retrieves 50 chunks fast; a cross-encoder reads the query and each chunk together and re-scores them. Here is why that two-stage design works.</p>
+<p>Retrieval-augmented generation needs to find, out of millions of chunks, the handful that actually answer the question. Doing that in one step is a trade-off no single model wins:.</p>
+<p>It has been revealed that the standard answer is a two-stage pipeline: retrieve a wide shortlist with the bi-encoder, then re-score the shortlist with the cross-encoder. That second stage is called reranking.</p>
+<p>A RAG system retrieves 50 chunks using a bi-encoder and then applies a cross-encoder reranker. Which statement best describes what the cross-encoder does during reranking?</p>
+<p>It has been revealed that A cross-encoder is a model that takes a pair — [query, candidate chunk] — and returns a single relevance score. Because the query and the chunk are encoded together:.</p>
+<p id="sec-mid-710">In a recent development, can an LLM be the reranker? Yes. "LLM-as-reranker" asks a model to score or order the candidates with the same idea — usually slower and more expensive than a dedicated cross-encoder.</p>
+<p>In a recent development, does a cross-encoder make the bi-encoder unnecessary? No. You cannot run a cross-encoder over millions of chunks per query; the bi-encoder exists to get the shortlist.</p>
+<p>Why does the reranker improve answer quality? Because the last step before generation is what the LLM reads. Swapping a borderline chunk for the truly relevant one often matters more than adding more chunks.</p>
+<p>Sources indicate that this is Question 51 from The Agentic Stack, a 100-question workbook on AI agents, tool use, RAG and evaluation. Every question explains the right answer and why the other three are wrong.</p>
+<p>If you want to drill more questions like this one, my book The Agentic Stack has 100 original practice questions with an explanation for every answer choice and a quick answer key at the back — about the price of a slice of bread: $3.99 on Payhip (https://payhip.com/namhoshin) or the Ko-fi shop (https://ko-fi.com/namhoshin). A free 8-page sample pack is here: https://shinnam.gumroad.com/l/2027-free-sample-pack. And if you would rather explore earning with free AI tools than paying for subscriptions, my newly introduced book The Zero-Dollar AI Playbook (25 documented cases, $49) is here: https://payhip.com/b/5wRB6.</p>
+<p id="sec-end-710">Disclosure: I am the author of the practice book mentioned above. All questions are original practice items, not official exam questions, and this post is not affiliated with or endorsed by any exam owner or certification body.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="9-free-local-ai-tools-for-model-fit-gpu-costs-and-llm-apis-531.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs</a></li><li><a href="second-straight-cut-bitcoin-difficulty-falls-594-down-146-from-it-623.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/no_by/cross-encoder-reranking-in-rag-what-the-second-model-actually-does-3omb" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-28T04:30:50+07:00">28 Dec 2026, 04:30 (10 mins ago)</time>. <a href="https://dev.to/no_by/cross-encoder-reranking-in-rag-what-the-second-model-actually-does-3omb" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-what-your-on-call-person-sees-when-a-page-breaks-bu-709.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #709. Industry News: What your on-call person sees when a pag</a></div>
+        <div><a href="introducing-flisk-we-rolled-out-5-products-for-developers-ai-agen-711.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #711. Introducing Flisk: We Rolled out 5 Products for Develop &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="second-straight-cut-bitcoin-difficulty-falls-594-down-146-from-it-623.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #623. Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High
+        </a>
+        
+        <a href="9-free-local-ai-tools-for-model-fit-gpu-costs-and-llm-apis-531.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #531. 9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="jets-run-fake-punt-up-31-0-vs-patriots-aaron-glenn-denies-bad-blo-668.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #668. Jets run fake punt up 31-0 vs. Patriots, Aaron Glenn denies bad blood: &#x27;That&#x27;s part of our initiative&#x27;</a></li><li style="margin-bottom:5px;"><a href="2027-nfl-draft-order-dolphins-all-but-lock-up-no-1-pick-after-bad-662.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #662. 2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers</a></li><li style="margin-bottom:5px;"><a href="nfl-week-16-winners-and-losers-aaron-glenn-giving-jets-reasons-to-664.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #664. NFL Week 16 Winners and Losers: Aaron Glenn giving Jets reasons to keep him for another season</a></li><li style="margin-bottom:5px;"><a href="white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-717.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #717. White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”</a></li><li style="margin-bottom:5px;"><a href="the-hunger-games-cutting-1-key-book-character-looks-so-much-worse-677.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #677. The Hunger Games Cutting 1 Key Book Character Looks So Much Worse 14 Years Later</a></li><li style="margin-bottom:5px;"><a href="56-episodes-of-prime-videos-r-rated-superhero-franchise-show-how--672.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #672. 56 Episodes Of Prime Video&#x27;s R-Rated Superhero Franchise Show How To Adapt An &#x27;Unfilmable&#x27; Story</a></li><li style="margin-bottom:5px;"><a href="taylor-sheridans-1010-neo-western-officially-surges-on-apple-tv-a-674.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #674. Taylor Sheridan’s 10/10 Neo-Western Officially Surges on Apple TV Ahead of the Upcoming Movie</a></li><li style="margin-bottom:5px;"><a href="industry-news-what-your-on-call-person-sees-when-a-page-breaks-bu-709.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #709. Industry News: What your on-call person sees when a page breaks but the server says 200</a></li><li style="margin-bottom:5px;"><a href="cross-encoder-reranking-in-rag-what-the-second-model-actually-doe-710.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #710. Cross-Encoder Reranking in RAG: What the Second Model Actually Does</a></li><li style="margin-bottom:5px;"><a href="introducing-flisk-we-rolled-out-5-products-for-developers-ai-agen-711.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #711. Introducing Flisk: We Rolled out 5 Products for Developers, AI Agents, and the Open-Source Community</a></li><li style="margin-bottom:5px;"><a href="1-timestamp-at-byte-29-wipes-out-90-of-your-llm-prompt-cache-inte-712.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #712. 1 Timestamp at Byte 29 Wipes Out 90% of Your LLM Prompt Cache (Interactive Diff)</a></li><li style="margin-bottom:5px;"><a href="latest-update-ai-engineering-from-scratch-learning-path-the-repo--713.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #713. Latest Update: AI engineering from scratch learning path: the repo curriculum</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
