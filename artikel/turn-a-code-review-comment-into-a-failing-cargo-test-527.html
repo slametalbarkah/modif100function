@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turn a code review comment into a failing cargo test</title>
+    <meta name="description" content="&quot;The domain layer must not read the clock.&quot;. Recent findings suggest that you write that in a review. Someone fixes the line, and the pull request is merge">
+    <meta name="keywords" content="turn, code, review, comment, failing, cargo">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Turn a code review comment into a failing cargo test">
+    <meta property="og:description" content="&quot;The domain layer must not read the clock.&quot;. Recent findings suggest that you write that in a review. Someone fixes the line, and the pull request is merge">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcppp48hto3ks6xlrfwyx.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-27T09:58:06+07:00">
+    <meta name="pubdate" content="2026-12-27T09:49:27+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Turn a code review comment into a failing cargo test", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcppp48hto3ks6xlrfwyx.png"], "datePublished": "2026-12-27T09:49:27+07:00", "dateModified": "2026-12-27T09:58:06+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Turn a code review comment into a failing cargo test", "item": "https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Turn a code review comment into a failing cargo test?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that you write that in a review. Someone fixes the line, and the pull request is merged. A month later the same call is back in another file, and you write it again. In my experience, calls like this keep coming back until a rule stops them."}}, {"@type": "Question", "name": "What are the key details about Turn a code review comment into a failing cargo test?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that this post turns that comment into a few lines of TOML, so that cargo test fails next time. The tool is arch-lint, an architecture linter for Rust that I maintain."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Turn a code review comment into a failing cargo test", "url": "https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-27T09:49:27+07:00">
+    <meta property="article:modified_time" content="2026-12-27T09:58:06+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="4 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Turn a code review comment into a failing cargo test">
+    <meta name="twitter:description" content="&quot;The domain layer must not read the clock.&quot;. Recent findings suggest that you write that in a review. Someone fixes the line, and the pull request is merge">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcppp48hto3ks6xlrfwyx.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcppp48hto3ks6xlrfwyx.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Turn a code review comment into a failing cargo test">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="turn, code, review, comment, failing, cargo">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Turn a code review comment into a failing cargo test</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Turn a code review comment into a failing cargo test</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-27T09:49:27+07:00">27 Dec 2026, 09:49 (10 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 4 min read (792 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Turn a code review comment into a failing cargo test%20https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Turn a code review comment into a failing cargo test&url=https://slametalbarkah.github.io/modif100function/artikel/turn-a-code-review-comment-into-a-failing-cargo-test-527.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that you write that in a review.</li><li style='margin-bottom:6px;'>Sources indicate that this post turns that comment into a few lines of TOML, so that cargo test fails next time.</li><li style='margin-bottom:6px;'>The quickstart adds three things to a project: a dev-dependency, a one-line test file, and a generated arch-lint.toml.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-527" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-527" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-527" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Turn a code review comment into a failing cargo test" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcppp48hto3ks6xlrfwyx.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-527">"The domain layer must not read the clock.".</p>
+<p>Recent findings suggest that you write that in a review. Someone fixes the line, and the pull request is merged. A month later the same call is back in another file, and you write it again. In my experience, calls like this keep coming back until a rule stops them.</p>
+<p>Sources indicate that this post turns that comment into a few lines of TOML, so that cargo test fails next time. The tool is arch-lint, an architecture linter for Rust that I maintain.</p>
+<p>The quickstart adds three things to a project: a dev-dependency, a one-line test file, and a generated arch-lint.toml. After you follow it in a new project, cargo test passes, and running cargo arch-lint check prints this:.</p>
+<p>Industry observers note that that result claims little about your architecture. The rules that are on by default look for code patterns, such as unwrap and blocking I/O. arch-lint does not know that you have a domain layer, or what it must not do. You have to tell it, one rule at a time.</p>
+<p>It has been revealed that do not start by describing your whole architecture. Look through your recent reviews for a comment that you wrote more than once. It makes a good first rule when it names two things:.</p>
+<p>In a recent development, "This function is hard to follow" names neither. "The domain layer must not read the clock" names both. Here is code that triggers that comment, in src/domain/invoice.rs:.</p>
+<p>In a recent development, what is_overdue returns depends on when you call it. A test cannot choose that moment, so it has to build every invoice around the current time.</p>
+<p>Add this to the end of arch-lint.toml:.</p>
+<p>A scope gives a name to a set of files. You declare it once, and every later rule about the domain can use it. The [[restrict-use]] block lists what the files in that scope must not use.</p>
+<p>Spend your time on message. The message is your review comment, and people read it when you are not there. Say what to do instead, not only what is wrong.</p>
+<p>Run cargo test, and the architecture test fails with this report:.</p>
+<p id="sec-mid-527">Industry observers note that the code states SystemTime::now, and the rule says std::time::SystemTime::now. arch-lint reads the use line to connect the two. It also catches a rename, such as use std::time::SystemTime as T; followed by T::now().</p>
+<p>The message already points to the fix:.</p>
+<p>According to recent reports, the test passes again. The domain still holds and compares times, because the rule denies the call and not the type. The caller reads the clock, and a test can pass any time it needs.</p>
+<p>A coding agent that runs cargo test gets the same report. You do not have to repeat the rule in a prompt. The check is automatic, so it also lowers the cost of review.</p>
+<p>arch-lint reads source code and never calls the compiler. When it cannot tell what a name refers to, it does not report it. Two forms of the same call pass this rule with 0 errors:.</p>
+<p>Sources indicate that the rule also denies only the clock it names. If your project uses Instant::now or chrono::Utc::now, add them to deny.</p>
+<p>The rule does not replace a review. It takes one repeated comment out of it. The philosophy page explains why arch-lint prefers a missed violation to a false positive.</p>
+<p>It has been revealed that eight of my public repositories use this rule in a longer form: whyshelf, docnook, hogback, runchart, tokenprobe, sesslog, lanectl and agent-caps. Their deny list also covers Instant, the file system, environment variables, and the network.</p>
+<p>You do not need that list on the first day. One line is enough to start.</p>
+<p>Your list can change later, too. As a project grows, what you want to check changes, and arch-lint itself gains new rule kinds. Writing the quickstart led me to add five rules in version 0.13.0, such as [[deny-call]], which denies a macro or a method by its name (see the changelog). Because both your codebase and the tool evolve, your rules need occasional maintenance.</p>
+<p>On an older codebase, a new rule can report many existing violations at once. A baseline records them, and after that the check fails only on new ones.</p>
+<p>It has been revealed that find the comment, name the place and the thing, and write the rule. The declarative rules page covers the other kinds, such as layers that may only depend downward and features that must stay apart. If your comment does not fit any of them, open an issue and describe it.</p>
+<p id="sec-end-527">AI helped write this post. The commands and output in it come from runs of arch-lint 0.13.1.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="fanatics-sportsbook-promo-code-yahoo26-get-up-to-1000-in-bonuses--352.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Fanatics Sportsbook Promo Code YAHOO26: Get Up To $1,000 In Bonuses - Start With Bengals at Colts</a></li><li><a href="inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-328.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Inflation-weary shoppers turn to AI agents to spot discounts</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/ynishi/turn-a-code-review-comment-into-a-failing-cargo-test-3m63" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-27T09:49:27+07:00">27 Dec 2026, 09:49 (10 mins ago)</time>. <a href="https://dev.to/ynishi/turn-a-code-review-comment-into-a-failing-cargo-test-3m63" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #526. Tech Report: My S$2,500 Surface Laptop 8 smears me in t</a></div>
+        <div><a href="tech-report-how-to-find-the-recurring-tasks-missing-from-a-handov-528.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #528. Tech Report: How to find the recurring tasks missing fr &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="taxact-review-a-deal-for-new-customers-who-file-early-525.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #525. TaxAct Review – A Deal for New Customers Who File Early
+        </a>
+        
+        <a href="tech-report-which-job-can-an-ai-agent-start-a-512-case-queue-test-478.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #478. Tech Report: Which job can an AI agent start? A 512-case queue test in Python
+        </a>
+        
+        <a href="latest-update-logitech-g-pro-x2-rapid-review-surprisingly-refined-387.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #387. Latest Update: Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream
+        </a>
+        
+        <a href="fanatics-sportsbook-promo-code-yahoo26-get-up-to-1000-in-bonuses--352.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352. Fanatics Sportsbook Promo Code YAHOO26: Get Up To $1,000 In Bonuses - Start With Bengals at Colts
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="harry-potter-voldemort-hand-actor-teases-makeup-process-in-behind-493.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #493. ‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post</a></li><li style="margin-bottom:5px;"><a href="tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #526. Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart</a></li><li style="margin-bottom:5px;"><a href="turn-a-code-review-comment-into-a-failing-cargo-test-527.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #527. Turn a code review comment into a failing cargo test</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-find-the-recurring-tasks-missing-from-a-handov-528.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #528. Tech Report: How to find the recurring tasks missing from a handover document before Claude and osFoundry fill the gaps</a></li><li style="margin-bottom:5px;"><a href="the-dashboard-stated-zero-one-file-was-still-unfinished-tracing-a-529.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #529. The Dashboard Stated Zero. One File Was Still Unfinished: Tracing a Silent Failure in My Batch Agent</a></li><li style="margin-bottom:5px;"><a href="tech-report-i-built-a-free-reader-that-shows-how-the-left-centre--530.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #530. Tech Report: I built a free reader that shows how the left, centre and right cover the same story</a></li><li style="margin-bottom:5px;"><a href="tech-report-google-indicates-one-price-your-product-page-shows-an-532.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #532. Tech Report: Google indicates one price, your product page shows another</a></li><li style="margin-bottom:5px;"><a href="netflix-officially-confirms-new-twilight-series-for-two-seasons-498.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #498. Netflix Officially Confirms New Twilight Series for Two Seasons</a></li><li style="margin-bottom:5px;"><a href="eclipse-glasses-to-grand-theft-auto-vi-what-we-bought-in-2026-537.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #537. Eclipse glasses to Grand Theft Auto VI – what we bought in 2026</a></li><li style="margin-bottom:5px;"><a href="youre-last-air-france-boeing-777-misses-9-atc-calls-loses-takeoff-506.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #506. &quot;You&#x27;re Last&quot;: Air France Boeing 777 Misses 9 ATC Calls, Loses Takeoff Clearance In Miami</a></li><li style="margin-bottom:5px;"><a href="sentry-demonstrated-a-successful-lookup-why-did-my-agent-pick-a-s-533.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #533. Sentry demonstrated a successful lookup. Why did my agent pick a set instead of a cup?</a></li><li style="margin-bottom:5px;"><a href="cash-basis-accounting-fits-most-small-businesses-no-income-tax-on-511.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #511. Cash-Basis Accounting Fits Most Small Businesses – No Income Tax on Invoices Until They’re Paid</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

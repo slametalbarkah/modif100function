@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart</title>
+    <meta name="description" content="This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:. And the same camera, same room, same evening, once Microsoft's ">
+    <meta name="keywords" content="tech, surface, laptop, smears, dark, took">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart">
+    <meta property="og:description" content="This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:. And the same camera, same room, same evening, once Microsoft's ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flpc9sm5ge6pvkxj9z45y.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-27T09:58:06+07:00">
+    <meta name="pubdate" content="2026-12-27T09:50:15+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flpc9sm5ge6pvkxj9z45y.png"], "datePublished": "2026-12-27T09:50:15+07:00", "dateModified": "2026-12-27T09:58:06+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/modif100function/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart", "item": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its ca?", "acceptedAnswer": {"@type": "Answer", "text": "This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:."}}, {"@type": "Question", "name": "What are the key details about Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its ca?", "acceptedAnswer": {"@type": "Answer", "text": "And the same camera, same room, same evening, once Microsoft's and Qualcomm's processing is out of the way:."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart", "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-27T09:50:15+07:00">
+    <meta property="article:modified_time" content="2026-12-27T09:58:06+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="11 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart">
+    <meta name="twitter:description" content="This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:. And the same camera, same room, same evening, once Microsoft's ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flpc9sm5ge6pvkxj9z45y.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flpc9sm5ge6pvkxj9z45y.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="tech, surface, laptop, smears, dark, took">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-ai-tech.html" style="color:var(--primary,#2563eb);text-decoration:none;">AI &amp; Tech</a> &rsaquo; <span>Tech Report: My S$2,500 Surface Laptop 8 smears me in the da</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-27T09:50:15+07:00">27 Dec 2026, 09:50 (9 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 11 min read (2238 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart%20https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart&url=https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:.</li><li style='margin-bottom:6px;'>And the same camera, same room, same evening, once Microsoft's and Qualcomm's processing is out of the way:.</li><li style='margin-bottom:6px;'>Recent findings suggest that not the same wave, so don't compare finger by finger.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-526" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-526" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-526" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flpc9sm5ge6pvkxj9z45y.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-526">This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:.</p>
+<p>And the same camera, same room, same evening, once Microsoft's and Qualcomm's processing is out of the way:.</p>
+<p>Recent findings suggest that not the same wave, so don't compare finger by finger. It's still a dark room, so there's noise, and a fast hand still blurs because the camera only manages about 17 frames a second. But it's one hand, and my face stays behind it.</p>
+<p>And this is the next morning, with the app on:.</p>
+<p>Industry observers note that not perfect, resolution and sensor limits are obvious, still a massive improvement over stock. Night is comparable, just with more grain.</p>
+<p>Recent findings suggest that I made a small free app that does this, for the Snapdragon Surface Laptop 8 and 7. I've only run it on the 8. The 7 has the same sensor and the same bug, but I don't have one to try.</p>
+<p>It isn't signed, so Smart App Control blocks it and has to be turned off first. On some versions of Windows you can't turn that back on without a reset, so read the guide before you install.</p>
+<p>The rest of this post is the full teardown: what the stock software does, how to get raw frames out of a camera that claims it has none, and the bug that crashes it when you try.</p>
+<p>In a recent development, everything was measured on one laptop: Surface Laptop 8 15 inch, Snapdragon X2 Elite, 16 GB, 512 GB, driver 702.31907.20.0, Windows 11 build 28000. Where something is a guess, it states so. The complaining is opinion. The numbers aren't.</p>
+<p>This is an S$2,500 laptop. In a dim room its camera smears you so badly that watching yourself move gives you a headache. Fingers turn see-through. Old hands hang in the air next to the real one. Skin looks like wet paint. That's not a faulty unit or a bad sensor. It's the software Microsoft and Qualcomm put on top, working the way they built it.</p>
+<p>For transparency, the laptop all of this was tested on: Surface Laptop 8 15 inch, Snapdragon X2 Elite, 16 GB memory, 512 GB storage, about S$2,500 in Singapore.</p>
+<p>The sensor is fine. We checked: in raw frames the noise in one frame has nothing to do with the noise in the next, so nothing has been blended before it leaves the sensor. Every smear is added afterwards, on purpose, by two filters stacked on top of each other.</p>
+<p>Sources indicate that microsoft didn't hide this denoiser away. It bragged about it. Its own post about this camera says:.</p>
+<p>AI Noise Reduction (AINR) cleans the noise in the video while preserving the details.</p>
+<p>AI Noise Reduction Gen2 is designed to distinguish unwanted noise from real detail in low light.</p>
+<p>It says the model runs 120 billion operations on every single frame. It says the camera keeps "fine details visible" when "the room grows dim". It mentions first and second place in a camera ranking, and the footnote says that testing was commissioned.</p>
+<p>What it never mentions is movement. Not motion, not ghosting, not once, in a post about a camera for video calls. You move on video calls.</p>
+<p>SurfaceEnhancedDenoiser.dll. It comes on when it's dark, the one time you need help, and it's terrible.</p>
+<p>It has been revealed that wave your hand in a dim room and the fingers you had a moment ago stay there for several frames. It can't tell your hand from noise, so it keeps the old one and draws the latest one as well. Skin goes waxy in some places and crunchy in others.</p>
+<p>In a recent development, now turn it off and change nothing else. The ghost fingers go, and the picture gets better. In our test clip there wasn't even more noise without it. So that's 120 billion operations a frame, about two trillion a second at the 17 frames this camera manages in the dark, to end up worse than doing nothing.</p>
+<p>That isn't a tuning problem. A noise filter that loses to being switched off should not have shipped, and anyone who had waved a hand in front of it in a dark room would have known.</p>
+<p>This is the one that rips chunks out of your video. MCTF is motion compensated temporal filtering: it cuts the picture into pieces, guesses where each piece moved, drags the matching piece over from old frames and blends it in.</p>
+<p>In the dark, with a hand moving, it guesses wrong. Constantly. You get slabs of an old palm stuck onto a new one, and your face showing through your fingers. That is not video of your hand. It's a collage of where your hand used to be, sold as a live picture.</p>
+<p>Sources indicate that to be fair to AI, this part isn't AI. It's an old technique, and its weakness is just as old: when you can't track the motion, don't blend. This one blends anyway. That's lazy.</p>
+<p>Recent findings suggest that worse, it keeps running when the AI part is off, so if you find the first culprit and kill it, the picture is still smeared and you think you got it wrong. We did.</p>
+<p>Industry observers note that HDR isn't guilty of the smearing. It just adds flicker in the dark.</p>
+<p>Recent findings suggest that microsoft's spec sheet says "1080p Full HD camera". It doesn't say that on this unit the sensor behind it is 2 megapixels. That is what 1080p comes to, so the number isn't false. But it means there isn't one pixel to spare, and then the software takes what little detail there is and smears it. The file is still 1920x1080. What's in it isn't, not when you move in the dark.</p>
+<p>It has been revealed that the driver reads these DWORDs from HKLM\SYSTEM\CurrentControlSet\Control\Qualcomm\Camera when the camera device restarts. The key doesn't exist by default and we found no Windows documentation for it.</p>
+<p>So the fix was already in the driver, as an off switch. Both companies had it. It isn't in Settings, and we found nothing that tells owners it exists. Qualcomm does document the MCTF switch, for its Linux developer boards. If you paid S$2,500 for the laptop, you get to find it with a disassembler.</p>
+<p>In a recent development, windows does have a documented control for turning off temporal denoising, and the driver accepts it. But:.</p>
+<p>Industry observers note that this patcher uses none of that. It throws out the lot and starts from raw.</p>
+<p>Two of the biggest companies in the world made this. The same laptop, with the same sensor, gives a clean picture as soon as their software is out of the way.</p>
+<p>Ask Windows what this camera can do and it offers processed video up to 1080p30. No raw format. The hardware does raw all day long, and the driver is full of code for it. They just don't tell you, on a laptop you own.</p>
+<p id="sec-mid-526">Two more undocumented values in the same registry key as above:.</p>
+<p>It has been revealed that the dump did nothing at first, with no error and no log. It writes to C:\data\test\bin\, hardcoded, and if that folder doesn't exist it silently gives up. A test path from some engineer's bench, in a shipping driver.</p>
+<p>It also writes about 43 MB/s, so it's only good for proving the frames are real.</p>
+<p>Qualcomm's plug-in (QcDeviceMFT8480.dll) has a hidden control that attaches the raw frame to each normal frame:.</p>
+<p>It only does it when the preview stream is running, and only the camera's sensor group has a preview stream. Ask the normal camera device and you get nothing, again with no error.</p>
+<p>A frame is 1920x1080, 10 bits packed, stride 2400, 2,592,000 bytes, BGGR, black level 64.</p>
+<p>Turn that control on with the stock plug-in and the Windows camera service dies.</p>
+<p>Recent findings suggest that the plug-in copies width x height x 2 bytes, 4,147,200. The frame is packed, so it's only 2,592,000 bytes. It runs 1.5 MB off the end of the buffer. As far as we can tell this can't ever have worked at 1080p, the camera's full resolution. One test run would have shown it. It shipped.</p>
+<p>Recent findings suggest that the crash also jams the kernel driver. After that no app can open the camera, restarting the service doesn't help, and only a real restart clears it. Shut down doesn't, because Fast Startup saves the jammed driver to disk and faithfully brings it back. We lost a reboot to that.</p>
+<p>A normal program without admin rights can trigger all of this. Any app can knock out your camera until you restart, because somebody got the size of a frame wrong.</p>
+<p>Industry observers note that two instructions, 8 bytes in a 24.5 MB file, so the size is the constant 2,592,000. The app looks for the code pattern rather than trusting a file version, and refuses if it isn't an exact match.</p>
+<p>Industry observers note that face sign-in still works. It uses the infrared camera.</p>
+<p>Recent findings suggest that same OV02C10 sensor, same 1920x1080 10-bit mode, same hidden control. We took apart the camera plug-in from Microsoft's current driver package for it (QcDeviceMFT8380.dll, driver 1.0.4663.1300), and the same function makes the same mistake: width x height x 2. So they shipped it on two generations of laptop and never noticed.</p>
+<p>In a recent development, the bytes differ, because it was built for another chip, so the app knows both patterns. The fix is the same 8 bytes long.</p>
+<p>In a recent development, what we don't know: this comes from reading the files, not from running it on a Surface Laptop 7. If the raw frames never show up there, the app falls back to the normal picture. Its driver also has Qualcomm's motion filter, but the switch for Surface's AI denoiser isn't in there, and neither is the denoiser. So half of the complaining is about the 8 only.</p>
+<p>In no particular order of annoyance.</p>
+<p>We need the real camera gone from every app but still open to us. Windows has no supported way to do that. Disabling the device disables it for us too.</p>
+<p>What works: set DEVPKEY_Device_SessionId to 0 on the camera's device node. Windows then thinks the camera belongs to session 0, where services live, and apps in your session stop seeing it at once. The sensor group stays visible, so we can still open that. Clear the property and the camera is back.</p>
+<p>It hides it from everything in your session, admin programs included. Our own installer couldn't find the camera during an upgrade and refused to install on the laptop it was already installed on.</p>
+<p>A stuck tag would mean no camera, so a small service sets it only while the app is connected, and clears it when it starts, stops or loses the app.</p>
+<p>MFCreateVirtualCamera is decent, but:.</p>
+<p>Windows holds back programs in the Run key. Ours started 16 seconds after the desktop, whatever its priority. No setting for it. So the service starts the app itself when you sign in, and still respects the switch in Task Manager.</p>
+<p>According to recent reports, windows Camera is a Store app. Its window belongs to a different process, so closing "its" window by process does nothing, and it keeps the camera while you wonder what does. That one cost us more time than it should have.</p>
+<p>Recent findings suggest that close the app that was using the camera, and sometimes the light stayed on. After that the camera didn't respond until the laptop had been put to sleep and woken up.</p>
+<p>Industry observers note that we never caught it happening by itself. 40 fast open and close rounds, Windows Camera opened, minimised and closed, an app killed in the middle: the sensor powered down every time.</p>
+<p>What fits is this. The driver sometimes stops sending frames without saying so. Our reader was waiting for one more frame before it closed the camera. That frame never came, so it waited forever with the light on. Sleep resets the driver, which ends the wait. That's a theory. What we could test is a build that stalls on purpose, and there the fix below turns the light off every time we tried.</p>
+<p>Recent findings suggest that starts, stops and faults go in %LOCALAPPDATA%\SurfaceCameraPatcher\log.txt. If the light sticks again, that file is what we need.</p>
+<p>To check the sensor's power yourself: Device Manager, the OmniVision device, Details, Power data. D0 is on, D3 is off.</p>
+<p>According to recent reports, rule one: never guess where things moved. That's what wrecked the stock picture.</p>
+<p>In a dark room a typical pixel catches roughly one electron of light per frame (our estimate), so one frame can't look clean. You have to combine frames. The trick is knowing when not to.</p>
+<p>In a recent development, so something that has just moved is grainier for a moment. That's honest noise, and better than a fake hand.</p>
+<p>Recent findings suggest that src/shaders.hlsl is the graphics version, src/cpu.inc the processor one. tests/ghost.py sweeps a fake hand over a noisy wall and fails if any of it stays behind.</p>
+<p id="sec-end-526">In a recent development, if you have a Surface Laptop 7, please tell me how it goes. Use it at your own risk. Nothing to do with Microsoft or Qualcomm.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-how-to-find-the-recurring-tasks-missing-from-a-handov-528.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: How to find the recurring tasks missing from a handover document before Claude and osFoundry fill the gaps</a></li><li><a href="tech-report-i-built-a-free-reader-that-shows-how-the-left-centre--530.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: I built a free reader that shows how the left, centre and right cover the same story</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/milkmanabi/my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i-took-its-camera-software-apart-n97" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-27T09:50:15+07:00">27 Dec 2026, 09:50 (9 mins ago)</time>. <a href="https://dev.to/milkmanabi/my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i-took-its-camera-software-apart-n97" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="harry-potter-voldemort-hand-actor-teases-makeup-process-in-behind-493.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #493. ‘Harry Potter’ Voldemort Hand Actor Teases Makeup Proce</a></div>
+        <div><a href="turn-a-code-review-comment-into-a-failing-cargo-test-527.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #527. Turn a code review comment into a failing cargo test &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-google-indicates-one-price-your-product-page-shows-an-532.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #532. Tech Report: Google indicates one price, your product page shows another
+        </a>
+        
+        <a href="tech-report-i-built-a-free-reader-that-shows-how-the-left-centre--530.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #530. Tech Report: I built a free reader that shows how the left, centre and right cover the same story
+        </a>
+        
+        <a href="tech-report-how-to-find-the-recurring-tasks-missing-from-a-handov-528.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #528. Tech Report: How to find the recurring tasks missing from a handover document before Claude and osFoundry fill the gaps
+        </a>
+        
+        <a href="tech-report-this-classic-50s-western-nearly-beat-gunsmoke-at-its--503.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #503. Tech Report: This Classic '50s Western Nearly Beat 'Gunsmoke' at Its Own Game
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="harry-potter-voldemort-hand-actor-teases-makeup-process-in-behind-493.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #493. ‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post</a></li><li style="margin-bottom:5px;"><a href="tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #526. Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart</a></li><li style="margin-bottom:5px;"><a href="turn-a-code-review-comment-into-a-failing-cargo-test-527.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #527. Turn a code review comment into a failing cargo test</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-find-the-recurring-tasks-missing-from-a-handov-528.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #528. Tech Report: How to find the recurring tasks missing from a handover document before Claude and osFoundry fill the gaps</a></li><li style="margin-bottom:5px;"><a href="the-dashboard-stated-zero-one-file-was-still-unfinished-tracing-a-529.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #529. The Dashboard Stated Zero. One File Was Still Unfinished: Tracing a Silent Failure in My Batch Agent</a></li><li style="margin-bottom:5px;"><a href="tech-report-i-built-a-free-reader-that-shows-how-the-left-centre--530.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #530. Tech Report: I built a free reader that shows how the left, centre and right cover the same story</a></li><li style="margin-bottom:5px;"><a href="tech-report-google-indicates-one-price-your-product-page-shows-an-532.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #532. Tech Report: Google indicates one price, your product page shows another</a></li><li style="margin-bottom:5px;"><a href="netflix-officially-confirms-new-twilight-series-for-two-seasons-498.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #498. Netflix Officially Confirms New Twilight Series for Two Seasons</a></li><li style="margin-bottom:5px;"><a href="eclipse-glasses-to-grand-theft-auto-vi-what-we-bought-in-2026-537.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #537. Eclipse glasses to Grand Theft Auto VI – what we bought in 2026</a></li><li style="margin-bottom:5px;"><a href="youre-last-air-france-boeing-777-misses-9-atc-calls-loses-takeoff-506.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #506. &quot;You&#x27;re Last&quot;: Air France Boeing 777 Misses 9 ATC Calls, Loses Takeoff Clearance In Miami</a></li><li style="margin-bottom:5px;"><a href="sentry-demonstrated-a-successful-lookup-why-did-my-agent-pick-a-s-533.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #533. Sentry demonstrated a successful lookup. Why did my agent pick a set instead of a cup?</a></li><li style="margin-bottom:5px;"><a href="cash-basis-accounting-fits-most-small-businesses-no-income-tax-on-511.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #511. Cash-Basis Accounting Fits Most Small Businesses – No Income Tax on Invoices Until They’re Paid</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
