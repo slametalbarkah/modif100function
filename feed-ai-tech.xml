@@ -5,9 +5,30 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:41:02 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 04:41:02 +0700</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:33:02 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 10:33:02 +0700</pubDate>
     
+            <item>
+                <title>Gemini 4 Live, GPT-6 Cyber Tests &amp; Anthropic's Pause</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/gemini-4-live-gpt-6-cyber-tests-anthropics-pause-768.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/gemini-4-live-gpt-6-cyber-tests-anthropics-pause-768.html</guid>
+                <pubDate>Mon, 28 Dec 2026 10:30:00 +0700</pubDate>
+                <description>Originally published at TriqFlow by Deepak Bagada — Discover. Build. Automate. Three major AI labs shifted the production landscape in early December 2026: Google cut real-time voice latency to 0.39 seconds with Gemini 4 Live, the UK AI Security Institute reported that OpenAI's G...</description>
+            </item>
+            <item>
+                <title>I thought an AI camera guide just describes the photo. The walking warnings, distance numbers and slow answers proved it is harder.</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/i-thought-an-ai-camera-guide-just-describes-the-photo-the-walking-772.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/i-thought-an-ai-camera-guide-just-describes-the-photo-the-walking-772.html</guid>
+                <pubDate>Mon, 28 Dec 2026 10:29:05 +0700</pubDate>
+                <description>Hey, I am Rakshu. I started this thinking an AI camera guide for a blind user was mostly a describing problem. Phone camera pointed ahead, scene described out loud, user walks on. I was proud of how simple that felt for about ten minutes. Then I read DEV properly and describing s...</description>
+            </item>
+            <item>
+                <title>South Korea’s PIPC Concerns Privacy Guidance for Agentic AI</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/south-koreas-pipc-concerns-privacy-guidance-for-agentic-ai-764.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/south-koreas-pipc-concerns-privacy-guidance-for-agentic-ai-764.html</guid>
+                <pubDate>Mon, 28 Dec 2026 09:43:03 +0700</pubDate>
+                <description>According to recent reports, south Korea’s privacy regulator has told businesses that they remain responsible for personal information when AI agents act on their behalf, even when those systems choose tools, share data and execute tasks autonomously. The Personal Information Pro...</description>
+            </item>
             <item>
                 <title>White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-717.html</link>
@@ -91,27 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/ai-agent-reliability-error-budgets-two-tier-slos-616.html</guid>
                 <pubDate>Sun, 27 Dec 2026 18:30:00 +0700</pubDate>
                 <description>Originally published at TriqFlow by Deepak Bagada — Discover. Build. Automate. An AI agent that passes 95% of unit tests in CI can still burn through 10x its expected token budget or silently corrupt a CRM record by step 6 in production. Traditional software testing relies on det...</description>
-            </item>
-            <item>
-                <title>Tech Report: AI agents killed the software seat’s dominance. Now someone has to define “resolved”</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-ai-agents-killed-the-software-seats-dominance-now-som-591.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-ai-agents-killed-the-software-seats-dominance-now-som-591.html</guid>
-                <pubDate>Sun, 27 Dec 2026 18:30:00 +0700</pubDate>
-                <description>Industry observers note that on September 10, Salesforce completed its $3.6 billion acquisition of Fin. Until this year, the company was called Intercom and sold customer-service software by the seat, like most of the industry. It renamed itself after its AI agent, which it bills...</description>
-            </item>
-            <item>
-                <title>Industry News: 100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/industry-news-100-of-wall-street-analysts-agree-this-ai-stock-is--574.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/industry-news-100-of-wall-street-analysts-agree-this-ai-stock-is--574.html</guid>
-                <pubDate>Sun, 27 Dec 2026 18:20:02 +0700</pubDate>
-                <description>By Adam Levy – Dec 27, 2026 at 6:20AM EST. 10 stocks we like better than Arista Networks ›. The artificial intelligence industry has been hit by a wave of uncertainty over the last few months. From potential financing challenges to regulatory hurdles to export controls, analysts ...</description>
-            </item>
-            <item>
-                <title>Tech Report: My S$2,500 Surface Laptop 8 smears me in the dark, so I took its camera software apart</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-my-s2500-surface-laptop-8-smears-me-in-the-dark-so-i--526.html</guid>
-                <pubDate>Sun, 27 Dec 2026 09:50:15 +0700</pubDate>
-                <description>This is me waving at my S$2,500 laptop in a dim room, with the camera exactly as it ships:. And the same camera, same room, same evening, once Microsoft's and Qualcomm's processing is out of the way:. Recent findings suggest that not the same wave, so don't compare finger by fing...</description>
             </item>
 </channel>
 </rss>

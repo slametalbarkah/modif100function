@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need</title>
+    <meta name="description" content="According to recent reports, curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of op">
+    <meta name="keywords" content="writing, curl, commands, methods, headers, json">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need">
+    <meta property="og:description" content="According to recent reports, curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of op">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzez1wa8l2r3e0e44atq.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T10:31:17+07:00">
+    <meta name="pubdate" content="2026-12-28T10:30:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzez1wa8l2r3e0e44atq.png"], "datePublished": "2026-12-28T10:30:00+07:00", "dateModified": "2026-12-28T10:31:17+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need", "item": "https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Nee?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mi"}}, {"@type": "Question", "name": "What are the key details about Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Nee?", "acceptedAnswer": {"@type": "Answer", "text": "That's a GET request. curl prints the response body to stdout and nothing else: no status code, no headers. Most of the flags below exist to see more, or send more."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need", "url": "https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-28T10:30:00+07:00">
+    <meta property="article:modified_time" content="2026-12-28T10:31:17+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="3 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need">
+    <meta name="twitter:description" content="According to recent reports, curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of op">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzez1wa8l2r3e0e44atq.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzez1wa8l2r3e0e44atq.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="writing, curl, commands, methods, headers, json">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Writing curl Commands: Methods, Headers, JSON Bodies, Auth a</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T10:30:00+07:00">28 Dec 2026, 10:30 (3 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 3 min read (628 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need%20https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need&url=https://slametalbarkah.github.io/modif100function/artikel/writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate.</li><li style='margin-bottom:6px;'>curl prints the response body to stdout and nothing else: no status code, no headers.</li><li style='margin-bottom:6px;'>According to recent reports, when something doesn't work, -v is the first thing to try.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-766" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-766" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-766" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzez1wa8l2r3e0e44atq.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-766">According to recent reports, curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate. It also has hundreds of options, and a few of the common ones don't do what their names suggest. These are the flags that cover nearly all day-to-day API work, plus the mistakes that cause confusing results.</p>
+<p>That's a GET request. curl prints the response body to stdout and nothing else: no status code, no headers. Most of the flags below exist to see more, or send more.</p>
+<p>According to recent reports, when something doesn't work, -v is the first thing to try. Nine times out of ten the problem is visible in the request headers: a missing Content-Type, the wrong Authorization, or a redirect you didn't expect.</p>
+<p>To print just the status code, use -w (write-out) and discard the body:.</p>
+<p>According to recent reports, -s silences the progress meter, -o /dev/null throws away the body, and -w prints variables after the transfer. %{time_total} is another useful one for rough timing.</p>
+<p>But you often don't need it. curl picks the method from the other flags: -d and --json imply POST, -I implies HEAD, -F implies POST. Writing -X POST -d '...' is harmless but redundant.</p>
+<p>Two places where -X causes trouble:.</p>
+<p>According to recent reports, -H adds a header. Repeat it for each one:.</p>
+<p>For bearer tokens, use double quotes so your shell expands the variable:.</p>
+<p>With single quotes, curl would literally send the text $API_TOKEN. That's a common reason for an unexpected 401.</p>
+<p>Single quotes around the body keep the shell from touching the double quotes and any $ inside the JSON.</p>
+<p>Don't forget the Content-Type header. On its own, -d sends Content-Type: application/x-www-form-urlencoded, and many frameworks will then fail to parse the body as JSON or silently treat it as empty.</p>
+<p id="sec-mid-766">curl 7.82 and later have a shortcut that sets everything for you:.</p>
+<p>--json sends the data as a POST, and sets both Content-Type: application/json and Accept: application/json.</p>
+<p>For a larger body, read it from a file with @:.</p>
+<p>According to recent reports, watch out for -d @file: it strips carriage returns and newlines from the file. That's fine for JSON, where line breaks are just whitespace, but it corrupts anything where newlines matter, like NDJSON or a CSV upload. --data-binary @file sends the file exactly as it is.</p>
+<p>--data-urlencode encodes each value for you. Plain -d sends the text as is, so &amp; or spaces in a value would break the form.</p>
+<p>Multipart uploads, as a browser sends for , use -F:.</p>
+<p>The @ means "read this file and attach it". Don't set Content-Type yourself for multipart; curl has to generate the boundary string, and a manual header will be missing it.</p>
+<p>It has been revealed that you can write the query string into the URL, but quote the whole URL, because &amp; and ? mean something to the shell:.</p>
+<p>Or let curl build and encode it with -G, which turns -d and --data-urlencode data into query parameters on a GET:.</p>
+<p>Keep secrets in environment variables rather than typing them into the command, and be careful when pasting curl commands into tickets or chat: the Authorization header goes with them.</p>
+<p>Sources indicate that curl's exit code is 0 even when the server returns a 404 or 500, as long as the transfer worked. In scripts, that's rarely what you want:.</p>
+<p>When I'm writing one from an API doc instead, I use a curl command generator: choose the method, add headers and a JSON body, and copy a correctly quoted command.</p>
+<p id="sec-end-766">The generator is part of ilovekit, a collection of free developer tools. It runs in your browser, so the URLs and tokens you enter aren't sent anywhere.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="how-do-you-implement-api-schema-versioning-and-deprecation-header-606.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How Do You Implement API Schema Versioning and Deprecation Headers (RFC 8594) in FastAPI ?</a></li><li><a href="kids-only-need-about-a-week-of-outfits-keep-the-ones-they-already-748.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Kids Only Need About a Week of Outfits – Keep the Ones They Already Wear</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-28T10:30:00+07:00">28 Dec 2026, 10:30 (3 mins ago)</time>. <a href="https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="await-import-passed-every-check-and-still-broke-the-download-butt-767.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #767. await import() Passed Every Check and Still Broke the D</a></div>
+        <div><a href="self-hosting-future-agi-apache-20-core-but-three-bills-to-read-fi-770.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #770. Self-Hosting Future AGI: Apache-2.0 Core, but Three Bil &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="vim-flaw-can-run-commands-when-owners-open-a-text-file-despite-st-776.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #776. Vim Flaw Can Run Commands When Owners Open a Text File Despite Strict Modeline Checks
+        </a>
+        
+        <a href="mechanical-breakdown-insurance-can-beat-an-extended-warranty-but--760.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #760. Mechanical Breakdown Insurance Can Beat an Extended Warranty – but Most Cars Need Neither
+        </a>
+        
+        <a href="kids-only-need-about-a-week-of-outfits-keep-the-ones-they-already-748.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #748. Kids Only Need About a Week of Outfits – Keep the Ones They Already Wear
+        </a>
+        
+        <a href="upgrades-to-your-rental-can-count-as-damage-get-permission-in-wri-707.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #707. Upgrades to Your Rental Can Count as Damage – Get Permission in Writing First
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="gohighlevel-makecom-integration-guide-2026-763.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #763. GoHighLevel + Make.com Integration Guide (2026)</a></li><li style="margin-bottom:5px;"><a href="5-scam-messages-every-indian-student-should-recognise-before-clic-765.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #765. 5 Scam Messages Every Indian Student Should Recognise Before Clicking</a></li><li style="margin-bottom:5px;"><a href="industry-news-github-actions-security-checklist-for-2026-pin-shas-769.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #769. Industry News: GitHub Actions Security Checklist for 2026: Pin SHAs, Lock Down pull_request_target, Use OIDC</a></li><li style="margin-bottom:5px;"><a href="gemini-4-live-gpt-6-cyber-tests-anthropics-pause-768.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #768. Gemini 4 Live, GPT-6 Cyber Tests &amp; Anthropic&#x27;s Pause</a></li><li style="margin-bottom:5px;"><a href="await-import-passed-every-check-and-still-broke-the-download-butt-767.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #767. await import() Passed Every Check and Still Broke the Download Button</a></li><li style="margin-bottom:5px;"><a href="writing-curl-commands-methods-headers-json-bodies-auth-and-the-fl-766.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #766. Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need</a></li><li style="margin-bottom:5px;"><a href="self-hosting-future-agi-apache-20-core-but-three-bills-to-read-fi-770.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #770. Self-Hosting Future AGI: Apache-2.0 Core, but Three Bills to Read First</a></li><li style="margin-bottom:5px;"><a href="how-we-built-real-time-file-locks-pretooluse-and-private-git-snap-771.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #771. How We Built Real-Time File Locks (PreToolUse) and Private Git Snapshots for Parallel Coding Agents (AnY v2.10.4)</a></li><li style="margin-bottom:5px;"><a href="i-thought-an-ai-camera-guide-just-describes-the-photo-the-walking-772.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #772. I thought an AI camera guide just describes the photo. The walking warnings, distance numbers and slow answers proved it is harder.</a></li><li style="margin-bottom:5px;"><a href="2560-onboarding-cost-2000-fee-072-month-payback-826-of-first-year-773.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #773. $2,560 onboarding cost, $2,000 fee: 0.72-month payback, 8.26% of first-year GP</a></li><li style="margin-bottom:5px;"><a href="george-pickens-sensational-catch-off-the-front-of-defenders-helme-727.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #727. George Pickens&#x27; sensational catch off the front of defender&#x27;s helmet highlights the upside the Cowboys would miss by letting him walk</a></li><li style="margin-bottom:5px;"><a href="practice-sql-essentials-774.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #774. Practice SQL Essentials</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
