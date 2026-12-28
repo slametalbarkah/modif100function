@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>When an API Times Out but the Operation Succeeds</title>
+    <meta name="description" content="Imagine a workflow that creates a contact in a CRM. Your application sends the request, the CRM creates the contact, and then the connection fails before y">
+    <meta name="keywords" content="times, operation, succeeds">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="When an API Times Out but the Operation Succeeds">
+    <meta property="og:description" content="Imagine a workflow that creates a contact in a CRM. Your application sends the request, the CRM creates the contact, and then the connection fails before y">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxi8znyyxl49pyzw0es2q.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T21:56:41+07:00">
+    <meta name="pubdate" content="2026-12-28T21:50:20+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "When an API Times Out but the Operation Succeeds", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxi8znyyxl49pyzw0es2q.png"], "datePublished": "2026-12-28T21:50:20+07:00", "dateModified": "2026-12-28T21:56:41+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "When an API Times Out but the Operation Succeeds", "item": "https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding When an API Times Out but the Operation Succeeds?", "acceptedAnswer": {"@type": "Answer", "text": "Your application sends the request, the CRM creates the contact, and then the connection fails before your application receives the response."}}, {"@type": "Question", "name": "What are the key details about When an API Times Out but the Operation Succeeds?", "acceptedAnswer": {"@type": "Answer", "text": "From the client's perspective, the request failed. From the provider's perspective, the operation may have succeeded."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "When an API Times Out but the Operation Succeeds", "url": "https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-28T21:50:20+07:00">
+    <meta property="article:modified_time" content="2026-12-28T21:56:41+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="4 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="When an API Times Out but the Operation Succeeds">
+    <meta name="twitter:description" content="Imagine a workflow that creates a contact in a CRM. Your application sends the request, the CRM creates the contact, and then the connection fails before y">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxi8znyyxl49pyzw0es2q.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxi8znyyxl49pyzw0es2q.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="When an API Times Out but the Operation Succeeds">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="times, operation, succeeds">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>When an API Times Out but the Operation Succeeds</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>When an API Times Out but the Operation Succeeds</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T21:50:20+07:00">28 Dec 2026, 21:50 (8 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 4 min read (726 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=When an API Times Out but the Operation Succeeds%20https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=When an API Times Out but the Operation Succeeds&url=https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Imagine a workflow that creates a contact in a CRM.</li><li style='margin-bottom:6px;'>Your application sends the request, the CRM creates the contact, and then the connection fails before your application receives the response.</li><li style='margin-bottom:6px;'>From the client's perspective, the request failed.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-913" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-913" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-913" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="When an API Times Out but the Operation Succeeds" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxi8znyyxl49pyzw0es2q.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-913">Imagine a workflow that creates a contact in a CRM.</p>
+<p>Your application sends the request, the CRM creates the contact, and then the connection fails before your application receives the response.</p>
+<p>From the client's perspective, the request failed. From the provider's perspective, the operation may have succeeded.</p>
+<p>What should the client do next?</p>
+<p>According to recent reports, A retry loop can make a network call more resilient, but it cannot, by itself, tell you whether the original business operation took effect. That distinction matters when an API creates records, sends messages, provisions resources, or performs other external actions.</p>
+<p>There are at least three possibilities when a write request times out:.</p>
+<p>The timeout alone cannot distinguish between these possibilities.</p>
+<p>Industry observers note that HTTP already reflects this distinction. RFC 9110, section 9.2.2 describes idempotent request semantics and cautions against automatically repeating non-idempotent requests unless their semantics are known to be idempotent or the client can establish that the original request was not applied.</p>
+<p>A useful question to ask before adding a retry is therefore: what happens if the first attempt already succeeded?</p>
+<p>The following simulation uses only Python's standard language features. It creates a synthetic CRM record before raising a timeout. The lookup is deliberately simplified to demonstrate the control flow.</p>
+<p>Copy this into a file named lost_response.py and run python lost_response.py. It needs no API credentials, external services, or packages.</p>
+<p>The actual output from CPython 3.13.5 was:.</p>
+<p>The first case creates two records despite using the same operation key. The mock provider does not enforce uniqueness, so passing a key alone does not prevent duplicate effects.</p>
+<p>In the second case, the application checks the original operation instead of creating another record. The matching record resolves the uncertainty in this simplified model.</p>
+<p>It has been revealed that the final two cases are equally important. Missing or conflicting evidence does not establish that the operation failed. The client must not silently convert uncertainty into permission to replay.</p>
+<p id="sec-mid-913">Some APIs provide an explicit idempotency contract. A client can supply a stable operation identifier, and the provider can recognize a repeated attempt and return or recover the original result.</p>
+<p>In a recent development, the identifier should represent the logical operation, not an individual network attempt. Generating a fresh key for each retry defeats the purpose.</p>
+<p>Here is a second, deliberately simplified mock. This time the provider enforces one record per key and rejects reuse with different input.</p>
+<p>Save it as idempotent_provider.py and run it separately.</p>
+<p>Recent findings suggest that the crucial change is not the presence of a key. It is the provider's behavior when that key is reused.</p>
+<p>Real provider contracts vary: check the scope, retention period, concurrency semantics, input comparison, and treatment of errors. An API that accepts an arbitrary header does not necessarily implement idempotency. For further discussion, see Making retries safe with idempotent APIs in the Amazon Builders' Library.</p>
+<p>One useful mental model is to track the operation, rather than just the last request.</p>
+<p>Backoff, jitter, rate-limit handling, and retry budgets still matter. They govern when and how often an eligible attempt should occur. They cannot independently establish that repeating a business operation is safe.</p>
+<p>It has been revealed that the mock examples above keep their state in memory. They do not handle concurrent workers, crashes, persistent storage, account isolation, or delayed provider visibility.</p>
+<p>A real implementation needs to consider at least the following:.</p>
+<p>Even a durable local database cannot atomically control an independent provider. Local state and provider-specific guarantees must work together. There is no universal exactly-once guarantee in these examples.</p>
+<p>Reliability is not just the ability to repeat a request. It is also knowing when repeating an operation is justified, when to verify its outcome, and when to stop.</p>
+<p>Before adding another retry loop, identify the operation's side effects, understand the provider's contract, and decide what your application should do when the outcome is genuinely unknown.</p>
+<p>According to recent reports, have you encountered a timeout where the provider had already completed the operation? What evidence did your integration use to decide whether to retry?</p>
+<p id="sec-end-913">In a recent development, AI disclosure: ChatGPT generated the initial article draft and illustrative code. Both example scripts were executed with assertions on CPython 3.13.5. The examples are synthetic educational simulations, not production-qualified implementations. The human author is responsible for reviewing and approving the published article.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-3-earlier-times-the-faa-barred-us-airlines-from-airsp-860.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: 3 earlier times the FAA barred U.S. airlines from airspace</a></li><li><a href="industry-news-bumped-from-your-flight-ask-for-cash-up-to-four-tim-903.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Bumped From Your Flight? Ask for Cash – Up to Four Times Your One-Way Fare</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/adrayesus/when-an-api-times-out-but-the-operation-succeeds-55hc" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-28T21:50:20+07:00">28 Dec 2026, 21:50 (8 mins ago)</time>. <a href="https://dev.to/adrayesus/when-an-api-times-out-but-the-operation-succeeds-55hc" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-leicester-city-team-news-and-predicted-xi-to-face-ley-797.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #797. Tech Report: Leicester City team news and predicted XI </a></div>
+        <div><a href="slow-currents-deep-inside-the-earth-may-explain-the-grand-canyons-878.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #878. Slow currents deep inside the Earth may explain the Gra &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-bumped-from-your-flight-ask-for-cash-up-to-four-tim-903.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #903. Industry News: Bumped From Your Flight? Ask for Cash – Up to Four Times Your One-Way Fare
+        </a>
+        
+        <a href="tech-report-3-earlier-times-the-faa-barred-us-airlines-from-airsp-860.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #860. Tech Report: 3 earlier times the FAA barred U.S. airlines from airspace
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-winners-and-losers-behind-the-ftse-100s-record-year-930.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #930. The winners and losers behind the FTSE 100’s record year</a></li><li style="margin-bottom:5px;"><a href="latest-update-seth-macfarlanes-latest-8-part-series-debuts-to-sol-819.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #819. Latest Update: Seth MacFarlane’s Latest 8-Part Series Debuts To Solid Rotten Tomatoes Audience Score</a></li><li style="margin-bottom:5px;"><a href="usd-invoice-vat-in-eur-bt-5-bt-6-and-bt-111-in-xrechnung-and-zugf-910.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #910. USD invoice, VAT in EUR: BT-5, BT-6 and BT-111 in XRechnung and ZUGFeRD — 26 checks and currencycheck.js</a></li><li style="margin-bottom:5px;"><a href="tech-report-leicester-city-team-news-and-predicted-xi-to-face-ley-797.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #797. Tech Report: Leicester City team news and predicted XI to face Leyton Orient as Russell Martin looks to end 2026 on a high</a></li><li style="margin-bottom:5px;"><a href="when-an-api-times-out-but-the-operation-succeeds-913.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #913. When an API Times Out but the Operation Succeeds</a></li><li style="margin-bottom:5px;"><a href="slow-currents-deep-inside-the-earth-may-explain-the-grand-canyons-878.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #878. Slow currents deep inside the Earth may explain the Grand Canyon’s missing rock layers</a></li><li style="margin-bottom:5px;"><a href="early-linux-75-benchmarks-deliver-up-to-35-gains-on-amd-strix-hal-920.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #920. Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump</a></li><li style="margin-bottom:5px;"><a href="ask-your-day-care-about-every-discount-you-may-get-to-use-only-on-897.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #897. Ask Your Day Care About Every Discount – You May Get to Use Only One</a></li><li style="margin-bottom:5px;"><a href="breaking-i-built-nettopo-maps-v10-a-lightweight-self-hosted-alter-915.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #915. Breaking: I built NetTopo Maps (v1.0) — a lightweight, self-hosted alternative to MikroTik The Dude (Docker + SQLite)</a></li><li style="margin-bottom:5px;"><a href="how-i-built-a-1-sentence-ai-crm-with-react-tanstack-router-and-su-916.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #916. How I built a 1-sentence AI CRM with React, TanStack Router, and Supabase RLS</a></li><li style="margin-bottom:5px;"><a href="breaking-welcome-to-the-era-of-creativity-918.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #918. Breaking: Welcome to the Era of Creativity</a></li><li style="margin-bottom:5px;"><a href="auditing-dns-dnssec-caa-http3-ech-tls-alpn-and-email-anti-spoofin-921.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #921. Auditing DNS, DNSSEC, CAA, HTTP/3 ECH, TLS ALPN, and Email Anti-Spoofing in Python</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
