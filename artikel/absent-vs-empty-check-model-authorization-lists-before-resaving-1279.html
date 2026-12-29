@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absent vs. Empty: Check Model Authorization Lists Before Resaving</title>
+    <meta name="description" content="You open a team model in an admin editor, change nothing, and save. Did that save carry the authorization lists exactly as they arrived, or did it fill in ">
+    <meta name="keywords" content="absent, empty, check, model, authorization, lists">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Absent vs. Empty: Check Model Authorization Lists Before Resaving">
+    <meta property="og:description" content="You open a team model in an admin editor, change nothing, and save. Did that save carry the authorization lists exactly as they arrived, or did it fill in ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm8mq35xg6xwai2hadjpc.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T05:56:29+07:00">
+    <meta name="pubdate" content="2026-12-30T05:52:25+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Absent vs. Empty: Check Model Authorization Lists Before Resaving", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm8mq35xg6xwai2hadjpc.png"], "datePublished": "2026-12-30T05:52:25+07:00", "dateModified": "2026-12-30T05:56:29+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Absent vs. Empty: Check Model Authorization Lists Before Resaving", "item": "https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Absent vs. Empty: Check Model Authorization Lists Before Resaving?", "acceptedAnswer": {"@type": "Answer", "text": "You open a team model in an admin editor, change nothing, and save. Did that save carry the authorization lists exactly as they arrived, or did it fill in an empty list where a field was simply absent? When the editor normalizes a missing list to an empty array, the form can no longer tell you which"}}, {"@type": "Question", "name": "What are the key details about Absent vs. Empty: Check Model Authorization Lists Before Resaving?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, this is a hand-check you can do in a few minutes before touching a model record, using only the raw payload and the editor's mapping rules. The outputs below are calculated from the cited source, not observed in a running deployment."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Absent vs. Empty: Check Model Authorization Lists Before Resaving", "url": "https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T05:52:25+07:00">
+    <meta property="article:modified_time" content="2026-12-30T05:56:29+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="3 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Absent vs. Empty: Check Model Authorization Lists Before Resaving">
+    <meta name="twitter:description" content="You open a team model in an admin editor, change nothing, and save. Did that save carry the authorization lists exactly as they arrived, or did it fill in ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm8mq35xg6xwai2hadjpc.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm8mq35xg6xwai2hadjpc.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Absent vs. Empty: Check Model Authorization Lists Before Resaving">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="absent, empty, check, model, authorization, lists">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Absent vs. Empty: Check Model Authorization Lists Before Resaving</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Absent vs. Empty: Check Model Authorization Lists Before Res</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T05:52:25+07:00">30 Dec 2026, 05:52 (5 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 3 min read (651 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Absent vs. Empty: Check Model Authorization Lists Before Resaving%20https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Absent vs. Empty: Check Model Authorization Lists Before Resaving&url=https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>You open a team model in an admin editor, change nothing, and save.</li><li style='margin-bottom:6px;'>In a recent development, this is a hand-check you can do in a few minutes before touching a model record, using only the raw payload and the editor's mapping rules.</li><li style='margin-bottom:6px;'>The MonkeyAI model editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds, uses an empty array when either list is missing, and reads the model's enabled flag separately (source).</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-1279" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-1279" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-1279" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Absent vs. Empty: Check Model Authorization Lists Before Resaving" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm8mq35xg6xwai2hadjpc.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1279">You open a team model in an admin editor, change nothing, and save. Did that save carry the authorization lists exactly as they arrived, or did it fill in an empty list where a field was simply absent? When the editor normalizes a missing list to an empty array, the form can no longer tell you which of the two shapes it was given — and that difference is exactly what a pre-change audit is supposed to preserve.</p>
+<p>In a recent development, this is a hand-check you can do in a few minutes before touching a model record, using only the raw payload and the editor's mapping rules. The outputs below are calculated from the cited source, not observed in a running deployment.</p>
+<p>The MonkeyAI model editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds, uses an empty array when either list is missing, and reads the model's enabled flag separately (source). The same source states plainly that these fields describe the editor state, not the server's access-control decision.</p>
+<p>An absent key is a legal payload shape, not a corrupted record. Under JSON Schema object rules, declaring a property does not make it required — only names listed in required are mandatory (reference). So {"user_ids":["u-14"]} with no group_ids key at all is something a producer may legitimately send, and the editor's default is what turns absence into [].</p>
+<p>Rule applied by hand: groupIds = authorization.group_ids if the key exists, otherwise []; memberIds = authorization.user_ids if the key exists, otherwise []; enabled read independently. All records below are invented.</p>
+<p id="sec-mid-1279">Reasoning: A has no group_ids key, so the default fills [] while user_ids passes through. B has the key but an empty array, and no user_ids, so both end up []. C passes both lists through. D reveals the independence of enabled: the group list survives into the form while the flag is read from its own field, so a populated list next to an off switch is a consistent editor state, not a contradiction.</p>
+<p>It has been revealed that change one input and keep everything else fixed: take record A and make the missing list explicit, giving {"group_ids":[],"user_ids":["u-14"]}. Under the same mapping the result is still groupIds = [] and memberIds = ["u-14"] — identical to A. The normalized editor payload is therefore the same whether the sender omitted the key or sent an empty array. Once the form has loaded, the editor cannot recover that distinction for you.</p>
+<p>What the cited lines do not settle: whether the server treats an absent group_ids as no group restriction or as no groups at all. That is a server decision, and the editor source explicitly does not define it. The setup guide's troubleshooting note is a symptom check, not a rule: if a model is missing in the client, check whether it is enabled and accessible to the member or group (setup guide). Settling the absent-key case requires observing the server's own access evaluation for a named member — for example, whether a specific member outside user_ids can select that model in a conversation when group_ids was never sent. Without that observation, record the question as open rather than answering it from the form.</p>
+<p>It has been revealed that this check is not worth running where your export always emits explicit arrays for both lists, or where the decision is to author new grants rather than preserve existing records. It also claims nothing about usage or billing records; those are separate data.</p>
+<p>AI assistance: This draft was prepared with AI assistance. The team preparing material on this project commissioned this article. All records are hypothetical and every output shown is calculated by hand from the cited mapping rule; nothing here was executed or observed in a deployment. A human should verify the current editor source, the facts above, and DEV's policy before publishing.</p>
+<p id="sec-end-1279">This article was created with AI assistance.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-a-camelcase-key-can-make-model-access-look-empty-1277.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: A camelCase Key Can Make Model Access Look Empty</a></li><li><a href="model-grant-blast-radius-two-lists-one-overlap-1283.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Model Grant Blast Radius: Two Lists, One Overlap</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/andrewcooper696/absent-vs-empty-check-model-authorization-lists-before-resaving-14fl" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-30T05:52:25+07:00">30 Dec 2026, 05:52 (5 mins ago)</time>. <a href="https://dev.to/andrewcooper696/absent-vs-empty-check-model-authorization-lists-before-resaving-14fl" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-openbmb-open-sources-minicpm-o-55-an-ai-model-that--1278.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1278. Latest Update: OpenBMB Open-Sources MiniCPM-o 5.5, an A</a></div>
+        <div><a href="industry-news-your-brain-has-a-fast-track-shortcut-that-sends-scr-1262.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1262. Industry News: Your brain has a fast-track shortcut tha &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="model-grant-blast-radius-two-lists-one-overlap-1283.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1283. Model Grant Blast Radius: Two Lists, One Overlap
+        </a>
+        
+        <a href="breaking-a-camelcase-key-can-make-model-access-look-empty-1277.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1277. Breaking: A camelCase Key Can Make Model Access Look Empty
+        </a>
+        
+        <a href="invite-sent-is-not-a-model-grant-reconcile-a-upcoming-hire-batch-1287.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1287. Invite Sent Is Not a Model Grant: Reconcile a Upcoming-Hire Batch
+        </a>
+        
+        <a href="monkeyai-member-exists-model-is-missing-route-the-ticket-1282.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1282. MonkeyAI Member Exists, Model Is Missing: Route the Ticket
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-could-csl-shares-outperform-the-asx-200-in-2027-1290.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1290. Latest Update: Could CSL shares outperform the ASX 200 in 2027?</a></li><li style="margin-bottom:5px;"><a href="the-ivy-reveals-how-many-54-lobster-salads-its-really-selling-aft-1228.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1228. The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar</a></li><li style="margin-bottom:5px;"><a href="industry-news-denmarks-oioubl-21-nemhandel-taxexclusiveamount-qui-1276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1276. Industry News: Denmark&#x27;s OIOUBL 2.1 (NemHandel): TaxExclusiveAmount quirk, CVR mod-11, Moms 63 — 30 checks, oioublcheck.js (part 71)</a></li><li style="margin-bottom:5px;"><a href="breaking-a-camelcase-key-can-make-model-access-look-empty-1277.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1277. Breaking: A camelCase Key Can Make Model Access Look Empty</a></li><li style="margin-bottom:5px;"><a href="latest-update-openbmb-open-sources-minicpm-o-55-an-ai-model-that--1278.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1278. Latest Update: OpenBMB Open-Sources MiniCPM-o 5.5, an AI Model That Listens, Watches and Acts at Once</a></li><li style="margin-bottom:5px;"><a href="absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1279. Absent vs. Empty: Check Model Authorization Lists Before Resaving</a></li><li style="margin-bottom:5px;"><a href="industry-news-your-brain-has-a-fast-track-shortcut-that-sends-scr-1262.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1262. Industry News: Your brain has a fast-track shortcut that sends screams straight to your fear center</a></li><li style="margin-bottom:5px;"><a href="google-apps-script-dopost-webhook-times-out-or-runs-twice-the-ins-1280.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1280. Google Apps Script doPost() Webhook Times Out or Runs Twice? The Instant-200 Queue Pattern (Sheets + Trigger)</a></li><li style="margin-bottom:5px;"><a href="what-is-harness-engineering-how-to-control-what-an-ai-agent-can-d-1281.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1281. What Is Harness Engineering? How to Control What an AI Agent Can Do</a></li><li style="margin-bottom:5px;"><a href="tech-report-coinbase-attacker-generated-178-million-in-apparent-d-1251.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1251. Tech Report: Coinbase attacker generated $178 million in apparent deposits using the same USDC</a></li><li style="margin-bottom:5px;"><a href="so-easy-to-get-along-with-the-hidden-costs-of-going-along-1252.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1252. So Easy to Get Along With: The Hidden Costs of Going Along</a></li><li style="margin-bottom:5px;"><a href="industry-news-meta-ai-chief-states-humans-are-so-stupid-in-leaked-1186.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1186. Industry News: Meta AI chief states &#x27;humans are so stupid&#x27; in leaked comments</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

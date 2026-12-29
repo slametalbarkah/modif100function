@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A card payment has four states, and your code probably handles two</title>
+    <meta name="description" content="Last month I watched a team debug an order that remarked &quot;paid&quot; for six days while the money never arrived. The payment code worked. The problem was that t">
+    <meta name="keywords" content="card, payment, four, states, code, probably">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="A card payment has four states, and your code probably handles two">
+    <meta property="og:description" content="Last month I watched a team debug an order that remarked &quot;paid&quot; for six days while the money never arrived. The payment code worked. The problem was that t">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnou7u7ymnba2mvig69uq.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T05:56:29+07:00">
+    <meta name="pubdate" content="2026-12-30T05:48:47+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "A card payment has four states, and your code probably handles two", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnou7u7ymnba2mvig69uq.png"], "datePublished": "2026-12-30T05:48:47+07:00", "dateModified": "2026-12-30T05:56:29+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "A card payment has four states, and your code probably handles two", "item": "https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding A card payment has four states, and your code probably handles two?", "acceptedAnswer": {"@type": "Answer", "text": "Last month I watched a team debug an order that remarked \"paid\" for six days while the money never arrived. The payment code worked. The problem was that the code only knew about one of the four things that happen to a card payment, and it treated that one as the whole story."}}, {"@type": "Question", "name": "What are the key details about A card payment has four states, and your code probably handles two?", "acceptedAnswer": {"@type": "Answer", "text": "Here are the four, what your database should hold for each, and where the gaps usually are."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "A card payment has four states, and your code probably handles two", "url": "https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T05:48:47+07:00">
+    <meta property="article:modified_time" content="2026-12-30T05:56:29+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="3 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="A card payment has four states, and your code probably handles two">
+    <meta name="twitter:description" content="Last month I watched a team debug an order that remarked &quot;paid&quot; for six days while the money never arrived. The payment code worked. The problem was that t">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnou7u7ymnba2mvig69uq.png">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnou7u7ymnba2mvig69uq.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A card payment has four states, and your code probably handles two">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="card, payment, four, states, code, probably">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>A card payment has four states, and your code probably handles two</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>A card payment has four states, and your code probably handl</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T05:48:47+07:00">30 Dec 2026, 05:48 (9 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 3 min read (557 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=A card payment has four states, and your code probably handles two%20https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=A card payment has four states, and your code probably handles two&url=https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Last month I watched a team debug an order that remarked "paid" for six days while the money never arrived.</li><li style='margin-bottom:6px;'>Here are the four, what your database should hold for each, and where the gaps usually are.</li><li style='margin-bottom:6px;'>When a customer taps or types a card, the issuer does not move money.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-1284" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-1284" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-1284" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="A card payment has four states, and your code probably handles two" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnou7u7ymnba2mvig69uq.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1284">Last month I watched a team debug an order that remarked "paid" for six days while the money never arrived. The payment code worked. The problem was that the code only knew about one of the four things that happen to a card payment, and it treated that one as the whole story.</p>
+<p>Here are the four, what your database should hold for each, and where the gaps usually are.</p>
+<p>When a customer taps or types a card, the issuer does not move money. It reserves an amount against the cardholder's limit and hands back an authorization code. Nothing has settled. Nothing is in your account. The customer's available balance drops, which is why they sometimes see the charge before you have shipped anything.</p>
+<p>Store: authorization id, authorized amount, currency, expiry if the API gives you one.</p>
+<p>In a recent development, capture is where you tell the processor "take this much of that hold". It can be full, partial, or split into several captures. A restaurant that adds a tip captures more than it authorized. A shop that ships in two boxes can capture twice.</p>
+<p>Industry observers note that this is the stage where most bugs live, because it is the one stage your code usually does implement, and it feels like the end. It is not. Capture creates a charge. It does not create a payment in your bank account.</p>
+<p>Store: capture id, captured amount, timestamp, and the link back to the authorization.</p>
+<p>Captured charges go into a batch that the acquirer submits to the card network. Settlement is when the network moves the money between banks, and it runs on a schedule you do not set. That is the reason a Friday sale can land in your account on Tuesday.</p>
+<p id="sec-mid-1284">Settlement is also where fees stop being abstract. Interchange, the processor's markup, and the network's assessment are taken out at this layer, not at capture. A charge of 100 does not become a payout of 100 minus a number you guessed.</p>
+<p>Store: settlement date, the net amount, and the fee breakdown if the API exposes it.</p>
+<p>Recent findings suggest that the payout is the bank transfer, and it is usually a sum of many charges minus fees, refunds, and any reserve the processor holds. One payout can cover three days and include a refund from last week. If your reconciliation assumes one order equals one bank line, it will never balance.</p>
+<p>Store: payout id, the period it covers, and the charges inside it.</p>
+<p>It has been revealed that treat the payment as a state machine with four transitions, and let each one be driven by an event rather than by your own optimistic write. When the capture succeeds, write the capture, not "paid". When the settlement arrives, write it. When the payout lands, match it.</p>
+<p>Two habits that pay for themselves:.</p>
+<p>It has been revealed that and one rule that saves arguments with finance: the order status your customers see and the payment state your database stores should be two different fields. "Paid" is a business decision. "Captured" is a fact.</p>
+<p id="sec-end-1284">If you want the vocabulary sorted out, the difference between a gateway, a processor, and a payment facilitator is the piece most teams get wrong first, and it decides which API you are actually integrating: Gateway vs processor vs facilitator.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-man-utd-choose-four-man-shortlist-for-8216priority8-1196.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Man Utd choose four-man shortlist for &amp;#8216;priority&amp;#8217; January signing after green light for £25m transfer</a></li><li><a href="expert-evertons-four-best-players-are-not-delivering-one-is-keen--1040.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Expert: Everton&#x27;s four best players are not delivering, one is keen to leave</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/globaljobsradar/a-card-payment-has-four-states-and-your-code-probably-handles-two-31im" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-30T05:48:47+07:00">30 Dec 2026, 05:48 (9 mins ago)</time>. <a href="https://dev.to/globaljobsradar/a-card-payment-has-four-states-and-your-code-probably-handles-two-31im" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-how-my-two-days-in-maryland-sped-by-1270.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1270. Latest Update: How My Two Days in Maryland Sped By</a></div>
+        <div><a href="latest-update-single-file-web-apps-for-arabic-small-business-what-1285.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1285. Latest Update: Single-file web apps for Arabic small bu &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="model-grant-blast-radius-two-lists-one-overlap-1283.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1283. Model Grant Blast Radius: Two Lists, One Overlap
+        </a>
+        
+        <a href="latest-update-how-my-two-days-in-maryland-sped-by-1270.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1270. Latest Update: How My Two Days in Maryland Sped By
+        </a>
+        
+        <a href="a-hrefhttpswwwfiercehealthcarecompayerslawmakers-are-now-turning--1259.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1259. <a href="https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements" hreflang="en">Trump signs sweeping healthcare package with PBM reforms, Medicare payment fixes
+        </a>
+        
+        <a href="use-fanduel-promo-code-to-get-150-in-bonus-bets-for-oregon-housto-1217.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1217. Use FanDuel promo code to get $150 in bonus bets for Oregon-Houston, college football, Spurs-Grizzlies, NBA
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-could-csl-shares-outperform-the-asx-200-in-2027-1290.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1290. Latest Update: Could CSL shares outperform the ASX 200 in 2027?</a></li><li style="margin-bottom:5px;"><a href="the-ivy-reveals-how-many-54-lobster-salads-its-really-selling-aft-1228.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1228. The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar</a></li><li style="margin-bottom:5px;"><a href="industry-news-denmarks-oioubl-21-nemhandel-taxexclusiveamount-qui-1276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1276. Industry News: Denmark&#x27;s OIOUBL 2.1 (NemHandel): TaxExclusiveAmount quirk, CVR mod-11, Moms 63 — 30 checks, oioublcheck.js (part 71)</a></li><li style="margin-bottom:5px;"><a href="breaking-a-camelcase-key-can-make-model-access-look-empty-1277.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1277. Breaking: A camelCase Key Can Make Model Access Look Empty</a></li><li style="margin-bottom:5px;"><a href="latest-update-openbmb-open-sources-minicpm-o-55-an-ai-model-that--1278.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1278. Latest Update: OpenBMB Open-Sources MiniCPM-o 5.5, an AI Model That Listens, Watches and Acts at Once</a></li><li style="margin-bottom:5px;"><a href="absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1279. Absent vs. Empty: Check Model Authorization Lists Before Resaving</a></li><li style="margin-bottom:5px;"><a href="industry-news-your-brain-has-a-fast-track-shortcut-that-sends-scr-1262.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1262. Industry News: Your brain has a fast-track shortcut that sends screams straight to your fear center</a></li><li style="margin-bottom:5px;"><a href="google-apps-script-dopost-webhook-times-out-or-runs-twice-the-ins-1280.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1280. Google Apps Script doPost() Webhook Times Out or Runs Twice? The Instant-200 Queue Pattern (Sheets + Trigger)</a></li><li style="margin-bottom:5px;"><a href="what-is-harness-engineering-how-to-control-what-an-ai-agent-can-d-1281.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1281. What Is Harness Engineering? How to Control What an AI Agent Can Do</a></li><li style="margin-bottom:5px;"><a href="tech-report-coinbase-attacker-generated-178-million-in-apparent-d-1251.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1251. Tech Report: Coinbase attacker generated $178 million in apparent deposits using the same USDC</a></li><li style="margin-bottom:5px;"><a href="so-easy-to-get-along-with-the-hidden-costs-of-going-along-1252.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1252. So Easy to Get Along With: The Hidden Costs of Going Along</a></li><li style="margin-bottom:5px;"><a href="industry-news-meta-ai-chief-states-humans-are-so-stupid-in-leaked-1186.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1186. Industry News: Meta AI chief states &#x27;humans are so stupid&#x27; in leaked comments</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
