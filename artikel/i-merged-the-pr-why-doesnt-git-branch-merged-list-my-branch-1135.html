@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I merged the PR. Why doesn't git branch --merged list my branch?</title>
+    <meta name="description" content="Industry observers note that every time I give an AI coding agent a task, I create a worktree for it. When the task is done, I delete the worktree. Here's ">
+    <meta name="keywords" content="merged, doesn, branch, list">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="I merged the PR. Why doesn't git branch --merged list my branch?">
+    <meta property="og:description" content="Industry observers note that every time I give an AI coding agent a task, I create a worktree for it. When the task is done, I delete the worktree. Here's ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fone3u5ua69jlj7lhkgmv.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T21:04:28+07:00">
+    <meta name="pubdate" content="2026-12-29T21:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "I merged the PR. Why doesn't git branch --merged list my branch?", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fone3u5ua69jlj7lhkgmv.png"], "datePublished": "2026-12-29T21:00:00+07:00", "dateModified": "2026-12-29T21:04:28+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "I merged the PR. Why doesn't git branch --merged list my branch?", "item": "https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding I merged the PR. Why doesn't git branch --merged list my branch??", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that every time I give an AI coding agent a task, I create a worktree for it. When the task is done, I delete the worktree."}}, {"@type": "Question", "name": "What are the key details about I merged the PR. Why doesn't git branch --merged list my branch??", "acceptedAnswer": {"@type": "Answer", "text": "ParalleLane's Delete Worktree dialog. With these settings, feature/layer-effects stays around."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "I merged the PR. Why doesn't git branch --merged list my branch?", "url": "https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T21:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-29T21:04:28+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="6 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="I merged the PR. Why doesn't git branch --merged list my branch?">
+    <meta name="twitter:description" content="Industry observers note that every time I give an AI coding agent a task, I create a worktree for it. When the task is done, I delete the worktree. Here's ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fone3u5ua69jlj7lhkgmv.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fone3u5ua69jlj7lhkgmv.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="I merged the PR. Why doesn&#x27;t git branch --merged list my branch?">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="merged, doesn, branch, list">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>I merged the PR. Why doesn't git branch --merged list my branch?</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>I merged the PR. Why doesn&#x27;t git branch --merged list my bra</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-29T21:00:00+07:00">29 Dec 2026, 21:00 (6 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 6 min read (1160 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=I merged the PR. Why doesn't git branch --merged list my branch?%20https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=I merged the PR. Why doesn't git branch --merged list my branch?&url=https://slametalbarkah.github.io/modif100function/artikel/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-1135.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that every time I give an AI coding agent a task, I create a worktree for it.</li><li style='margin-bottom:6px;'>Here's what I see when I delete a worktree in ParalleLane.</li><li style='margin-bottom:6px;'>ParalleLane's Delete Worktree dialog.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-1135" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-1135" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-1135" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="I merged the PR. Why doesn't git branch --merged list my branch?" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fone3u5ua69jlj7lhkgmv.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1135">Industry observers note that every time I give an AI coding agent a task, I create a worktree for it. When the task is done, I delete the worktree.</p>
+<p>Here's what I see when I delete a worktree in ParalleLane.</p>
+<p>ParalleLane's Delete Worktree dialog. With these settings, feature/layer-effects stays around.</p>
+<p>Recent findings suggest that if I've just merged the PR, I can delete the branch along with the worktree. But sometimes I delete only the worktree. A few days later, I look at the branch name and wonder, “Did I merge this into main?”.</p>
+<p>When I started building branch cleanup for ParalleLane, I thought one Git command would give me the list I needed.</p>
+<p>But sometimes a branch was missing from that list. I'd merged the PR on GitHub, and the code was right there in main.</p>
+<p>Say I'm working on an app where every large download fails after about 30 seconds.</p>
+<p>I create a branch called feature/timeout, increase the download timeout from 30 seconds to two minutes, and commit the change. Then I notice the README still says 30 seconds. I fix that in a second commit and click Squash and merge on GitHub.</p>
+<p>Industry observers note that next, I create feature/retry from the updated main. I make the app retry failed downloads up to two more times. For this PR, I choose Create a merge commit.</p>
+<p>There's a problem, though. If the server never responds, the app waits two minutes on each of three attempts.</p>
+<p>It takes six minutes just to find out the download failed.</p>
+<p>I decide to drop automatic retries for now and revert the merge commit from the second PR.</p>
+<p>Sources indicate that I bring my local main up to date. The timeout is now two minutes, and failed downloads no longer trigger a retry.</p>
+<p>I delete both worktrees and keep both local branches.</p>
+<p>When I open ParalleLane's cleanup dialog and select main, the only branch I see is feature/retry, the one I just reverted.</p>
+<p>Recent findings suggest that where did feature/timeout go? I check in the terminal.</p>
+<p>Would Git let me delete feature/timeout even though it was missing from the list?</p>
+<p>When I was designing the cleanup feature, my proposal was to get the list from git branch --merged main and run git branch -d on each branch the user selected.</p>
+<p>I figured -d would double-check that the branch had been merged into main before deleting it.</p>
+<p>I could specify main when listing branches, but there was nowhere to pass it when deleting one.</p>
+<p>Let's say I've pushed every commit on both branches and left both branches on GitHub after merging the PRs. Each local branch tracks its remote counterpart.</p>
+<p>According to recent reports, if I try to delete feature/timeout with git branch -d, Git checks whether it's been merged into origin/feature/timeout. If the branch has no upstream configured, Git falls back to the current HEAD.</p>
+<p>Both feature/timeout and origin/feature/timeout point to the commit where I fixed the README.</p>
+<p>With main checked out, git branch -d feature/timeout would warn me that feature/timeout hasn't been merged into HEAD.</p>
+<p>Then it would delete the branch anyway.</p>
+<p>That's the part I got wrong in my original design for branch cleanup.</p>
+<p>According to recent reports, I'd already checked that the timeout was two minutes. Had the README change somehow gone missing?</p>
+<p id="sec-mid-1135">I compared both branches with main.</p>
+<p>Sources indicate that the diff for feature/timeout is empty. Both the download code and the README are identical to what's in main.</p>
+<p>It has been revealed that the only branch with a difference is feature/retry, the one that highlighted up in the cleanup dialog. It still has the automatic retry code.</p>
+<p>Here's how the two branches compare.</p>
+<p>I drew the commit graph for the two merges and the revert.</p>
+<p>In a recent development, the orange line at the top is feature/timeout. The green line at the bottom is feature/retry. main right now points to R on the far right.</p>
+<p>For each branch, git branch --merged main checks whether it can reach the tip of that branch by following parent links back from main.</p>
+<p>It has been revealed that let's start at R on the far right. That's the commit where I reverted the merge and removed the automatic retry code.</p>
+<p>One step to the left is the merge commit M. From here, the path splits in two because M has two parents.</p>
+<p>Sources indicate that follow the dark blue line and you reach S, where main was just before the merge. Follow the green line down and you reach D, the commit that added automatic retries.</p>
+<p>Recent findings suggest that even after removing the retry code, I can still get from R to D through M. That's why feature/retry, which points to D, stays on the list.</p>
+<p>So which path takes me to C, the tip of feature/timeout?</p>
+<p>B is where I increased the timeout. C is where I went back and fixed the README. When I clicked Squash and merge on GitHub, it combined those changes into a new commit, S.</p>
+<p>But S has only one parent, A. The path goes straight from S to A, skipping both B and C.</p>
+<p>Both the timeout increase and the README fix made it into main. Neither of the original commits did.</p>
+<p>In a recent development, as long as the remote branches are still there, I can look up the original commits on GitHub. But what can I find on main alone?</p>
+<p>I used git log to see which commits were on each branch but missing from the history of main.</p>
+<p>Recent findings suggest that feature/timeout, the branch with the empty diff, gives me two commits. From top to bottom, they're C and B.</p>
+<p>feature/retry, the branch whose files differ from main, gives me nothing.</p>
+<p>According to recent reports, if I want to revisit just the README fix, I can find that commit directly on feature/timeout. If I look up the same change on main, I get the timeout code change along with it.</p>
+<p>It has been revealed that when I'm cleaning up branches by hand, I might look at those two commits and decide I'll never need to see them separately again. Then I'll delete the branch.</p>
+<p>But how would ParalleLane know whether I'd ever want to look up that README fix on its own again?</p>
+<p>So ParalleLane only lists branches whose tip commits are already in the history of the base branch.</p>
+<p>Sources indicate that I selected master as the base branch in this repository. Next to each branch name is the short SHA of its tip commit.</p>
+<p>At some point, I'll probably wonder, “How did I fix that copy button again?”.</p>
+<p>Even if I've already deleted copy-button-feedback by then, I can open 88e592b in the history of master and see exactly which lines I removed and which ones I added, just as I committed them.</p>
+<p id="sec-end-1135">Adapted from my original Korean post on Velog with AI assistance.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-6-great-straightforward-time-travel-movies-that-pro-1073.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: 6 Great, Straightforward Time Travel Movies That Prove Sci-Fi Doesn&#x27;t Need To Be Complicated</a></li><li><a href="two-hentschel-x-lanza-attorneys-named-to-super-lawyers-2026-flori-1162.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Two Hentschel x Lanza attorneys named to Super Lawyers 2026 Florida Rising Stars list</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/yeosu0107/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-klb" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2026-12-29T21:00:00+07:00">29 Dec 2026, 21:00 (6 mins ago)</time>. <a href="https://dev.to/yeosu0107/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-klb" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="safari-draws-a-canvas-inside-an-svg-in-the-wrong-place-here-is-th-1137.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1137. Safari draws a canvas inside an SVG in the wrong place.</a></div>
+        <div><a href="tech-report-microgreen-salads-on-deck-testing-the-gardyn-microgre-1122.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1122. Tech Report: Microgreen Salads on Deck: Testing the Gar &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="two-hentschel-x-lanza-attorneys-named-to-super-lawyers-2026-flori-1162.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1162. Two Hentschel x Lanza attorneys named to Super Lawyers 2026 Florida Rising Stars list
+        </a>
+        
+        <a href="latest-update-6-great-straightforward-time-travel-movies-that-pro-1073.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1073. Latest Update: 6 Great, Straightforward Time Travel Movies That Prove Sci-Fi Doesn't Need To Be Complicated
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-uk-securities-regulator-cautions-investors-on-usage-1149.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1149. Latest Update: UK Securities Regulator Cautions Investors on Usage of Artificial Intelligence to Make Investment Decisions</a></li><li style="margin-bottom:5px;"><a href="caribou-coffee-introduces-protein-lattes-bringing-more-to-the-dai-1158.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1158. Caribou Coffee® introduces Protein Lattes, bringing more to the daily coffee run</a></li><li style="margin-bottom:5px;"><a href="crunch-fitness-franchisee-to-open-17th-club-in-dallas-fort-worth--1159.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1159. Crunch Fitness franchisee to open 17th Club in Dallas-Fort Worth with Crunch McKinney North</a></li><li style="margin-bottom:5px;"><a href="shiffrin-claims-111th-world-cup-victory-in-austria-1184.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1184. Shiffrin claims 111th World Cup victory in Austria</a></li><li style="margin-bottom:5px;"><a href="solis-injury-lawyers-opens-houston-office-with-five-attorneys-and-1161.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1161. Solis Injury Lawyers opens Houston office with five attorneys and bilingual staff</a></li><li style="margin-bottom:5px;"><a href="tech-report-all-84-episodes-of-this-1010-zombie-universe-are-wort-1063.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1063. Tech Report: All 84 Episodes Of This 10/10 Zombie Universe Are Worth Watching</a></li><li style="margin-bottom:5px;"><a href="one-punch-man-season-3-part-2-is-only-1-week-away-and-it-could-sa-1059.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1059. One-Punch Man Season 3 Part 2 Is Only 1 Week Away, And It Could Save The Franchise</a></li><li style="margin-bottom:5px;"><a href="breaking-one-of-apple-tvs-most-watched-sci-fi-series-officially-e-1060.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1060. Breaking: One of Apple TV’s Most-Watched Sci-Fi Series Officially Ends in 2027</a></li><li style="margin-bottom:5px;"><a href="two-hentschel-x-lanza-attorneys-named-to-super-lawyers-2026-flori-1162.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1162. Two Hentschel x Lanza attorneys named to Super Lawyers 2026 Florida Rising Stars list</a></li><li style="margin-bottom:5px;"><a href="in-the-mid-1800s-engineers-raised-the-city-of-chicago-by-4-feet-1085.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1085. In the mid-1800s, engineers raised the city of Chicago by 4 feet</a></li><li style="margin-bottom:5px;"><a href="how-lyla-harrod-completed-a-rare-traverse-of-the-grand-canyon-1125.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1125. How Lyla Harrod Completed a Rare Traverse of the Grand Canyon</a></li><li style="margin-bottom:5px;"><a href="love-it-or-leave-it-tpg-lead-writer-katie-genters-elite-status-lo-1114.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1114. Love it or leave it: TPG lead writer Katie Genter’s elite status looks for 2027</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
