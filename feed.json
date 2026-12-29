@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/modif100function/feed.json",
   "items": [
     {
-      "id": "930",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-winners-and-losers-behind-the-ftse-100s-record-year-930.html",
-      "title": "The winners and losers behind the FTSE 100’s record year",
-      "content_text": "The FTSE 100 reached 11,000 points for the first time in its history in 2026 after global investors raced for shelter in London’s defensive stocks amid tech volatility and geopolitical shocks. But the best performing stocks which allowed the Square Mile’s blue-chip index to hit this record milestone were an “eclectic bunch” of AI infrastructure plays, North Sea energy producers and takeover targets snapped up by private equity firms. Meanwhile, index stalwarts BP, Shell, Astrazeneca and HSBC all",
-      "image": "https://www.cityam.com/wp-content/uploads/2019/10/013-London-Stock-Exchange-e1715170200641.jpg",
-      "date_published": "2026-12-28T21:56:52+07:00",
+      "id": "998",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/rootman-the-dev-the-entire-distro-hopping-saga-summed-up-in-one-g-998.html",
+      "title": "Rootman The Dev - 🎮 The entire distro hopping saga summed up in one game!",
+      "content_text": "A few years ago, in 2021 to be exact, I started developing a 2D platform game (made with C++ and SFML). I even posted the first steps on X/Twitter. This is what I posted there:. O primeiro esboço do game que estou escrevendo com C++, ainda tem muito trabalho pela frente. #gamedev #cplusplus https://t.co/DMRegQkDe5. I even demonstrated how it was done in the Game Creation with C++ and SFML Course. It's one of the games described in this article: Learn to Create 5 Games with C++ and SFML. I got so",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2lwapj9vpof9y1vizwpu.png",
+      "date_published": "2026-12-29T08:19:43+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "819",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-seth-macfarlanes-latest-8-part-series-debuts-to-sol-819.html",
-      "title": "Latest Update: Seth MacFarlane’s Latest 8-Part Series Debuts To Solid Rotten Tomatoes Audience Score",
-      "content_text": "Seth MacFarlane's newest TV show has viewers in stitches. Sources indicate that macFarlane's new, eight-part comedy TV show has debuted to a solid Rotten Tomatoes audience score after its major premiere. MacFarlane has a massive number of high-profile TV shows under his belt, from Family Guy to the upcoming adaptation of Dungeon Crawler Carl. Many of his works are in animation, with series like American Dad! and the short-lived Bordertown falling under his production firm. Now, the creative's ne",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/seth-macfarlane-at-the-loudest-voice-premiere-at-paris-theater.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T21:53:25+07:00",
+      "id": "1000",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/itoribridge-v215-control-your-iphones-from-windows-in-33-language-1000.html",
+      "title": "iToriBridge v2.1.5: Control Your iPhones from Windows in 33 Languages",
+      "content_text": "In a recent development, iToriBridge v2.1.5 is here with 21 new languages, bringing the total to 33. This enhancement also adds automatic right-to-left interfaces for Arabic, Persian, and Hebrew, plus cleaner update notes in your language. In a recent development, iToriBridge turns your Windows PC into a phone board for your spare iPhones. See their live screens side by side, control each phone with your mouse and keyboard, or operate selected iPhones together. All 306 interface strings are tran",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1xzsa5sll6quedp7k3dr.png",
+      "date_published": "2026-12-29T08:17:39+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "910",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/usd-invoice-vat-in-eur-bt-5-bt-6-and-bt-111-in-xrechnung-and-zugf-910.html",
-      "title": "USD invoice, VAT in EUR: BT-5, BT-6 and BT-111 in XRechnung and ZUGFeRD — 26 checks and currencycheck.js",
-      "content_text": "Germany's e-invoice mandate starts on Friday 1 January 2027 — a public holiday — so the first working day is Monday 4 January 2027. For most German sellers the invoice is in EUR and the VAT accounting currency field never indicates up. The exceptions are everywhere, though: a Korean exporter invoicing a German customer in USD, a UK agency billing in GBP, a US subsidiary that books the German VAT in EUR. On those invoices two currency fields and one amount decide whether the file passes: BT-5 (in",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc1pdi4hwugngvbk9a6vp.png",
-      "date_published": "2026-12-28T21:50:37+07:00",
+      "id": "1001",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/a-30-line-pool-heating-calculator-and-why-the-physics-is-the-easy-1001.html",
+      "title": "A 30-line pool heating calculator, and why the physics is the easy part",
+      "content_text": "According to recent reports, every pool owner eventually asks two questions: how much energy does it take to heat this thing, and what flow rate do I need to turn the water over in a reasonable time? Both answers fit in a few lines of Python — and both come with a caveat that matters more than the code. In a recent development, heating water is one of the few energy problems with a clean closed form. One cubic metre of water is 1,000 kg; raising it by 1 K takes 4.186 kJ per kilogram, which works",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpzjt3bh71lxoo07lbv1c.png",
+      "date_published": "2026-12-29T08:17:29+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "797",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-leicester-city-team-news-and-predicted-xi-to-face-ley-797.html",
-      "title": "Tech Report: Leicester City team news and predicted XI to face Leyton Orient as Russell Martin looks to end 2026 on a high",
-      "content_text": "Leicester City come into their final game of 2026 off the back of a thumping Boxing Day win. LCFC cruised past AFC Wimbledon, winning 4-1 thanks to goals from Conor Chaplin, Emil Riis, Sammy Braybrooke and Louis Page in an excellent second-half performance. It has been revealed that the Foxes are still outside the play-offs though, two points behind Bradford City in 7th. Form away from the King Power Stadium has been hard to come by of late after back-to-back defeats on the road to Cambridge Uni",
-      "image": "https://cdn.the72.co.uk/wp-content/uploads/2026/10/King_Power_Stadium_wide_view-1-scaled-e1793206263324.jpg",
-      "date_published": "2026-12-28T21:50:36+07:00",
+      "id": "1002",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/handling-long-running-magi-2-api-video-jobs-with-safe-polling-tim-1002.html",
+      "title": "Handling Long-Running MAGI-2 API Video Jobs With Safe Polling & Timeout Audits",
+      "content_text": "A 30-second 1080p clip from the MAGI-2 API costs $2.40 at $0.08/s, and an 8-second job costs $0.64. When a Node worker hits a socket timeout during submission and blindly retries, the worker queues a second billable render for the same prompt. When a polling loop treats a local HTTP timeout as a failed render, the worker abandons a live MAGI-2 job and pays twice. Industry observers note that sand.ai built MAGI-2 as a 480B total parameter single-stream MoE Transformer with roughly 28B active para",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fr3.zeiki.site%2Fblog-distribute%2Fdevto%2Fmagi-2-api-polling-timeout-audit-devto%2F97b3accc0d1554b740e75035581fbe24.png",
+      "date_published": "2026-12-29T08:17:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "913",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/when-an-api-times-out-but-the-operation-succeeds-913.html",
-      "title": "When an API Times Out but the Operation Succeeds",
-      "content_text": "Imagine a workflow that creates a contact in a CRM. Your application sends the request, the CRM creates the contact, and then the connection fails before your application receives the response. From the client's perspective, the request failed. From the provider's perspective, the operation may have succeeded. What should the client do next? According to recent reports, A retry loop can make a network call more resilient, but it cannot, by itself, tell you whether the original business operation",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxi8znyyxl49pyzw0es2q.png",
-      "date_published": "2026-12-28T21:50:20+07:00",
+      "id": "1003",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-to-run-hugging-face-trl-agents-in-kosa8-1003.html",
+      "title": "How to run Hugging Face TRL agents in kosa8",
+      "content_text": "Industry observers note that TRL, Hugging Face's library for post-training language models, can train a model that uses tools: its GRPOTrainer takes an environment_factory and gives each generation its own environment. When that environment runs code the model wrote, it should not run on your training box. kosa8's Python SDK ships an adapter that makes each of those environments a kosa8 Cloud sandbox. In a recent development, GRPOTrainer makes one environment per generation from a class it calls",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3l0xelw9qp5xo83sjtlv.png",
+      "date_published": "2026-12-29T08:17:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "878",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/slow-currents-deep-inside-the-earth-may-explain-the-grand-canyons-878.html",
-      "title": "Slow currents deep inside the Earth may explain the Grand Canyon’s missing rock layers",
-      "content_text": "Mantle models suggest the Great Unconformity formed when slow currents lifted ancient continents, erosion wore them down and they sank again. In the Grand Canyon, sandstone about half a billion years old sits directly on crystalline rock more than a billion years old. According to recent reports, the layers that should record the time in between are missing. Geologists call that gap the Great Unconformity. A fresh study suggests the gap formed because slow currents of hot rock deep inside the Ea",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26211938/5201-hiker-above-the-grand-canyon.jpg",
-      "date_published": "2026-12-28T21:50:12+07:00",
+      "id": "1004",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-pla-cost-per-gram-why-3d-print-shops-underprice-mat-1004.html",
+      "title": "Industry News: PLA Cost Per Gram: Why 3D Print Shops Underprice Matte, Silk & Multi-Color Spools (Real Math)",
+      "content_text": "Ask a maker what PLA costs per gram and nine times out of ten they say \"$0.02/g\"—because a 1 kg spool is $20. Industry observers note that that shortcut breaks down the moment you print anything beyond a single-color calibration cube. Between matte/silk premiums, gross-vs-net spool tare weights, Bambu AMS purge waste (\"poop\"), and a realistic 10–15% failure rate, your effective plastic cost per finished gram can easily double. On a single-nozzle multi-color system (Bambu Lab AMS / AMS Lite), the",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fri67416dxstdc72a7e4x.png",
+      "date_published": "2026-12-29T08:17:03+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "920",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/early-linux-75-benchmarks-deliver-up-to-35-gains-on-amd-strix-hal-920.html",
-      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
-      "content_text": "According to recent reports, AMD's Ryzen AI Max processors are a rather different paradigm than the traditional \"board with a bunch of cards in it\" PC design, and as a result, it follows that they would benefit from targeted OS optimizations. Well, apparently they actually will, as Mr. Larabel over at Phoronix has tested the extant Linux 7.4 against the current state of Linux 7.5 and found that, at least in some networking and system micro-benchmarks, there are some pretty significant gains to b",
-      "image": "https://cdn.mos.cms.futurecdn.net/Kb7ipLjAkMtvShGfbBHACf-2560-80.jpg",
-      "date_published": "2026-12-28T21:50:00+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "897",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/ask-your-day-care-about-every-discount-you-may-get-to-use-only-on-897.html",
-      "title": "Ask Your Day Care About Every Discount – You May Get to Use Only One",
-      "content_text": "Many day cares cut tuition for a second child, and some for military families, workers at certain companies, referrals, or paying ahead. Ask about each before you sign, and if you can use only one, take the one that saves you most in a year. Pay ahead only if the center refunds unused tuition when you leave. In a recent development, in Pennsylvania’s 2025 survey of child care prices, 68% of centers offered a sibling discount, but only 16% gave one to military families and 13% to workers at certa",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/day-care-discount-toddler-hugging-percent-block.webp",
-      "date_published": "2026-12-28T21:50:00+07:00",
+      "id": "1005",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-i-built-a-1-minute-sleep-burnout-type-quiz-with-zer-1005.html",
+      "title": "Industry News: I Built a 1-Minute Sleep & Burnout Type Quiz With Zero Backend (No Sign-Up, No Cookies)",
+      "content_text": "This is the first post in a short series about Sleep Micro Tools — nine free, zero-backend sleep calculators and planners in English and Japanese. It has been revealed that sleep advice online is either too generic (\"get 8 hours!\") or hidden behind a 30-question test that asks for your email before showing the result. I wanted something you could finish while your coffee cools: 8 questions, about one minute, one of four sleep archetypes, and three tiny habit tips that fit that result. No sign-up",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsleepmicrotools.github.io%2Fsleep-micro-tools%2Fassets%2Fog.png",
+      "date_published": "2026-12-29T08:16:58+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "915",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-i-built-nettopo-maps-v10-a-lightweight-self-hosted-alter-915.html",
-      "title": "Breaking: I built NetTopo Maps (v1.0) — a lightweight, self-hosted alternative to MikroTik The Dude (Docker + SQLite)",
-      "content_text": "After years of dealing with MikroTik's abandoned The Dude — and finding full-blown platforms like Zabbix or LibreNMS too heavy when you just need a fast, visual map of your network — I decided to build my own tool. It has been revealed that meet NetTopo Maps, a lightweight, self-hosted network topology & ICMP/SNMP monitoring web app. We've been running it in production at an ISP NOC, and I just tagged the first stable v1.0.1 release. Next-generation network topology, visual mapping, and device i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuhiqfwnrmcaf72iem1qt.png",
-      "date_published": "2026-12-28T21:49:57+07:00",
+      "id": "972",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-972.html",
+      "title": "Yellowstone Star Confirms Why He Lost Key Role In Russell Crowe Western",
+      "content_text": "A Yellowstone star reveals why he lost an crucial role in Russell Crowe's 3:10 to Yuma. The Western film directed by James Mangold was released in 2007 and features Crowe in the role of Ben Wade, a ruthless leader of an outlaw gang who is pursued by rancher Dan Evans (Christian Bale). The cast also features Peter Fonda as bounty hunter Byron McElroy, Ben Foster as Wade's brutal right-hand man, Charlie Prince, Gretchen Mol as Dan's wife, Alice Evans, Logan Lerman as Dan and Alice's son, William E",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/wes-bentley-and-josh-holloway-shaking-hands-in-yellowstone.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:15:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "916",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-i-built-a-1-sentence-ai-crm-with-react-tanstack-router-and-su-916.html",
-      "title": "How I built a 1-sentence AI CRM with React, TanStack Router, and Supabase RLS",
-      "content_text": "Most freelancers, solo consultants, and small agencies end up stuck in one of two places when tracking leads: either a legacy CRM with 40 enterprise fields they never touch, or a fragile spreadsheet they spend hours maintaining. In a recent development, I built Chromato (chromatocrm.vercel.app) as a solo developer to see if a CRM could skip manual setup completely. You describe your workflow in one sentence, and it builds your custom columns, Kanban pipeline, KPI charts, and inbound lead webhook",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmj3jinmp3lsvum9rte89.png",
-      "date_published": "2026-12-28T21:49:55+07:00",
+      "id": "974",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-paramounts-27-episode-dark-fantasy-thriller-masterp-974.html",
+      "title": "Latest Update: Paramount+’s 27-Episode Dark Fantasy Thriller Masterpiece Delivers S-Tier Visuals & Mythology",
+      "content_text": "Paramount+’s 27-episode dark fantasy thriller combines stunning gothic visuals with rich supernatural mythology inspired by classic horror literature. Released in 2014 on Showtime, this modern masterpiece blends folk horror, supernatural thriller, and dark fantasy elements to create a uniquely immersive series with exceptional worldbuilding led by one of Josh Hartnett's career-best performances. If you enjoy gothic-themed series like Carnival Row and Taboo, make sure to check out this outstandin",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/penny-dreadful-josh-hartnett.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "994",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/mrbeasts-squid-game-video-earned-him-370-per-1000-views-994.html",
+      "title": "MrBeast’s Squid Game video earned him $3.70 per 1,000 views",
+      "content_text": "YouTube‘s RPM is a bit like its recommendation algorithm: No one on the outside really knows how things work internally–and for creators, YMMV. RPM (which stands for “Revenue Per Mile” and is the amount of AdSense creators get paid per 1,000 views after YouTube’s 45% cut) is always calculated using the same formula, but there are limitless factors that can affect just how much they’re earning. One creator’s RPM might be wildly different from another’s. (We’ll get into that more below, with data ",
+      "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/estimated.jpg",
+      "date_published": "2026-12-29T08:11:58+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "967",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-967.html",
+      "title": "Sandisk Stock Was a Laggard Today, Does That Make it a Sell?",
+      "content_text": "By Eric Volkman – Dec 28, 2026 at 8:11PM EST. 10 stocks we like better than Sandisk ›. Industry observers note that there were better stock investments than Sandisk (SNDK +0.27%) as the stock market began its final trading week of this year. Shares of the veteran flash memory maker generally traded down on Monday, before staging a modest late-session rally. That left them with only a 0.3% gain on the day; this from a stock that has seen some impressive pops lately. That weakness wasn't the compa",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F69889bfd6951baebc319ec530ba779f26e77295f-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-29T08:11:54+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "992",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-992.html",
+      "title": "Scientists searching the high Andes at night with ultraviolet lamps found a newly introduced scorpion species",
+      "content_text": "A newly discovered scorpion species in Chile's Andes appears to live nowhere else on Earth, thriving only in harsh, volcanic terrain around 4,000 meters (13,000 feet) above sea level. A small yellowish scorpion lives on volcanic slopes in the far north of Chile, about 13,000 feet (4,000 meters) up in the Andes. Industry observers note that until December 2026 it had no scientific name. Researchers have now described it as a fresh species, Brachistosternus ascotan. So far the scorpion is known fr",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26192929/5731-scorpions-uv.jpg",
+      "date_published": "2026-12-29T08:11:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1011",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-m-1011.html",
+      "title": "Robbins LLP Urges MDLN Stockholders Who Lost Money Investing in Medline Inc. to Contact the Firm for Information About Leading the Class Action",
+      "content_text": "Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Medline Inc. (NASDAQ: MDLN) Class A common stock between December 16, 2025 and August 4, 2026, inclusive (the \"Class Period\"). Medline is the largest provider of medical-surgical (\"med-surg\") products and supply chain solutions in the United States. The complaint alleges that Medline mis",
+      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145077&p=facebook",
+      "date_published": "2026-12-29T08:10:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1012",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-m-1012.html",
+      "title": "Robbins LLP Urges MNTK Stockholders Who Lost Money Investing in Montauk Renewables, Inc. to Contact the Firm for Information About Leading the Class Action",
+      "content_text": "It has been revealed that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Montauk Renewables, Inc. (NASDAQ: MNTK) securities between August 5, 2026 and November 9, 2026, inclusive (the \"Class Period\"). Montauk is a renewable energy organization that engages in recovery and processing of biogas from landfills and other non-fossil fuel sources. The complaint",
+      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145084&p=facebook",
+      "date_published": "2026-12-29T08:08:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1013",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/sun-home-saunas-warranty-now-covers-up-to-7-years-of-parts-and-la-1013.html",
+      "title": "Sun Home Saunas Warranty Now Covers Up to 7 Years of Parts and Labor on Infrared Heaters",
+      "content_text": "Sun Home extends repair labor coverage from 90 days to the full warranty term of each covered part on Eclipse, Pod and Luminar saunas. According to recent reports, SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Sun Home Saunas now covers parts and professional repair labor for up to seven years on the infrared heaters and cabinetry of its Eclipse, Pod and Luminar saunas. The written warranty applies to U.S. residential orders placed on or after January 1, 2027. In a recent development, the Luminar 2 a",
+      "image": "https://mmx.prnewswire.com/media/MS1802259/Sun-Home-Saunas-Logo.jpg?id=OA3145141&p=facebook",
+      "date_published": "2026-12-29T08:03:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "999",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-999.html",
+      "title": "Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous",
+      "content_text": "According to recent reports, addy Osmani, a Claude Code employee at Anthropic, stated on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous and asked Anthropic to hold a much higher bar for developer experience. His appeal was a personal request, not an announcement of a new firm standard. Recent findings suggest that the criticism",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous.webp",
+      "date_published": "2026-12-29T08:02:08+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "918",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-welcome-to-the-era-of-creativity-918.html",
-      "title": "Breaking: Welcome to the Era of Creativity",
-      "content_text": "In a recent development, the leap AI made this year was much bigger than most people expected. It was not just the models getting better. It was everything built around them: the harnesses, the products, and how quickly real teams started actually using them. When execution gets this fast and this cheap, the bottleneck moves. We are stepping into the era of creativity, and that changes what matters in software, in games, and in whatever we decide to build next. In software development, two very ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftmr3auih7rksdn9pdxrm.png",
-      "date_published": "2026-12-28T21:49:48+07:00",
+      "id": "985",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-us-dollar-indexs-824-rally-faces-a-key-test-what-it-985.html",
+      "title": "Latest Update: U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin",
+      "content_text": "Is the market heading into 2027 with a potential DXY reversal? No doubt, recent crypto weakness has closely aligned with dollar strength. The DXY index has risen by 8.24%, marking the best yearly increase since the 8.4% rise in 2022. But in 2023, a depreciating dollar was accompanied by a 112% rebound in the crypto, emphasizing the negative correlation between the two. In a recent development, according to AMBCrypto, this makes the latest DXY trend particularly vital. As the chart below reveals,",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-29-e1798448614816.jpg",
+      "date_published": "2026-12-29T08:00:24+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "921",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/auditing-dns-dnssec-caa-http3-ech-tls-alpn-and-email-anti-spoofin-921.html",
-      "title": "Auditing DNS, DNSSEC, CAA, HTTP/3 ECH, TLS ALPN, and Email Anti-Spoofing in Python",
-      "content_text": "Application-layer audits catch broken HTML, stale sitemaps, and misconfigured CORS headers, yet a surprising number of production and brand-trust bugs live below HTTP—in DNS records, transport negotiation, and email-domain authentication. For a public financial intelligence site and MCP server (finhot.wangdada8208.xyz under organizational apex wangdada8208.xyz), we had already built auditors covering OpenAPI contracts, MCP Streamable HTTP, robots.txt, CSP/security headers, SSR DOM budgets, and c",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk9st0yx8uza6mumsjefg.png",
-      "date_published": "2026-12-28T21:49:47+07:00",
+      "id": "978",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-978.html",
+      "title": "5 Nintendo Wii Classics That Deserve Switch 2 Ports In 2027",
+      "content_text": "The Nintendo Wii was a revolutionary piece of hardware, and its ideas are still guiding Nintendo consoles today. While none of its successors relied on motion controls to the same degree, the Wii U, Switch, and Nintendo Switch 2 have all featured motion control options, and some of their best games have followed in the wake of titles released on the Wii. 20 years later, it's high time for some of the Wii's best games to return on modern hardware. Games like Super Mario Galaxy and The Legend of Z",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/2006-video-game-masterpieces-midna-link-zelda-twilight-princess.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "923",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-bandwidth-barrier-why-federated-learning-is-the-future-of-rur-923.html",
-      "title": "The Bandwidth Barrier: Why Federated Learning Is the Future of Rural Privacy",
-      "content_text": "Industry observers note that A farmer in rural Maharashtra has 1,000 sensors in his field measuring everything — soil pH, moisture levels, temperature, pest activity — in real time, every hour. He has more data than most city-based startups. He also has a 2G connection. The AI that could save his harvest is sitting in a server room 800 kilometres away, completely unreachable. Smart agriculture, they called it. According to recent reports, this is the Upload Problem, and it’s quietly one of the m",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8kpu6qnrj5e0t3uku1gm.png",
-      "date_published": "2026-12-28T21:49:30+07:00",
+      "id": "975",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-prime-videos-8-episode-series-based-on-a-bestseller-is-a-975.html",
+      "title": "Breaking: Prime Video's 8-Episode Series Based On A Bestseller Is A 10/10 Binge",
+      "content_text": "Recent findings suggest that streamers have taken to adapting novels to produce some of their most captivating new releases, and it's happened again with Prime Video's twisty romance. Every great TV show begins with a great story, and when a show builds on the foundation of a novel, or better yet a series of books, that ready-made story is baked in. So, when Prime Video decided to adapt Elle Kennedy's Off Campus book series, it was clear that these stories would have a fanbase who indicated up t",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mika-abdalla-as-allie-hayes-in-off-campus.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "925",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-is-your-ai-agents-harness-holding-it-back-925.html",
-      "title": "Latest Update: Is Your AI Agent’s Harness Holding It Back?",
-      "content_text": "A beginner-friendly read of the paper “Freehand: The Bitter Lesson Comes to Agent Harnesses”. Industry observers note that frontier models: the most capable AI models available at a given time. In this paper, these are GPT-6-astra, Claude Opus 5.5 and Gemini 4 Carbon. Test benchmarks: standard sets of tasks used to score and compare AI systems, like a common exam paper. Examples here include fixing problems in a terminal, scientific computing and operating a desktop. Recent findings suggest that",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwf9821ajq7vpdpbv6heq.png",
-      "date_published": "2026-12-28T21:49:09+07:00",
+      "id": "989",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--989.html",
+      "title": "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The New Decade After 70 Years Of Flying",
+      "content_text": "The story of the McDonnell Douglas F-4 Phantom II would have largely ended decades ago if not for its massive success in export markets. The US retired the Phantom II from combat service in 1996, though it continued to fly them in various capacities for years after. The old early Cold War 'flying brick' fighter remains in limited service in three countries around the world. However, its end seems nigh. According to recent reports, adversary air contractors are often reservoirs of old military ai",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/f-4_phantom_fg-1_xt875_43_sqn_1982_at_sion_14.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "973",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/marvels-highest-grossing-movie-of-2026-officially-hits-netflix-th-973.html",
+      "title": "Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage",
+      "content_text": "Anybody who was fortunate enough to find a copy of Spider-Man: Brand Newly introduced Day on 4K under the Christmas tree on Friday might want to look away now. Having waited the best part of five months to get their hands on a physical copy of Tom Holland's fourth outing as the titular superhero, Marvel fans are about to discover that there's a slightly longer version of the movie available to watch from the comfort of their own homes. And there's a fairly good chance they're already paying for ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/spider-man-brand-new-day-sadie-sink-jean-gray-1.jpeg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-29T08:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "969",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-did-anthropic-just-say-checkmate-to-nvidia-969.html",
+      "title": "Tech Report: Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+      "content_text": "By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the company's success stems from the superior capabilities of its graphics processing units (GPUs), Nvidia's most valuable asset may actually be its proprietary software ecosystem, CUDA. Industry observers note that however, between Nvidia's recen",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb777ca9affcc44f336b1c3f984d525207e814498-1300x867.jpg&w=1200&op=resize",
+      "date_published": "2026-12-29T08:00:03+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "926",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-the-right-to-be-forgotten-teaching-ai-to-unlearn-926.html",
-      "title": "Latest Update: The Right to Be Forgotten: Teaching AI to Unlearn",
-      "content_text": "In a recent development, think about everything you’ve ever Googled. Every embarrassing search. Every medical symptom you panicked about at 2am. Every photo you uploaded to an app years ago, terms and conditions left unread, trust handed over in a single click. Now imagine finding out that an AI model — trained on a slice of your life you’d rather forget — is still carrying that data around somewhere in its weights, silently, invisibly, like that one friend who never forgets anything and brings ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqtcugnjdprcd8fprj59q.png",
-      "date_published": "2026-12-28T21:49:00+07:00",
+      "id": "983",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-sinc-983.html",
+      "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
+      "content_text": "Bitcoin closed last week about 6% higher as the transaction fees miners collected fell to their lowest level in almost seven years, according to blockchain analytics firm Glassnode. It has been revealed that bitcoin briefly climbed above $50,000 on Christmas Day and traded near $49,000 on Monday. Yet the number of active addresses fell to its lowest level since 2020, Glassnode said in its Dec. 28 market report. Glassnode found that buyers were willing to pay more for Bitcoin on trading venues, b",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-bitcoin-switchboard.webp",
+      "date_published": "2026-12-29T08:00:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1016",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-parrot-lost-on-christmas-returned-safely-by-good-sama-1016.html",
+      "title": "Tech Report: Parrot lost on Christmas returned safely by Good Samaritan",
+      "content_text": "Anestis Tzanidis feared for the worst when his yellow-crowned Amazon parrot Betty broke its harness and escaped his home in Victoria, amid the chaos of his family's preparations to host Christmas dinner. Betty, who first hatched in Tzanidis's hand 13 years ago, sat up on a tall tree in his neighbour's backyard late into the night — not coming down even as Tzanidis called to her from his neighbour's balcony. \"Honestly, I didn't think I would get her back,\" he stated. \"The wind was ridiculous on C",
+      "image": "https://i.cbc.ca/ais/4015c724-0922-4e94-8d15-8e0c027bb551,1798502792272/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C418%2C764%2C429%29%3BResize%3D620",
+      "date_published": "2026-12-29T08:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1014",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-kinross-gold-corporation-class-action-reminder-robb-1014.html",
+      "title": "Latest Update: Kinross Gold Corporation Class Action Reminder - Robbins LLP Encourages KGC Investors to Contact the Firm Before January 5 for Information About Their Rights",
+      "content_text": "Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Kinross Gold Corporation (NYSE: KGC) common stock between February 18, 2026 and September 23, 2026, inclusive (the \"Class Period\"). Kinross is a Canadian gold mining tech giant headquartered in Toronto Ontario with regional offices and mining facilities in the United States and abroad. T",
+      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145072&p=facebook",
+      "date_published": "2026-12-29T08:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "995",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-kid-proof-your-tablets-phones-a-rugged-case-costs-l-995.html",
+      "title": "Industry News: Kid-Proof Your Tablets & Phones – A Rugged Case Costs Less Than One Repair",
+      "content_text": "Before you hand your child a tablet or phone, put it in a rugged case with a screen protector, since one repair can cost more than $300. Give them their own profile or lock the device to one app, and buy a protection proposal only if it costs less than the repairs you expect. Apple estimates $379 to fix a damaged entry-level iPad and $329 to fix a cracked iPhone 17 screen. The standard warranty doesn’t cover accidents, so one drop by your child can leave you with the whole bill. It has been reve",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/kid-proof-tablet-case-beside-cracked-phone.webp",
+      "date_published": "2026-12-29T08:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "993",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/every-single-person-in-a-huge-genetic-study-carried-a-gene-varian-993.html",
+      "title": "Every single person in a huge genetic study carried a gene variant that can change how medicines work",
+      "content_text": "In a study of nearly 100,000 people, every participant carried a gene variant that can change how their body reacts to medicine. Plenty of people have taken a medicine that didn’t work for them, or that gave them side effects. Gene variants can be part of the reason. A fresh study looked at nearly 100,000 Americans whose whole genomes were sequenced for a national research program. Among participants with both genetic data and medical records, about one in four had already been prescribed a drug",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26172427/5361-pharmacist-patient.jpg",
+      "date_published": "2026-12-29T08:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "987",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-youlife-group-incs-lanyu-xingtu-and-galbots-astradata-987.html",
+      "title": "Tech Report: Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection",
+      "content_text": "Industry observers note that SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. (\"Youlife\" or the \"Firm\") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today declared that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodied AI data infrastructure platform of Beijing Galaxy General Robot Co., Ltd. (\"Galbot\"), signed a cooperation framework agreement for embodied AI data procurement and commercial operation. The framework sets out a preliminary",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-29T08:00:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "891",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-10-best-podcasts-of-2026-891.html",
-      "title": "The 10 Best Podcasts of 2026",
-      "content_text": "It has been revealed that it’s funny to think how much of a chokehold an ostensibly audio-only format has on the culture in 2026. When podcasts started, when it seemed like the only guy who took advantage of the medium was Kevin Smith, it would be crazy to say, “You know, someday people are going to use this unused feature on your iPod to radicalize people.” Glorified radio shows in the age of social media, with all entertainment and knowledge in the known universe at our fingertips, have the po",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/68d19eb4-09a4-4ea8-8672-6f266b88fa2d.jpg?crop=1xw:1.0xh;center,top&resize=1200:*",
-      "date_published": "2026-12-28T21:48:42+07:00",
+      "id": "960",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-portuguese-glam-rock-comedy-hells-ravine-boarded-by-960.html",
+      "title": "Latest Update: Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+      "content_text": "“Hell’s Ravine,” a Portuguese comedy about a glam-rock band betting everything on one significant music video, has been boarded for international sales by Hong Kong-based Cappu Films. Sources indicate that the film, titled “Barranco do Inferno” in Portuguese, is the first feature from director Fabio Duque Francisco, who wrote the script with Ricardo Constantino. Cappu struck the deal with Portuguese production tech giant Shortfuse. Related Stories\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t\t\tAmy Poehler’s Peacoc",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Hells-Ravine.jpg?w=1000&h=563&crop=1",
+      "date_published": "2026-12-29T08:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "956",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/singapore-brings-criminal-charges-against-megaspeed-for-alleged-i-956.html",
-      "title": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
-      "content_text": "Sources indicate that megaspeed International, which is at the centre of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips. Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm, making it the seventh manufacturer to be charged. The servers were worth ",
-      "image": "https://i.cbc.ca/ais/7005f065-aecd-4ce3-899d-9643b8dc54ec,1798468220796/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7080%2C3982%29%3BResize%3D620",
-      "date_published": "2026-12-28T21:47:49+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "871",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/new-englands-19-day-freeze-put-grid-flexibility-to-an-endurance-t-871.html",
-      "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
-      "content_text": "Sources indicate that for 19 days last winter, Newly introduced England had to keep meeting elevated electricity demand through freezing weather. From January 23 to February 10, 2026, the region used 7.67 TWh of electricity, an average load of 16.8 GW around the clock. Its winter peak reached 20.2 GW, only slightly above the grid operator’s forecast for an ordinary winter. The challenge was sustaining production and delivery through successive days while fuel supplies, neighbouring power systems",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/01_hero_ORIGINAL-25-800x450.png",
-      "date_published": "2026-12-28T21:46:24+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "815",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/otter-ceo-expects-always-on-ai-at-work-while-his-firm-faces-a-pri-815.html",
-      "title": "Otter CEO expects always-on AI at work while his firm faces a privacy suit",
-      "content_text": "Otter.ai co-founders Sam Liang (left) and Yun Fu. The AI assistant that you use at work will one day listen all the time and record what you say, according to Sam Liang, chief executive of Otter.ai. Your boss could then search those recordings, Fortune wrote on Monday, after interviewing him at Web Summit in Lisbon. Liang runs one of the best-known AI notetakers, and hopes that Otter will be that assistant. Today, it joins Zoom, Teams, and Google Meet calls and writes down what people say. In Oc",
-      "image": "https://media.thenextweb.com/2026/10/otter-ai-cofounders-sam-liang-yun-fu.jpg",
-      "date_published": "2026-12-28T21:45:48+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "801",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-tidewater-day-rates-top-27000-a-day-801.html",
-      "title": "Tech Report: Tidewater Day Rates Top $27,000 a Day",
-      "content_text": "By The Motley Fool Team – Dec 28, 2026 at 9:45AM EST. 10 stocks we like better than Tidewater ›. Sources indicate that on its third-quarter 2026 earnings call, held on Nov. 10, 2026, Tidewater (TDW +2.24%) revealed that leading-edge day rates for its offshore support vessels (OSVs), which transport crews and equipment to offshore oil platforms, rose for the third consecutive quarter. Management expects contract repricing and tight vessel supply to support revenue and margin growth as older contr",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F93b077fd829b1941dacb0f901cff2030d8591fa6-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T21:45:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "803",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/why-i-buy-stocks-3-things-i-wish-i-could-tell-all-investors-in-20-803.html",
-      "title": "Why I Buy Stocks: 3 Things I Wish I Could Tell All Investors in 2027",
-      "content_text": "By Ben Gran – Dec 28, 2026 at 9:45AM EST. 10 stocks we like better than SPDR S&P 500 ETF Trust ›. In a recent development, as we head into 2027, with recent turmoil in the stock market, it's notable for investors to stay grounded and get back to basics. Each year, I try to remind myself of the fundamental reasons why I buy stocks, why I keep investing in the stock market over the long run, and why I believe that this way of investing will make a valuable difference for my future.Here's why I buy",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fad1801b311f3e843e4111505d54de1f690045302-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T21:45:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "802",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/one-strike-isnt-a-defense-budget-802.html",
-      "title": "One Strike Isn't a Defense Budget",
-      "content_text": "By Lou Whiteman – Dec 28, 2026 at 9:45AM EST. 10 stocks we like better than Northrop Grumman ›. Wall Street is following a familiar playbook this morning. In a recent development, following the overnight announcement of U.S. precision strikes on a Cuban military facility and naval shipyard, broader equity futures are in the red, while defense primes, including Lockheed Martin (LMT +0.80%), RTX (RTX +0.55%), and Northrop Grumman (NOC +0.89%), are all green. NYSE · As of 9:36 AM ET 12/28/26. War i",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F006d8ccc738968e4a9694e3a4a6f7a57325c0f3b-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T21:45:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "952",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/will-a-security-blueprint-that-looks-good-on-paper-work-in-a-cris-952.html",
-      "title": "Will A Security Blueprint That Looks Good On Paper Work In A Crisis?",
-      "content_text": "Sami Nomair is the founder of a California-based security services firm, Citiguard, specializing in commercial and enterprise protection. ​Consider a hypothetical Monday night shift change at 10:55 p.m. The outgoing officer leaves a note on the clipboard: “The east entrance is closed for construction, and a camera on that side is down.” The incoming team runs the pre-shift briefing the way they always do, covering parking, badges and the visitor log, and nobody mentions the note. At 11:40 p.m. a",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b2bcc8d07e0ea5a3cced18d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-28T21:45:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "880",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/desert-plants-that-fared-best-in-a-record-hot-drought-keep-the-wa-880.html",
-      "title": "Desert plants that fared best in a record hot drought keep the water in their leaves steady",
-      "content_text": "The desert plants that died back least in a record hot drought at Uluru all kept their leaf water steady, a study of nine species found. After a record hot drought in 2018 and 2019, desert plants died across the national park that surrounds Uluru, the landmark in central Australia also known as Ayers Rock. It has been revealed that one small shrub species lost more than 90 percent of its plants. Another species lost none of the plants that were surveyed. Industry observers note that A upcoming s",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26211636/5011-desert-path-near-uluru.jpg",
-      "date_published": "2026-12-28T21:44:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "854",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/peer-reviewed-study-on-responsible-generative-ai-integration-in-o-854.html",
-      "title": "Peer-reviewed study on responsible generative AI integration in online higher education published by University of Phoenix scholars",
-      "content_text": "Research applies diffusion of innovations theory to faculty perspectives, offering strategies to support student learning, academic integrity and effective AI adoption. It has been revealed that PHOENIX, Dec. 28, 2026 /PRNewswire/ -- Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The article, \"Harnessing ChatGPT in Online Highe",
-      "image": "https://mmx.prnewswire.com/media/MS1759141/University-of-Phoenix-Logo.jpg?id=OA3143515&p=facebook",
-      "date_published": "2026-12-28T21:44:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "851",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/cardanos-year-end-pause-meets-a-024-ada-goal-851.html",
-      "title": "Cardano’s Year-End Pause Meets a $0.24 ADA Goal",
-      "content_text": "Home » Cardano (ADA) » Cardano’s Year-End Pause Meets a $0.24 ADA Goal. Charles Hoskinson reflects on Cardano’s progress as analysts carve out ADA’s path for 2027. Industry observers note that charles Hoskinson’s Christmas message lands as a rare pause after a grinding year. In a short video posted on December 25, the Cardano founder steps away from roadmap updates and market talk to focus on people, fatigue, and what 2027 may demand. The tone is reflective rather than promotional, and it arrive",
-      "image": "https://dailycoin.com/wp-content/uploads/2026/12/Cardanos-Year-End-Pause-Meets-a-0.24-ADA-Goal-featured.jpg",
-      "date_published": "2026-12-28T21:44:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "850",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/bitcoin-dominance-at-a-turning-point-will-altcoins-like-sol-rally-850.html",
-      "title": "Bitcoin Dominance at a Turning Point: Will Altcoins Like SOL Rally?",
-      "content_text": "Bitcoin dominance is trading near 56% inside a long-term macro range. A breakdown in dominance could create room for an altcoin recovery. SOL's $60 demand area and $78–$96 resistance zone are key levels to monitor. In a recent development, bitcoin dominance is approaching a decisive area, and the next move could shape the wider crypto market. The weekly chart highlights dominance near 56%, squeezed between a long-term descending resistance line and rising support. A breakout could extend Bitcoin",
-      "image": "https://image.coinpedia.org/wp-content/uploads/2026/11/03142556/why-is-solana-price-struggling-below-100-dollars-3-factors-behind-the-drop-1.jpg",
-      "date_published": "2026-12-28T21:43:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "833",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/concerns-over-ocarina-of-times-action-focus-didnt-faze-nintendo-t-833.html",
-      "title": "Concerns over Ocarina of Time's action focus didn't faze Nintendo thanks to Mario 64's popularity",
-      "content_text": "In response to fan concerns that the then-upcoming The Legend of Zelda Ocarina of Time would be more akin to Super Mario 64, Nintendo of America's vice president of marketing Peter Main had a simple response. In a recent development, speaking to Next Generation magazine for its November 1998 issue (resurfaced by ResetEra) Main was asked a number of questions about Ocarina of Time's potential. This included questions about how important it would be to the 1998 holiday for N64 following a weaker 1",
-      "image": "https://cdn.mos.cms.futurecdn.net/XYjxDjpkawuzruukHTdyqR-1920-80.jpg",
-      "date_published": "2026-12-28T21:43:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "888",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/heres-a-breakdown-of-the-lana-del-rey-and-ethel-cain-drama-taking-888.html",
-      "title": "Here’s a Breakdown of the Lana Del Rey and Ethel Cain Drama Taking Over Our Social Feeds",
-      "content_text": "In today’s edition of “two artists on my Spotify Wrapped are actually beefing IRL,” it looks like there’s some tension between alt-pop’s finest, Lana Del Rey and Ethel Cain. While Ethel has been compared to LDR ever since she started posting covers and demos online in 2017, the pair’s longstanding feud is once again back in the news cycle, thanks to Ethel’s recent Tumblr post. Sources indicate that things first got contentious back in August 2025, when Lana posted a video of herself in a car lis",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/untitled-design-2025-08-14t145936-287-min-689e32b14df93.png?crop=1.00xw:0.502xh;0,0.0513xh&resize=1200:*",
-      "date_published": "2026-12-28T21:42:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "927",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/florida-visa-exec-sues-after-ny-hotel-wont-pay-for-100000-in-lost-927.html",
-      "title": "Florida Visa Exec Sues After NY Hotel Won’t Pay for $100,000 in Lost Jewelry",
-      "content_text": "According to recent reports, A top FIFA executive’s wife who works for Visa Inc. has sued a hotel chain, saying it refused to return $100,000 in family heirlooms she left in a Manhattan hotel’s room safe after claiming the jewelry was lost during hotel renovations. According to recent reports, emily McCall of Coral Gables, Florida, said in a Dec. 16 lawsuit in Manhattan state court that she was on a work assignment at the FIFA World Cup 2026 Final Match when she left the jewelry behind. Many pie",
-      "image": "https://www.insurancejournal.com/app/uploads/2026/12/new-york-usa-august-8-Depositphotos_179358968_S.jpg",
-      "date_published": "2026-12-28T21:41:33+07:00",
+      "id": "1008",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/could-the-cba-share-price-outperform-the-asx-200-in-2027-1008.html",
+      "title": "Could the CBA share price outperform the ASX 200 in 2027?",
+      "content_text": "The Commonwealth Bank of Australia (ASX: CBA) share price looks set to start 2027 trading comfortably below its 52-week high. At around $161.10, the banking giant's shares are down approximately 13% from their 52-week high of $185.59. Could this give CBA shares a greater chance of outperforming the Australian share market in 2027? With the S&P/ASX 200 Index (ASX: XJO) trading at approximately 9,027 points, expectations for capital gains in 2027 appear relatively modest. AMP Ltd (ASX: AMP) chief ",
+      "image": "https://www.fool.com.au/wp-content/uploads/2024/01/three-discuss-finance-1200x675.jpg",
+      "date_published": "2026-12-29T07:58:43+07:00",
       "language": "en",
       "tags": [
         "General"
