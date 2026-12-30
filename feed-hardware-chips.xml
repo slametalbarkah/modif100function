@@ -5,9 +5,23 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:54:03 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 10:54:03 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:18:50 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 20:18:50 +0700</pubDate>
     
+            <item>
+                <title>Breaking: Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-1487.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/breaking-free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-1487.html</guid>
+                <pubDate>Wed, 30 Dec 2026 20:00:00 +0700</pubDate>
+                <description>Despite its performance benefits in some games, Nvidia never added Resizable BAR support to its GeForce RTX 20- and GTX 16-series (codenamed Turing) graphics cards. Now, a developer who goes by the name Wallsy has released Scorpion’s Rebar, a free tool on GitHub that enables the ...</description>
+            </item>
+            <item>
+                <title>Prediction: Nvidia Will Be Worth This Much by Year-End 2027</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/prediction-nvidia-will-be-worth-this-much-by-year-end-2027-1388.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/prediction-nvidia-will-be-worth-this-much-by-year-end-2027-1388.html</guid>
+                <pubDate>Wed, 30 Dec 2026 19:43:01 +0700</pubDate>
+                <description>By John Ballard – Dec 30, 2026 at 7:43AM EST. 10 stocks we like better than Nvidia ›. Shares of Nvidia (NVDA -1.23%) have pulled back sharply from their October high, even as the company's sales continue to grow rapidly. That sell-off has pushed the stock into deep-value territor...</description>
+            </item>
             <item>
                 <title>Beyond Moore's Wall: Mapping The Next Five Years Of Chips, And Why TSMC Owns The Tollbooth</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/beyond-moores-wall-mapping-the-next-five-years-of-chips-and-why-t-1339.html</link>
@@ -42,13 +56,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/tum-and-simforge-to-open-source-munich-digital-twin-and-10000-aut-1098.html</guid>
                 <pubDate>Tue, 29 Dec 2026 20:58:00 +0700</pubDate>
                 <description>The release includes a 20-sq-km digital twin with hd map, 10,000 scenarios and NuRec datasets from TUM's EDGAR research vehicle. MUNICH, Dec. 29, 2026 /PRNewswire/ -- The Technical University of Munich (TUM) and SimForge, a member of the NVIDIA Inception program for startups, tod...</description>
-            </item>
-            <item>
-                <title>Nvidia Stock Faces Fresh China Chip Restrictions: Is More Downside Ahead?</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/nvidia-stock-faces-fresh-china-chip-restrictions-is-more-downside-1092.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/nvidia-stock-faces-fresh-china-chip-restrictions-is-more-downside-1092.html</guid>
-                <pubDate>Tue, 29 Dec 2026 20:17:25 +0700</pubDate>
-                <description>Nvidia (NASDAQ: NVDA) is facing another regulatory challenge as Washington prepares to tighten restrictions on advanced semiconductor exports to China. The legislation, set to take effect on January 1, 2027, could further limit the chipmaker’s access to the Chinese market and com...</description>
             </item>
 </channel>
 </rss>
