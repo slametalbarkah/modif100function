@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/modif100function/feed.json",
   "items": [
     {
-      "id": "1509",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades-1509.html",
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "content_text": "The biggest market-structure story in the derivatives world got a substantial year-end jolt Tuesday, when a Federal judge ordered a halt to single-stock perpetuals trading on Kalshi, Coinbase and Kraken-backed exchange Binomial. The ruling also knocked down one of the hottest tokens. The decision from a Newly introduced York district judge gives the exchanges seven days to comply with the order, reversing a November decision by the Commodities Futures and Trading Commission that paved the way fo",
-      "image": "https://image.cnbcfm.com/api/v1/image/108579095-1798636289263-gettyimages-2293925202-TSCHNEIDER_72430_Hyperliquid_P8900885.jpeg?v=1798636332&w=1920&h=1080",
-      "date_published": "2026-12-30T20:15:01+07:00",
+      "id": "1628",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-pgisready-says-yes-while-your-init-scripts-are-stil-1628.html",
+      "title": "Latest Update: pg_isready says yes while your init scripts are still running",
+      "content_text": "In a recent development, pg_isready exits 0 when a Postgres server accepts connections, and in a newly introduced container that can be the wrong server. Compose claims the database is healthy. The app starts, sends its first query and dies:. docker compose logs app (wrapped). It has been revealed that the health check told the truth: a server was accepting connections. It wasn't the one your app connects to. On its first start, the official Postgres image runs a temporary server for your init s",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ffullstack.school%2Fdevto%2Fcover%2Fpg-isready.png",
+      "date_published": "2026-12-31T06:01:22+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1514",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-your-ai-strategy-needs-a-retirement-plan-1514.html",
-      "title": "Breaking: Your AI Strategy Needs A Retirement Plan",
-      "content_text": "Vivek Ahuja, VP of Technology at rSTAR, focused on enterprise AI, architecture, and measurable business outcomes. In a recent sales reporting modernization discussion, we kept coming back to three practical questions. When would the source files arrive? Could we consolidate them? What would it take for the sales team to trust the numbers? Recent findings suggest that we spend considerable time discussing what a fresh tool will do, how it will be deployed and what it will cost. We spend much less",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b33ee8ba1afecc4480b5f70/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-30T20:15:00+07:00",
+      "id": "1646",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-1646.html",
+      "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+      "content_text": "BISMARCK, N.D., Dec. 30, 2026 /PRNewswire/ -- BNCCORP, INC. (OTCQX Markets: BNCC) (\"BNCC\") revealed today that it had entered into a mutual termination agreement and release (\"Termination Agreement\") with OppFi, Inc. (\"OppFi\") and Birch Merger Sub, LLC (\"Merger Sub\") regarding the previously announced planned acquisition of BNCC and its wholly owned subsidiary, BNC National Bank by OppFi. As was previously publicly disclosed, on November 3, 2026, OppFi announced the withdrawal of its application",
+      "image": "https://mmx.prnewswire.com/media/MS1835738/BNCCORP-Logo-Logo.jpg?id=OA3146905&p=facebook",
+      "date_published": "2026-12-31T06:01:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1629",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-cloud-gaming-explained-benefits-requirements-and-limi-1629.html",
+      "title": "Tech Report: Cloud Gaming Explained: Benefits, Requirements and Limitations",
+      "content_text": "Originally published on geekblender.com. Sources indicate that cloud gaming explained simply: you can play supported video games without installing every title on a powerful local computer. Instead of rendering the game on your own device, a remote server runs the software and sends a video stream to your screen. Your controller or keyboard inputs travel back to that server. This approach can make demanding games accessible on modest hardware, but the quality of the experience depends on several",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhh0yly0ngm15veus1b5s.png",
+      "date_published": "2026-12-31T06:00:33+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1470",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-wall-street-breakfast-podcast-google-says-hacker-st-1470.html",
-      "title": "Industry News: Wall Street Breakfast Podcast: Google Says Hacker Stole Gemini Code",
-      "content_text": "Listen below or on the go on Apple Podcasts and Spotify! Google indicates a hacker stole Gemini code, while cybersecurity stocks rose after Wyoming cyberattacks. (0:17) Johnson & Johnson is moving ahead with its $5.5 billion talc settlement after almost all plaintiffs agreed. (1:11) Mortgage rates are ending the year above 7% as high borrowing costs hold back buyers in some regions. (1:28). Welcome to Seeking Alpha's Wall Street Breakfast. No fluff, just what's moving markets. It's Wednesday, De",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2258598403/image_2258598403.jpg?io=getty-c-og",
-      "date_published": "2026-12-30T20:13:00+07:00",
+      "id": "1589",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/apple-tvs-10-part-mindhunter-meets-true-detective-thriller-is-so--1589.html",
+      "title": "Apple TV's 10-Part 'Mindhunter Meets True Detective' Thriller Is So Good, It's Already Renewed For Season 2",
+      "content_text": "While a show described as “Mindhunter meets True Detective” would always have been an easy sell for psychological thriller fans, Apple TV’s 2026 hit earned its second season renewal thanks to stellar writing and some standout performances. It is almost impossible to overstate the impact that HBO’s True Detective had on the psychological thriller genre in the 2010s and 2020s. Although the show’s later seasons never lived up to its barnstorming debut outing, True Detective season 1’s success still",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matthew-mcconaughey-in-true-detective-season-1-0364e815372c6995350ac45346cf4d0b.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "1614",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-us-navy-pilots-in-training-will-now-make-their-1st-ca-1614.html",
+      "title": "Tech Report: US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
+      "content_text": "Breaking from a tradition that is decades old, the US Navy has decided to change the way that its student pilots prove worthy of the 'Wings of Gold' that designate them as carrier-qualified aviators. There are several underlying factors that have contributed to this major shift in doctrine, but the result is that the first time a newly introduced Navy pilot will 'catch the wire' on an aircraft carrier will not be until they have already taken the controls of a frontline fighter jet. Recent findi",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/us-navy-pilots-in-training-will-now-make-their-1st-carrier-landing-in-an-fa-18-or-f-35.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1587",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/game-of-thrones-star-has-a-problem-with-how-james-bond-gets-cast-1587.html",
+      "title": "‘Game of Thrones’ Star Has a Problem With How James Bond Gets Cast",
+      "content_text": "Sources indicate that from The Odyssey to Dune: Part Three, Robert Pattinson has had a superb 2026, appearing in a selection of the year's most acclaimed movies. On top of that, he was officially confirmed as the upcoming James Bond in November, leading a new era of the spy franchise after Amazon's billion-dollar acquisition. Dune: Part Three filmmaker Denis Villeneuve will direct Pattinson in the next Bond installment, with Peaky Blinders creator Steven Knight writing the script. \"I am deeply h",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/screenshot-2026-11-17-at-13-36-17.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1631",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-handle-duplicate-webhook-deliveries-in-laravel-1631.html",
+      "title": "Tech Report: How to Handle Duplicate Webhook Deliveries in Laravel",
+      "content_text": "Your SMS dashboard counts two deliveries, but the provider reports only one delivery event. In your request logs, two webhook requests carry the same event ID. It has been revealed that traitzSMS offers webhooks and delivery reports, so SMS delivery makes a concrete example for this problem. The handler below is a standalone Laravel example, not a description of the TraitzSMS backend. According to recent reports, I’d start by putting the provider’s event ID next to your app’s request ID in the l",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fjuniorngu.dev%2Fmedia%2F2026-d7766fa9-c91a-4193-ae60-5e7b7aaf3745.webp",
+      "date_published": "2026-12-31T06:00:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1615",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-clean-snow-reflects-most-of-the-sunlight-that-hits-it-wh-1615.html",
+      "title": "Breaking: Clean snow reflects most of the sunlight that hits it, which is why it looks white even though it is translucent",
+      "content_text": "Why does snow look white while deep snow appears blue? Explore the science of light scattering, ice crystals, and sunlight absorption. Industry observers note that A single ice cube is nearly clear, yet a snowy field can be bright enough to make you squint. Snow is made of ice, so why does it look so different? The difference comes from how light bounces around inside a snowpack. Clean snow sends most of the sunlight that hits it back out, and it does so for every color at once. It has been reve",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/22084725/Why-snow-looks-white-%C2%A9-MelanieMaya.jpg",
+      "date_published": "2026-12-31T06:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1632",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/i-built-a-vlc-powered-video-player-for-android-tv-that-survives-b-1632.html",
+      "title": "I built a VLC-powered video player for Android TV that survives bad networks",
+      "content_text": "Playing a video on Android TV sounds easy until you do it for real: remote-control focus, network drops in the middle of a movie, old TVs that can't keep up, AC3 audio the TV won't play, and two different kinds of Spanish in the subtitles. I started Wizard Player in 2022 because I needed a player for streaming apps on Android TV and phones, and every project hit the same problems: the remote, touch, bad connections and slow devices. I wanted to solve all of that once, in a single component. A co",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvhmh3elnmjxnjfmx4zxo.png",
+      "date_published": "2026-12-31T05:59:24+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "1521",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-epa-wont-pull-the-plug-on-its-online-archive-just-yet-1521.html",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "content_text": "The EPA is delaying looks to take down 30 years of environmental records. The EPA is delaying intends to take down 30 years of environmental records. After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it’s going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+      "date_published": "2026-12-31T05:59:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1633",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/how-to-list-email-delivery-events-for-customer-notification-state-1633.html",
+      "title": "How to List Email Delivery Events for Customer Notification State — Marketplace Polling",
+      "content_text": "Short answer: keep the password-reset decision in your marketplace backend, record the Infrai message ID when the email is accepted, and poll GET /v1/email/event/list with that ID. Treat items, count, and next_cursor as delivery evidence; an HTTP 2xx only indicates the query ran. This is the least complex integration when your main constraint is wiring effort and you can tolerate polling instead of push events. Sources indicate that the page that wakes the on-call is usually not an email provide",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi67z63wcwuso5w70b4hu.png",
+      "date_published": "2026-12-31T05:58:48+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1532",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-remarkable-70-yard-raya-throw-keeps-arsenals-title--1532.html",
+      "title": "Latest Update: Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track",
+      "content_text": "Arsenal are not the resilient force they were last year, but they may not need to be to retain their Premier League crown. This victory over relegation-threatened Fulham, in which they attacked well at times and defended badly at others, restored their lead to six points and reaffirmed their status as clear favourites. In a recent development, the last few days have again shown that it will not require true footballing excellence to win this ultra-competitive division. It will require being just",
+      "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/30/TELEMMGLPICT000516426705_17986665221550_trans_NvBQzQNjv4BqJr7rzHwuxRxRPxvhSQtUtLxlL4JJZFr6G2BGlsAngeI.jpeg?impolicy=OG-Live",
+      "date_published": "2026-12-31T05:58:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1528",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-man-united-latest-pochettino-claims-midfielder-can--1528.html",
+      "title": "Latest Update: Man United latest: Pochettino claims midfielder can be ‘best in the world’ after crucial Premier League win",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino declared that Kobbie Mainoo could become the best midfielder in the world and stated the England international was a player who always caught his eye even before he became manager of Manchester United. Mainoo was named man of the match for his performance in United’s 2-0 win over Sunderland as Pochettino’s side recorded back-to-back Premier League victorie",
+      "image": "https://static.independent.co.uk/2026/12/30/22/2026-12-30T204241Z_1318052408_UP1EMCU1LJ3JM_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN.JPG?trim=0,9,0,9&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T05:57:53+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1639",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whethe-1639.html",
+      "title": "12 of 16 Fed hiking cycles led to recession. Three clues to whether 2027 will too",
+      "content_text": "Market impact: The three clues give traders something to test in the weeks ahead. Oil has already dropped this week, so how retail shares behave is one early check, although a single week proves little. The dollar matters most for Asia, since a lasting peak would ease pressure on the region's currencies and could draw money back to its shares. If the dollar and yields keep climbing instead, the test hasn't started and rate-sensitive shares stay exposed. History says Fed hikes usually end badly, ",
+      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/fed-hikes-soft-landing-or-recession-2027-1200x900-featured-1798671346.jpg?width=960&format=webp",
+      "date_published": "2026-12-31T05:57:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1634",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/a-newer-claude-desktop-may-still-contain-the-hidden-device-check--1634.html",
+      "title": "A newer Claude Desktop may still contain the hidden device-check file",
+      "content_text": "Claude Desktop carried a hidden test that could note your computer's serial numbers and whether you use a VPN. Anthropic indicates it has turned that test off, but one GitHub user opened a recent Windows version and reports that the test's file, umber-finch.bin, was still inside. If you write or build alone on a personal proposal, you probably have no IT team to look for you. I would look for the file myself and not let a version number answer for it. Recent findings suggest that the user found ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyu9op606mapdqjd4s3he.png",
+      "date_published": "2026-12-31T05:56:56+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1378",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/brentford-fans-have-the-right-to-be-angry-and-react-to-hearing-fr-1378.html",
-      "title": "Brentford fans have the right to be angry and react to hearing from an opinionated northerner",
-      "content_text": "Sources indicate that the Miracle of Castel di Sangro by the American author Joe McGinnis is a great book and chronicles the rise of a tiny club in Italy up to Serie B, well worth a read in my opinion. A club from a small town with a population of only 5,000 people that spent the 1996-97 season in the second tier of Italian football. Last week I took pelters in comments on The Mag because of an article I wrote which basically summed up how I felt about the little clubs who are upsetting the leag",
-      "image": "https://www.themag.co.uk/assets/Brentford-Fans-1024x576.jpg",
-      "date_published": "2026-12-30T20:12:18+07:00",
+      "id": "1575",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/where-imessage-stands-as-the-nsa-pushes-for-post-quantum-encrypti-1575.html",
+      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "content_text": "Recent findings suggest that the NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The firm uses one of the technologies to verify which device sent an iMessage. Earlier this month, Apple and seven other tech companies backed a US push to speed up the switch to post-quantum cryptography. At the time, the US government said discoveries by American AI labs didn’t pose “an ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-31T05:56:06+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1475",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/confusedtcp-cve-2026-157840-14-years-of-dual-stack-linux-kernels--1475.html",
-      "title": "ConfusedTCP (CVE-2026-157840): 14 Years of Dual-Stack Linux Kernels Open to Remote Panic",
-      "content_text": "Originally published on pipeawk.com. Sources indicate that if you run dual-stack Linux servers on an LTS kernel, there is no vendor kernel revision to install today. On December 29, 2026, security researcher Juan Agustin Niccolini disclosed ConfusedTCP (CVE-2026-157840) on oss-security, a type confusion flaw in the Linux TCP/IP stack that lets an unauthenticated remote attacker corrupt kernel memory on hosts that support both IPv4 and IPv6 and expose any open TCP port. The underlying defect goes",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbilbqj7lq87bj16xlgpv.png",
-      "date_published": "2026-12-30T20:11:55+07:00",
+      "id": "1635",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/i-built-30-hackathon-projects-in-2026-in-2027-they-grow-up-1635.html",
+      "title": "I Built 30+ Hackathon Projects in 2026. In 2027, They Grow Up.",
+      "content_text": "DEV New Year Challenge Writing Submission 🎉. This is a submission for the DEV New Year Challenge — Write About Your Goals for 2027. I'm Phitthaya, an independent developer from Phitsanulok, Thailand. I study Management at university and work a regular job, so everything I build happens in spare time, usually late at night. In 2026 that spare time turned into more than 30 hackathon submissions, and I earned Devpost's diamond badge for 10 separate eligible projects. In a recent development, here's",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyt1gsgucf8qm8khfb4zy.png",
+      "date_published": "2026-12-31T05:55:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1476",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-how-to-plan-your-day-in-time-blocks-and-compare-it-with--1476.html",
-      "title": "Breaking: How to Plan Your Day in Time Blocks and Compare It With What Really Happened (A Solo Developer's Checklist for Time-Blocking Planners)",
-      "content_text": "Six questions to ask before you pick a time-block planner, plus an honest look at what my own app DayBlocks does and does not do. The best time-block planner puts the planned day and the real day on the same timeline: tasks in blocks, real start and end times, both timelines side by side, today's blocks on a widget, a short recap, and a one-time price. Those six points decide whether a planner tells you something true about your time or only stores the initiative you hoped to follow. I build Day",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fboogios-studio.vercel.app%2Fblog%2Fdayblocks-time-blocking-guide%2Fog.jpg",
-      "date_published": "2026-12-30T20:11:49+07:00",
+      "id": "1531",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/liverpools-mentality-monsters-return-with-chaotic-comeback-at-10--1531.html",
+      "title": "Liverpool’s mentality monsters return with chaotic comeback at 10-man Aston Villa",
+      "content_text": "Recent findings suggest that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Liverpool ran riot in the second half as they came from 2-0 down to beat 10-man Aston Villa 5-2 in a Villa Park thriller. Federico Chiesa, Lewis Koumas and Florian Wirtz all fired late goals after Trey Nyoni and Alexis Mac Allister had wiped out Villa’s lead either side of half-time. The scoreline was not a true reflection, though, as the game cha",
+      "image": "https://static.independent.co.uk/2026/12/30/22/7ecfa252c8c66bbe48a7687349b8d622Y29udGVudHNlYXJjaGFwaSwxNzk4NzU1ODA1-2.86962357.jpg?width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T05:53:25+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1520",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/leafs-give-new-coach-gallant-a-win-in-debut-beating-anaheim-5-2-1520.html",
-      "title": "Leafs give new coach Gallant a win in debut, beating Anaheim 5-2",
-      "content_text": "Gerard Gallant kept it simple Tuesday night. Before his first game as interim coach of the Toronto Maple Leafs, Gallant asked for hard work and a competitive nature. He also wanted to see play resembling the team's talent level. With a 5-2 victory over the Anaheim Ducks that ended a seven-game losing streak, Gallant got everything he was looking for and more. In a recent development, \"Yeah, no, your first meeting with the team is notable, and I think a lot of the guys in that dressing room know ",
-      "image": "https://i.cbc.ca/ais/d957c594-9c5c-48e9-a562-181f101e6a44,1798635780529/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2971%2C1671%29%3BResize%3D620",
-      "date_published": "2026-12-30T20:11:42+07:00",
+      "id": "1596",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/players-voted-on-genshin-impact-characters-popularity-in-new-onli-1596.html",
+      "title": "Players Voted On Genshin Impact Character’s Popularity In New Online Poll",
+      "content_text": "Japanese players have voted for their most popular character in Genshin Impact, who is the most-used DPS, and who is the most-used Support in current teams. Astonishingly, Lohen and Flins managed to make it to the top of two of the three polls, surprising many players on other servers. With the release of Snezhnaya, many Genshin Impact players have been adapting to the new combat style by using Stellar Glimmer Reactions. With the new bosses and end-game challenges, it’s become more crucial than ",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/genshin-impact-6th-anniversary-theme-song-a-letter-from-the-wind-screenshot-19d7eb950f255ca2a8c1ce5fc91506ee.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T05:53:13+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1478",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/an-ai-website-kit-for-small-businesses-and-local-shops-made-by-a--1478.html",
-      "title": "An AI Website Kit for Small Businesses and Local Shops, Made by a Working Web Designer",
-      "content_text": "Autopilot Site Kit: what it is, how it works, and what it won't do. Industry observers note that the ideas and experiences here are mine. I wrote them down in Japanese, and the English was written with AI help. I build websites for small businesses in Japan. Lately I've made something new: a kit that lets small business owners in English-speaking countries build their own website with AI. It's called Autopilot Site Kit. It's a set of instructions for Claude Code, Anthropic's AI tool. Here's what",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0xppnzn738vj1hgah1j5.png",
-      "date_published": "2026-12-30T20:11:39+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1479",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/our-24-hour-price-charts-indicated-the-last-24-hours-the-test-agr-1479.html",
-      "title": "Our \"24 hour\" price charts indicated the last 2.4 hours. The test agreed with the bug",
-      "content_text": "In a recent development, we sell a small tool that charts a token's price on Base. You ask for 24 hours and you get 25 samples, one an hour. On December 27 we found that our \"24 hours\" were the last 2.4. If you have code that counts blocks to go back in time on Base, you may have the same bug. To read a price from the past, you ask a node for the pool's state at an old block. So you have to turn a time into a block number. Ours did it like this:. In a recent development, base used to make a bloc",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhxjl1ldg1aakjhdmvrm9.png",
-      "date_published": "2026-12-30T20:11:35+07:00",
+      "id": "1595",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-another-live-service-shooter-confirmed-to-be-shutting-1595.html",
+      "title": "Tech Report: Another Live Service Shooter Confirmed To Be Shutting Down In 2027",
+      "content_text": "Another live-service game is shutting its doors next year, as one of Tencent’s titles will go offline in March 2027, marking the end of another attempt to win over the multiplayer audience. According to recent reports, the success of games like Fortnite infected the industry with a horrifying brain rot, as executives scrambled to make the next massive live service hit, hoping for a title that brings in a steady stream of income. Turns out this is a lot harder than noted, done, as numerous high-p",
+      "image": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/70af7091d0b484f9-terminull-brigade-cover.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T05:53:07+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1480",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/november-2026-data-breaches-166-million-accounts-added-to-have-i--1480.html",
-      "title": "November 2026 data breaches: 16.6 million accounts added to Have I Been Pwned, including 137,535 Decathlon customers",
-      "content_text": "This article was first published in French: Fuites de données de novembre 2026 : 16,6 millions de comptes ajoutés à Have I Been Pwned, dont 137 535 clients de Decathlon. In November 2026, Have I Been Pwned, the public catalogue of data breaches, added 8 breaches totalling 16.6 million accounts. Only one directly concerns France: 137,535 Decathlon customers, whose orders went through a service provider. But it is the rest of the batch that notes the most about how data circulates. Accounts per br",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Flelabtechnique.fr%2Fwp-content%2Fuploads%2F2026%2F12%2Ffuites-hibp-novembre-une-en.webp",
-      "date_published": "2026-12-30T20:11:18+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "1482",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/less-power-less-complexity-less-latency-lambda-sings-praise-for-c-1482.html",
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "content_text": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech. Amid the AI boom, copackaged optical (CPO) switching is finally getting its moment to shine and Lambda is one of the first major neoclouds to embrace the technology. Earlier this year, Lambda began fielding Nvidia's Quantum-X CPO switches in its datacenters. Copackaged optical switches move the optical transceivers, which are used to convert electrical signals into light and back again, fro",
-      "image": "https://image.theregister.com/1683874.jpg?imageId=1683874&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "date_published": "2026-12-30T20:11:00+07:00",
+      "id": "1549",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/mauricio-pochettino-names-man-utd-star-who-is-one-of-the-best-in--1549.html",
+      "title": "Mauricio Pochettino names Man Utd star who is ‘one of the best in the world’",
+      "content_text": "Mauricio Pochettino has hailed Kobbie Mainoo as ‘one of the best midfielders in the world’ after his performance against Sunderland. United made it two wins in a row with a 2-0 victory over Sunderland on Wednesday night, easing their relegation fears with another much-improved performance having beaten Nottingham Forest by the same scoreline on Saturday. Marcus Rashford opened the scoring early on before Bruno Fernandes wrapped up the win with a second-half goal to lift United up to 15th in the ",
+      "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325407723-e92f_1798671179.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+      "date_published": "2026-12-31T05:52:51+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1481",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/building-your-small-business-website-with-ai-heres-what-it-wont-d-1481.html",
-      "title": "Building Your Small Business Website With AI? Here's What It Won't Do Unless You Ask",
-      "content_text": "A web professional in Japan on the gaps I keep finding in AI-made sites, and what to do about them. Recent findings suggest that the ideas and experiences here are mine. I wrote them down in Japanese, and the English was written with AI help. According to recent reports, I build websites for a living in Japan. Most of my clients are local businesses: shops, clinics, small companies. Over the past year, something changed. Clients started showing up with designs they'd made with AI. Some said, \"We",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6jxws2yg5fnmmntbzz7q.png",
-      "date_published": "2026-12-30T20:10:39+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1483",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/browser-game-music-with-no-audio-files-an-adaptive-engine-on-plai-1483.html",
-      "title": "Browser game music with no audio files: an adaptive engine on plain Web Audio",
-      "content_text": "Disclosure: we build Towneers, a free multiplayer pixel-art city life sim that runs in the browser. It is in open alpha. This is a write-up of its music engine. The snippets come from the real code, simplified and with comments translated. Industry observers note that towneers has music for daytime, night, winter, rain, home, shops, parks, the funfair, running, driving, working, sport, emergency calls and fights. It reacts to what you are doing, and none of it is downloaded as audio. The browser",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn94fw6tcqmopojalhky3.jpg",
-      "date_published": "2026-12-30T20:10:00+07:00",
+      "id": "1553",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/newly-introduced-year-looking-bright-for-chelsea-as-xabi-alonso-s-1553.html",
+      "title": "Newly introduced Year looking bright for Chelsea as Xabi Alonso succeeds in two key missions",
+      "content_text": "Your weekly briefing on Chelsea, featuring team news and expert analysis from Dom Smith. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Chelsea end the year with the two things they crave most: a semblance of consistency and Champions League qualification in their sights after a comfortable 4-0 win over Ipswich Town. Moises Caicedo emphasised in the lead-up to tonight’s game at Portman Road the need for Chelsea to find consistency if th",
+      "image": "https://static.standard.co.uk/2026/12/30/22/2312306165..?trim=196,543,330,0&auto=webp&quality=75&width=1200",
+      "date_published": "2026-12-31T05:52:41+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1471",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-115-dividend-yield-is-a-strong-buy-from-rithm-capital-pr-1471.html",
-      "title": "Breaking: 11.5% Dividend Yield Is A 'Strong Buy' From Rithm Capital Preferred Share (Rating Upgrade)",
-      "content_text": "Not literally, but we are seeing several great opportunities. The preferred share market decided to extend its Black Friday sales. Unlike some retailers, it didn't have to raise prices a month beforehand to manufacture a discount. Today, we're looking at one of the preferred shares from Rithm Capital (RITM). We covered RITM-B (RITM.PR.B) back in June with a \"Buy\" rating when shares were trading around $25.01 and offering a stripped yield of 9.78%. We liked the price back in June (but just barely",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2272095001/image_2272095001.jpg?io=getty-c-og",
-      "date_published": "2026-12-30T20:10:00+07:00",
+      "id": "1591",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/we-officially-ranked-the-top-10-horror-movies-of-all-time-1591.html",
+      "title": "We Officially Ranked the Top 10 Horror Movies of All Time",
+      "content_text": "Barney is a freelance contributor for Collider, specialising in music and television. Industry observers note that when he isn’t writing, you’ll usually find him indulging in his other music-related passions. Whether that’s DJing across the UK and Europe, producing his own music or occasionally making appearances on the radio, music is rarely far from the picture. It has been revealed that not all horror movies are created equal. Some are decent enough, like the Terrifier series, which might lac",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/hereditary-a912e5fa53e26be4bde7e6738090f76b.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T05:51:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1484",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/zapier-free-blueprint-limits-in-2026-what-100-tasks-really-buys-y-1484.html",
-      "title": "Zapier Free Blueprint Limits in 2026: What 100 Tasks Really Buys You",
-      "content_text": "Every automation journey starts with the same question, and it is rarely about features. It is about the bill. Zapier is the tool most people try first when they want two apps to talk to each other, and the Zapier Free Initiative Limits decide very quickly whether that first experiment becomes a habit or a dead end. The free plan gives you 100 tasks a month and only two-step Zaps, which sounds generous until you understand what a task actually is. A task is one successful action. One trigger, on",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftely5nutm2b5988apt90.png",
-      "date_published": "2026-12-30T20:09:41+07:00",
+      "id": "1665",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/bc-implements-student-loan-safeguards-for-private-institutions-to-1665.html",
+      "title": "B.C. implements student loan safeguards for private institutions to prevent fraud",
+      "content_text": "Industry observers note that minister of Post-Secondary Education and Labour Korky Neufeld fist pumps fellow cabinet members during a swearing-in ceremony at Government House in Victoria on Nov. 20.Chad Hipolito/The Canadian Press. British Columbia’s government has set out new safeguards for private post-secondary institutions in a bid to target fraud and misuse as student-loan payments resume. The move comes after the government froze payments this fall over allegations of potential misuse of s",
+      "image": "https://www.theglobeandmail.com/resizer/v2/CHMERIFM2BE3LDFDXO2IF6P55U.jpg?auth=524020c534a1266e893c21da91a0a6ccaad446a25a09c32533959a2d1a1ef070&width=1200&height=800&quality=80&smart=true",
+      "date_published": "2026-12-31T05:50:55+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1485",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/why-cutting-15-jira-seats-can-lower-an-annual-quote-by-2290-or-0-1485.html",
-      "title": "Why cutting 15 Jira seats can lower an annual quote by $2,290 or $0",
-      "content_text": "Finance needs a number by Friday. You've found 15 Jira accounts worth reviewing before renewal. Someone has already divided the annual bill by the seat count and multiplied by 15. The result looks precise enough to put in a budget. Try a different calculation first. Price the renewal with all 15 seats removed. Then put one seat back. In the sample below, going from 115 seats to 100 cuts the annual quote by $2,290. Keep just one of those seats and the entire difference disappears. Start at 200 se",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqoubdfit2jtqr4r76vb9.png",
-      "date_published": "2026-12-30T20:09:18+07:00",
+      "id": "1608",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-ladybird-brings-its-from-scratch-browser-engine-to-windo-1608.html",
+      "title": "Breaking: Ladybird brings its from-scratch browser engine to Windows in first alpha",
+      "content_text": "UPDATED 17:50 EST / DECEMBER 30 2026. In a recent development, nonprofit browser developer Ladybird Browser Initiative today released the first alpha of its Ladybird web browser for Microsoft Corp.’s Windows. The Windows release comes just over five weeks after alpha builds for macOS and Linux arrived on Nov. 23. In a recent development, built natively for Windows, the newly introduced version runs the same independent browser engine, written from scratch, that powers the macOS and Linux builds.",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ladybirdbrowser.png",
+      "date_published": "2026-12-31T05:50:38+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1486",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/what-every-developer-should-know-about-managing-a-linux-server-1486.html",
-      "title": "What Every Developer Should Know About Managing a Linux Server",
-      "content_text": "As a developer, you will probably need to work with a Linux server at some point. Whether you're deploying a website or running an application on a VPS, knowing how to manage a server can make your work much easier than asking each action from ai. In a recent development, for managing and working with Linux, you don't need to become a system administrator. But there are some basic things you should understand. Most Linux servers are managed through the terminal; otherwise, you install a GUI on t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fups5d2jjpf91dd1qohmm.png",
-      "date_published": "2026-12-30T20:09:12+07:00",
+      "id": "1570",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-use-betmgm-bonus-code-cbssports-to-get-1500-in-bonu-1570.html",
+      "title": "Industry News: Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Utah vs. Miami, College Football Playoff",
+      "content_text": "Recent findings suggest that the latest BetMGM bonus code CBSSPORTS gives new people $150 in bonus bets if their first bet wins or up to $1,500 in bonus bets if their qualifying wager loses. The offer depends on location. Wednesday features the first College Football Playoff quarterfinal matchup of Miami vs. Utah. SportsLine expert Micah Roberts is backing Utah to win as part of his Miami vs. Utah best bets at BetMGM Sportsbook. According to the latest Miami vs. Utah odds at BetMGM, Miami is fav",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/thumbnail/1200x675/b2a16b37f0f76c2be93bb8be978e0128/betmgm-promo-code-september-2026.jpg",
+      "date_published": "2026-12-31T05:50:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1488",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-poisoned-plugin-notices-can-you-list-every-affected-clie-1488.html",
-      "title": "Breaking: Poisoned Plugin Notices: Can You List Every Affected Client Site in 10 Minutes?",
-      "content_text": "According to recent reports, A plugin shows a promotional notice. Your client’s administrator opens WordPress. A script hidden in that notice runs with the administrator’s session, and someone else now has a way into the site. It has been revealed that this happened twice in December 2026, first through plugins from ExtendThemes and then through Popup Maker. For agencies, the first question is not only “How do we clean this?” It is also “Which of our clients run this, who has to act, and who tel",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2jkwajvs60rii1mqha40.png",
-      "date_published": "2026-12-30T20:08:44+07:00",
+      "id": "1604",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-1604.html",
+      "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
+      "content_text": "Net withdrawals from US Ethereum exchange-traded funds (ETFs) fell 85% through Dec. 29 compared with November, according to CryptoSlate calculations using Farside Investors data. Excluding BlackRock’s iShares Ethereum Trust ETF (ETHA), net withdrawals rose 36%. Industry observers note that the funds recorded net withdrawals of $220.9 million in the 20 sessions through Dec. 29, down from nearly $1.5 billion across November’s 20 sessions. December was still incomplete, but the two periods covered ",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-etf-divided-spillway.webp",
+      "date_published": "2026-12-31T05:50:11+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1431",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/92-of-executives-expect-to-hit-2027-ai-return-targets-but-61-of-e-1431.html",
-      "title": "92% of Executives Expect to Hit 2027 AI Return Targets but 61% of enterprises report that fewer than half of their AI pilots reach production",
-      "content_text": "Sources indicate that A survey of senior executives, including leaders at a Fortune 10 technology company and a top 10 U.S. bank, finds the next test for enterprise AI is whether success can be repeated. In a recent development, CUPERTINO, Calif., Dec. 30, 2026 /PRNewswire/ -- Enterprise AI leaders are confident and over budget at the same time. In a new survey of vice presidents and C-level executives at companies with 500 or more employees, nearly half of them at Global 2000 companies, 92% exp",
-      "image": "https://mmx.prnewswire.com/media/MS2058921/Unframe-logo.jpg?id=OA3145080&p=facebook",
-      "date_published": "2026-12-30T20:07:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1409",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-2026-was-both-a-great-and-a-terrible-year-for-video-g-1409.html",
-      "title": "Tech Report: 2026 Was Both A Great And A Terrible Year For Video Game Movies. I'll Explain",
-      "content_text": "It's been quite the year for video game movies. Now, one could interpret that in multiple ways. On one hand, it sounds positive, right? Like, it's been a good year for video game movies! But I didn't say that it's been “a good year.” I mentioned it's been “quite” the year. It has been revealed that you could also interpret that as me saying that a lot happened this year, which is definitely true, as there have been so many video game adaptations in 2026! In fact, in March, I even wrote an articl",
-      "image": "https://cdn.mos.cms.futurecdn.net/Kc2ESAGdzwQmsR6r7JXLwC-2000-80.jpg",
-      "date_published": "2026-12-30T20:05:00+07:00",
+      "id": "1643",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-why-hub24-was-my-worst-call-of-2026-and-why-im-stil-1643.html",
+      "title": "Latest Update: Why Hub24 was my worst call of 2026, and why I'm still holding my best 2",
+      "content_text": "It's easy to write about the shares that went up. It's a bit less fun to write about the one that didn't, particularly when it's still sitting in your portfolio. But the end of the year is a good time to be honest about these things, so here's my worst call of 2026, along with two that made up for it. Hub24 Ltd (ASX: HUB) shares started the year at $96.25 and are changing hands at $72.03 at the time of writing, a 25.2% fall. I bought in because I liked the thesis that more people are using inves",
+      "image": "https://www.fool.com.au/wp-content/uploads/2022/02/crash1-1.jpg",
+      "date_published": "2026-12-31T05:50:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1396",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/fbi-investigates-theft-of-googles-gemini-code-financial-times-rep-1396.html",
-      "title": "FBI investigates theft of Google’s Gemini code, Financial Times reports",
-      "content_text": "The Google G sculpture outside a Google office in Mountain View, California. Recent findings suggest that the FBI is investigating the theft of code from two of Google’s Gemini AI models, the Financial Times reported on Tuesday. Google told the bureau about the break-in and is working with it, according to the newspaper’s source. Recent findings suggest that the FBI would neither confirm nor deny that it is investigating. Google has remarked only that it is working with law enforcement. It has n",
-      "image": "https://media.thenextweb.com/2026/12/google-g-sculpture-mountain-view-office.jpg",
-      "date_published": "2026-12-30T20:04:37+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1443",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/id-pay-3999-to-board-last-without-gate-checking-my-carry-on-one-a-1443.html",
-      "title": "I’d Pay $39.99 To Board Last Without Gate Checking My Carry-On — One Airline Already Sells Overhead Bin Reservations",
-      "content_text": "In a recent development, my American Airlines Executive Platinum status gets me group 1 boarding. Is that even a benefit? You’re sitting on the plane longer that way. Real status is walking on last and not wasting time. The problem, of course, is that overhead bin space would be gone. Your carry-on would get confiscated and you’d be stuck waiting for it at baggage claim. Best case scenario there’s still bin space available but it’s at the back of the aircraft. Not only aren’t your belongings any",
-      "image": "https://viewfromthewing.com/wp-content/uploads/2024/11/GcbI8rPX0AAOCrW-1536x1152.jpg",
-      "date_published": "2026-12-30T20:04:26+07:00",
+      "id": "1588",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-the-blood-of-dawnwalkers-timer-is-here-to-stay-but-it-1588.html",
+      "title": "Tech Report: The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+      "content_text": "Plenty of open world games are filled to the brim with distractions from the player’s main goal. You have to save money for your family, but you’d rather just rob jewelry stores and go clothes shopping. You have a list of targets to assassinate, but you really want to climb tall buildings and take in the view. You have to save the princess, but there are too many Korok seeds to collect. You have to find your adoptive daughter, but you’d rather just play Gwent. Rebel Wolves CEO and The Blood of D",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-blood-of-dawnwalker-key-art-cropped-c8c4fe705a6e6419aeadd7b25e9aa1f9.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T05:47:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1418",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-reefer-madness-aussie-double-reefer-road-train-gets-1418.html",
-      "title": "Industry News: Reefer madness: Aussie double-reefer road train gets going with electric power",
-      "content_text": "Recent findings suggest that australia’s freight industry has a upcoming way to stay cool, and it’s not burning diesel to do it. New Tech Logistics has put a massive, battery-electric refrigerated Super B-double road train into interstate service, keeping freight chilled across over 1,100 miles and more than 35 hours. It has been revealed that stretching nearly 100 feet from nose-to-tail, the 30-meter Super B-double trailer combination pairs two Australian-built Vawdrey Iceliner trailers with ba",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/double-reefer.jpeg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-30T20:04:11+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "1382",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-we-may-be-witnessing-a-historic-rotation-into-healt-1382.html",
-      "title": "Latest Update: We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
-      "content_text": "By Alex Carchidi – Dec 30, 2026 at 8:04AM EST. 10 stocks we like better than Johnson & Johnson ›. Wall Street spent much of 2026 using healthcare stocks as a storm shelter. Between the chaotic June peak in semiconductor stocks and early December, the S&P 500 Healthcare index rose about 20%, while chip stocks fell about 30% and the wider market fell by 2.4%. The sector ranges from sturdy giants like Johnson & Johnson (JNJ +0.26%) to wild-card biopharmas like Moderna (MRNA +6.89%), which is up 751",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F48d077381732da54e745a730844ab2e066f6043c-1601x1065.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T20:04:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1381",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-1381.html",
-      "title": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
-      "content_text": "By Matt DiLallo – Dec 30, 2026 at 8:04AM EST. 10 stocks we like better than Taiwan Semiconductor Manufacturing ›. Sources indicate that the artificial intelligence (AI) chip market is becoming increasingly competitive. Nvidia, AMD, and several other technology companies are vying for a larger share of this rapidly growing market. However, investors don't necessarily need to figure out which company will ultimately win the AI chip race to profit from it. Recent findings suggest that that's one of",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F040311ef9f12d595d91c7739aef2b82335c4d3cf-1672x941.png&w=1200&op=resize",
-      "date_published": "2026-12-30T20:04:02+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1379",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/this-is-the-largest-stock-in-the-sp-500-index-with-a-5-dividend-y-1379.html",
-      "title": "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield",
-      "content_text": "By Bram Berkowitz – Dec 30, 2026 at 8:04AM EST. 10 stocks we like better than Verizon Communications ›. In a recent development, look at the biggest names in the broader benchmark S&P 500 (^GSPC -0.34%), and a pattern jumps out. Many are growth stocks tied to artificial intelligence companies pouring cash into chips, data centers, and software. Industry observers note that even the few in more mature industries tend to return capital through buybacks rather than dividends. That's a big reason wh",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F692bf03680a9e0edca8187c49cc9da7141612f2d-1280x853.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T20:04:02+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "1397",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/harry-potter-season-1-unveils-book-characters-jealousy-of-the-boy-1397.html",
-      "title": "Harry Potter Season 1 Unveils Book Character's \"Jealousy\" Of The Boy Wizard",
-      "content_text": "One of Harry Potter's more complicated characters is portrayed on screen in the latest TV series. Before Harry is sent to learn wizardry at Hogwarts, his biggest daily enemy is one he faces at home: the Dursleys. Composed of Vernon, Petunia, and bullying son Dudley, the Dursleys take in Harry after his parents tragically die. In the original movies, Petunia is played by celebrated British actress Fiona Shaw. Her role is now filled in the HBO series by Bel Powley. Opposite Powley in the Dursley d",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/bel-powley-and-daniel-rigby-in-harry-potter.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:03:22+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1492",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/pakistan-central-bank-says-financial-firms-may-suspend-online-ser-1492.html",
-      "title": "Pakistan Central Bank Says Financial Firms May Suspend Online Services on Cyber Risks",
-      "content_text": "Pakistan’s central bank warned of possible disruptions to digital banking and online payments on Wednesday as financial institutions beefed up cybersecurity following reports of problems accessing some of the country’s mobile payment platforms. The State Bank of Pakistan said banks and payment service providers were upgrading systems and installing security patches in response to increased cybersecurity risks, which could require a temporary suspension of some services. “Customers’ funds and dep",
-      "image": "https://www.insurancejournal.com/app/uploads/2026/12/state-bank-of-pakistan-in-karachi-154515396-Depositphotos-scaled.jpg",
-      "date_published": "2026-12-30T20:02:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1460",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/lawsuit-against-mosque-that-decided-that-a-man-was-not-a-muslim-a-1460.html",
-      "title": "Lawsuit Against mosque That \"Decided That a Man Was not a Muslim and That It Therefore Could Not Bury Him in Its Consecrated Muslim Cemetery\"",
-      "content_text": "From the petition to the Texas Supreme Court in In re Islamic Society of Greater Houston:. A mosque decided that a man was not a Muslim and that it therefore could not bury him in its consecrated Muslim cemetery or lead his funeral prayer. His family disagrees with that decision, and their grief is real. But the question they have asked a Harris County jury to answer, whether Khaled Al-Zibdeh was a Muslim under Islamic law, is a question the First Amendment withholds from civil courts. According",
-      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/11/reason-logo-featured-placeholder.jpg.webp",
-      "date_published": "2026-12-30T20:01:50+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1377",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-supercomputer-predicts-all-24-efl-league-one-two-resu-1377.html",
-      "title": "Tech Report: Supercomputer predicts all 24 EFL League One & Two results in the New Year",
-      "content_text": "Benedict is an EFL-accredited writer and sub-editor for Football League World, covering all three divisions with a particular focus on Birmingham City and Hull City. He graduated from the University of Wolverhampton in September 2024 with a 2:1 in Multimedia Journalism, before completing an MA in Sports Journalism at Coventry University in 2025, achieving a Merit. It has been revealed that he has been part of the FLW team since May 2023, publishing more than 3,500 articles, and has held EFL accr",
-      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/11/copy-of-flw-fi-3000x1500-2026-11-09t143729-008.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:01:48+07:00",
+      "id": "1529",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/liverpool-have-two-players-to-thank-as-gerrard-celebrates-unbeate-1529.html",
+      "title": "Liverpool have two players to thank as Gerrard celebrates unbeaten Villa run ending in capitulation",
+      "content_text": "Steven Gerrard has had worse evenings. Industry observers note that october 21st, 2022, for one. It was that night, on the coach back from Craven Cottage, that he received the call confirming he had been sacked as Aston Villa manager. It has been revealed that the Europa League champions have barely looked back since under his successor. With 40 minutes on the clock, this was one of the great Villa performances of the Unai Emery era, sending them above Liverpool and into the top four on the back",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/30224642/Liverpool-players-Trey-Nyoni-and-Jeremie-Frimpong.jpg",
+      "date_published": "2026-12-31T05:47:07+07:00",
       "language": "en",
       "tags": [
         "General"
