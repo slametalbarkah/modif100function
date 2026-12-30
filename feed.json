@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/modif100function/feed.json",
   "items": [
     {
-      "id": "1290",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-could-csl-shares-outperform-the-asx-200-in-2027-1290.html",
-      "title": "Latest Update: Could CSL shares outperform the ASX 200 in 2027?",
-      "content_text": "Having more than doubled in value from their June lows, CSL Ltd (ASX: CSL) shares appear to be back in favour with investors. But with the biotechnology giant still working through a challenging period for parts of its business, could its shares outperform the S&P/ASX 200 Index (ASX: XJO) again in 2027? At its annual general meeting in October, CSL reaffirmed its guidance for broadly flat revenue and underlying net profit growth of approximately 5% in constant currency terms in FY27. I think thi",
-      "image": "https://www.fool.com.au/wp-content/uploads/2023/09/health-8-16.9-1200x675.jpeg",
-      "date_published": "2026-12-30T05:54:25+07:00",
+      "id": "1309",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-hecla-pan-american-or-first-majestic-which-silver-m-1309.html",
+      "title": "Latest Update: Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
+      "content_text": "By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. Sources indicate that silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, which they don't control. But that isn't the entire story, because they do have some control over their costs. Pan American has the lowest silver mining costs heading into 2027, according to each firm's",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c6a7ce6b941f4177830a8cdc3fd2539de1576d6-1280x720.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T10:45:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1228",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-ivy-reveals-how-many-54-lobster-salads-its-really-selling-aft-1228.html",
-      "title": "The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar",
-      "content_text": "No, you’re actually not sick of hearing about this because here you are, reading this story. The Ivy is giving an update on its $54 lobster salad sales in the wake of the seemingly endless controversy surrounding Nicky Hilton‘s infamous comments about her former nanny’s how-dare-she order of the bougie lunch option. In a recent development, A story published Tuesday in a major news outlet claimed the iconic Hollywood hotspot’s lobster salad sales in Los Angeles have surged to 500 salads a day (a",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/download.jpeg?crop=0px%2C26px%2C1200px%2C671px&resize=1440%2C810",
-      "date_published": "2026-12-30T05:53:56+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1276",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-denmarks-oioubl-21-nemhandel-taxexclusiveamount-qui-1276.html",
-      "title": "Industry News: Denmark's OIOUBL 2.1 (NemHandel): TaxExclusiveAmount quirk, CVR mod-11, Moms 63 — 30 checks, oioublcheck.js (part 71)",
-      "content_text": "Denmark is the odd one out in European e-invoicing, and that is exactly why its XML trips people up. There is no B2B mandate: a Danish business may still send a PDF to another Danish business if the recipient accepts it. Yet Denmark has run mandatory e-invoicing to the public sector over NemHandel since 2005, and its Bookkeeping Act now requires almost every bookkeeping system in the country to speak two structured formats — the national OIOUBL 2.1 and the European Peppol BIS Billing 3.0. Since ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvquhl0jtob25z0f1h2ej.png",
-      "date_published": "2026-12-30T05:53:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1277",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-a-camelcase-key-can-make-model-access-look-empty-1277.html",
-      "title": "Breaking: A camelCase Key Can Make Model Access Look Empty",
-      "content_text": "A model configuration can look revoked in an admin editor while the raw payload still contains a group list. The difference may be the key name. In the pinned MonkeyAI model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; a missing list becomes [], while the enabled flag is read separately. The same source claims these editor fields describe editor state, not the server's access-control decision (models-page.tsx). That detail is worth checking befor",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9nm9v1tkvsaohsywh9nc.png",
-      "date_published": "2026-12-30T05:53:33+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1278",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-openbmb-open-sources-minicpm-o-55-an-ai-model-that--1278.html",
-      "title": "Latest Update: OpenBMB Open-Sources MiniCPM-o 5.5, an AI Model That Listens, Watches and Acts at Once",
-      "content_text": "Recent findings suggest that openBMB open-sourced MiniCPM-o 5.5 on 29 December 2026 at 23:14 SGT. The model listens to live audio and watches live video while it speaks, reasons and uses tools. Its hosted API had been available since 23 December, according to the GitHub repository. MiniCPM-o 5.5 is a mixture-of-experts model with 35 billion parameters, about 3 billion of which are active at a time. OpenBMB describes it as the first native full-duplex omni-modal agent model. According to recent r",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feof64q3cssg8s6vb7ggx.jpg",
-      "date_published": "2026-12-30T05:52:57+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1279",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/absent-vs-empty-check-model-authorization-lists-before-resaving-1279.html",
-      "title": "Absent vs. Empty: Check Model Authorization Lists Before Resaving",
-      "content_text": "You open a team model in an admin editor, change nothing, and save. Did that save carry the authorization lists exactly as they arrived, or did it fill in an empty list where a field was simply absent? When the editor normalizes a missing list to an empty array, the form can no longer tell you which of the two shapes it was given — and that difference is exactly what a pre-change audit is supposed to preserve. In a recent development, this is a hand-check you can do in a few minutes before touch",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm8mq35xg6xwai2hadjpc.png",
-      "date_published": "2026-12-30T05:52:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1262",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-your-brain-has-a-fast-track-shortcut-that-sends-scr-1262.html",
-      "title": "Industry News: Your brain has a fast-track shortcut that sends screams straight to your fear center",
-      "content_text": "A direct pathway in the human brain may explain why we react to threatening screams before recognizing them. A person may flinch at a scream before recognizing the sound. What lets the body respond so promptly? Part of the explanation may lie deep within the brain. Sources indicate that A direct pathway runs from a relay station for sound to the amygdala, which helps judge danger. It bypasses the cortex, where sounds are analyzed in detail. Such a pathway was known in rats and cats but had not b",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29174055/screaming-human-reactions-shutterstock_1m.jpg",
-      "date_published": "2026-12-30T05:51:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1280",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/google-apps-script-dopost-webhook-times-out-or-runs-twice-the-ins-1280.html",
-      "title": "Google Apps Script doPost() Webhook Times Out or Runs Twice? The Instant-200 Queue Pattern (Sheets + Trigger)",
-      "content_text": "Free starter kit ($0, no credit card): Google Sheets → Notion Auto-Sync — Free Starter\nCopy-paste Google Apps Script + 5-minute setup PDF. No Zapier, no add-ons, no AI credits. 💡 $8 2-in-1 Bundle (save $2): KobatoLab Automation Bundle · $5 Full Kit: Google Sheets × Notion Auto-Sync & Auto-Archive Kit · GitHub: kobatolab-lab · Video: Stop Google Apps Script From Running Twice (Installable onEdit + LockService). You pointed a webhook — Notion, Stripe, Typeform, GitHub, anything that sends JSON — a",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq1yjsy24vds1uj6qdihf.png",
-      "date_published": "2026-12-30T05:51:05+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1281",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/what-is-harness-engineering-how-to-control-what-an-ai-agent-can-d-1281.html",
-      "title": "What Is Harness Engineering? How to Control What an AI Agent Can Do",
-      "content_text": "Originally published on ILLAA Engineering on December 29, 2026. Industry observers note that short answer: Harness engineering is the work of building everything around an AI model that turns it into a working agent: its tools, its context, its checks and its records. Before a business agent goes live, the part that matters most is execution control. The model can propose an action. Your application decides whether it runs, records what was authorized and checks what actually happened. In a rece",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw4joodm6yi96s8whz1am.png",
-      "date_published": "2026-12-30T05:50:34+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1251",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-coinbase-attacker-generated-178-million-in-apparent-d-1251.html",
-      "title": "Tech Report: Coinbase attacker generated $178 million in apparent deposits using the same USDC",
-      "content_text": "Coinbase paid out an estimated $87.5 million in the Christmas Day theft, according to blockchain analytics firm BitOK. In its Dec. 28 reconstruction, the firm states the attacker repeatedly moved about $409,000 in USDC in and out of Solana token accounts, generating 460 apparent deposits worth roughly $177.9 million. Industry observers note that every time the attacker recovered the USDC and sent it back, the same money counted toward the deposit total. That figure measures the value of all thos",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-usdc-return-loop.webp",
-      "date_published": "2026-12-30T05:50:20+07:00",
+      "id": "1322",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/why-south-korea-blocked-navers-11-billion-upbit-deal-1322.html",
+      "title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
+      "content_text": "South Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. The Korea Fair Trade Commission barred Naver Financial from buying Dunamu, the company behind Upbit, South Korea’s largest crypto exchange. After an earlier delay to Naver’s share swap, the companies had set March 31, 2027, as the date to complete the deal. Upbit hand",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/naver-upbit-deal-b0eaf74dd372.jpg",
+      "date_published": "2026-12-30T10:44:29+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "1252",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/so-easy-to-get-along-with-the-hidden-costs-of-going-along-1252.html",
-      "title": "So Easy to Get Along With: The Hidden Costs of Going Along",
-      "content_text": "Posted December 29, 2026\n\n|\n\n\nReviewed by Margaret Foley. It has been revealed that imagine a friend suggests going to a restaurant that you don’t enjoy at all to celebrate your finishing a long, difficult project. You were looking forward to relaxing at home after a hard week, but you smile and say, “That would be great.” Then you dread going out, think about cancelling, saying you aren’t feeling well, but go anyway. Industry observers note that does this happen to you often? Are you someone wh",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/portrait-young-girl-crying-with-her-hand-covering-her-mouth.jpg?itok=HCJoSRfq",
-      "date_published": "2026-12-30T05:50:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1186",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-meta-ai-chief-states-humans-are-so-stupid-in-leaked-1186.html",
-      "title": "Industry News: Meta AI chief states 'humans are so stupid' in leaked comments",
-      "content_text": "He also described the firm’s previous AI work as a “s**t show.”. Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as \"stupid\" and \"retards.\" Wang's comments were reported by The New York Times, which got a hold of a leaked audio from an event the Meta executive spoke at earlier this year. Industry observers note that \"We will all recognize that obviously the AI is going to be better at making money than us,\" W",
-      "image": "https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg",
-      "date_published": "2026-12-30T05:49:58+07:00",
+      "id": "1325",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-ai-this-week-dec-2329-2026-5-shifts-that-change-how-1325.html",
+      "title": "Industry News: AI this week (Dec 23–29, 2026): 5 shifts that change how we build software",
+      "content_text": "Recent findings suggest that the week between Christmas and Newly introduced Year was supposed to be quiet in AI. It wasn't. I went through what actually shipped in the last 7 days and cut it down to the 5 things that change how we build software. Here's my list, with my honest take on each. OpenAI's Codex Cloud can now build iPhone and iPad apps and run a live preview in the browser, right next to the chat. You only need a Mac with Xcode when you actually install the app. My take: the \"set up a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhv7l38tyto5nrlrtqpf4.jpg",
+      "date_published": "2026-12-30T10:43:49+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1193",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/man-utd-to-accept-50m-offer-as-romano-reveals-amad-diallo-8216cle-1193.html",
-      "title": "Man Utd to accept £50m offer as Romano reveals Amad Diallo &#8216;clear&#8217; answer on joining AC Milan",
-      "content_text": "Manchester United will reportedly accept a £50m offer for Amad Diallo, who is keen on reuniting with Ruben Amorim at AC Milan. The Red Devils are going to be busy in the January transfer window as they look to ease their relegation fears. Man Utd are reportedly prioritising a centre-back, left-back and striker in January, while there could be several outgoings to raise funds. Diallo is a player who holds a lot of value and could leave in January because he has barely played since Mauricio Pochet",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/22125707/man-utd-winger-amad-diallo.jpg",
-      "date_published": "2026-12-30T05:49:51+07:00",
+      "id": "1326",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/what-do-types-add-to-command-line-work-1326.html",
+      "title": "What Do Types Add to Command-Line Work?",
+      "content_text": "Sources indicate that A statically typed shell brings type checking into command-line work, where commands are often assembled quickly and may be destructive. EYG shows one version of that idea: it checks code as it is edited, narrows values after they run, and uses type information for completion and generated branches. A shell is often the untested layer around typed application code. It builds, deploys, and manages the application, yet its invocations may receive less scrutiny than the applic",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbmvijpdm7fs6tm0b9uq7.png",
+      "date_published": "2026-12-30T10:43:30+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1282",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/monkeyai-member-exists-model-is-missing-route-the-ticket-1282.html",
-      "title": "MonkeyAI Member Exists, Model Is Missing: Route the Ticket",
-      "content_text": "A member can sign in but cannot select a team model, and an admin has already created the member record. In a self-hosted MonkeyAI (百智办公) deployment, that does not close the problem. The setup guide puts adding a member in System → Members / Groups and granting a team model to a member or group in Resources → Models. It then notes that when a model is missing, the admin should check whether it is enabled and accessible to the member or group. (MonkeyAI self-host guide). Sources indicate that the",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fybau04r5hihscv26rms5.png",
-      "date_published": "2026-12-30T05:49:42+07:00",
+      "id": "1327",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-2-million-free-characters-a-month-how-azure-transla-1327.html",
+      "title": "Industry News: 2 million free characters a month: how Azure Translator's free tier actually counts",
+      "content_text": "AI-assisted: drafted with AI help, facts checked against official Microsoft documentation. According to recent reports, two million characters a month, free. That is the headline number on Azure Translator's free F0 tier, and it is genuinely generous for a student project. But the number only makes sense once you know how the counting works, because the counting is where people burn through it. According to recent reports, translator charges by character count, not by how many API calls you make",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0qwg2vatt4i97ahxofib.png",
+      "date_published": "2026-12-30T10:43:16+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "1328",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-design-mcp-servers-compared-figma-canva-miro-whimsi-1328.html",
+      "title": "Industry News: Design MCP Servers Compared: Figma, Canva, Miro, Whimsical, Webflow, Wixel and tldraw",
+      "content_text": "In a recent development, this guide compares seven official design, whiteboard and site-builder MCP servers from the official MCP Registry: Figma MCP, Canva MCP, Miro MCP, Whimsical MCP, Webflow MCP, Wixel by Wix and tldraw. These are the same seven picks tracked on our Best design MCP servers page. It has been revealed that we did not sign in to an account or execute any tool, so there are no task-completion benchmarks or recommendations here. For community wrappers and other design servers, se",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5rixtaxtf6jg3r3ir9p2.png",
+      "date_published": "2026-12-30T10:43:14+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1283",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/model-grant-blast-radius-two-lists-one-overlap-1283.html",
-      "title": "Model Grant Blast Radius: Two Lists, One Overlap",
-      "content_text": "Before you remove a model grant in MonkeyAI, the question is usually the same: how many people lose access if I make this edit? Two lists answer that question, and they are not independent. A member can be named directly in the model's member list and also belong to a group that the model is granted to. Counting the two lists by addition will overstate the blast radius, and — as the counterexample below shows — a count that happens to match is not evidence that your edit did anything. In a recen",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc64ka6hppcih6aa2s7j.png",
-      "date_published": "2026-12-30T05:49:28+07:00",
+      "id": "1329",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/calculating-total-clinical-experience-in-python-when-jobs-overlap-1329.html",
+      "title": "Calculating Total Clinical Experience in Python When Jobs Overlap",
+      "content_text": "Sources indicate that many licensing and job forms ask for years of clinical experience. Adding up the length of each post sounds right until a doctor has worked in two places at once, or has a gap between contracts. Double counting is an easy mistake, and in an official form it is an awkward one. Here is a small, testable way to do it. Treat each post as a range of dates. Sort the ranges, join those that touch or overlap, and only then add up the days. According to recent reports, adding one da",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkoz3kpsnwp4d5vug9apk.png",
+      "date_published": "2026-12-30T10:43:11+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1301",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neu-1301.html",
-      "title": "Breaking: Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip",
-      "content_text": "Jackson Harding doesn’t remember the exact moment he opened his eyes in the ICU. For days, everything was a real ‘haze’. But somewhere along the way, as he listened to conversations happening around him and medical staff coming and going, he began to piece tidbits of information together, and a grim suspicion began to creep in. Until one conversation confirmed what he truly feared. “I remember they had taken out the ventilator, and I wasn’t supposed to speak,” mentioned 26 year-old Harding. Sour",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/20260901_215702446_iOS-rotated.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "date_published": "2026-12-30T05:49:23+07:00",
+      "id": "1330",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/automating-online-trademark-use-logs-and-60-day-watch-pipelines-a-1330.html",
+      "title": "Automating Online Trademark Use Logs and 60-Day Watch Pipelines Ahead of China's 1 January 2027 Trademark Law",
+      "content_text": "Teams building consumer brands, software tools, or hospitality concepts in Mainland China typically automate inventory, POS billing, and social publishing while leaving trademark evidence scattered across employee chat histories. That manual gap becomes an acute compliance liability on 1 January 2027, when China's revised Trademark Law enters into force with three structural changes that directly reward automated record-keeping: explicit statutory recognition of trademark use via the internet an",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flv39p60efkmb2hqws6bi.png",
+      "date_published": "2026-12-30T10:41:44+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "1331",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/the-trust-tax-1331.html",
+      "title": "The Trust Tax",
+      "content_text": "In a recent development, every transfer in Nigeria comes with a small, unpaid bill. You won't see it on your bank statement and nobody sends you an invoice, but somehow, everybody pays. Sources indicate that you finish your rice and stew at the buka. ₦3,500. You transfer the money, stand up, adjust your shirt and prepare to leave. Then you hear it. According to recent reports, \"Abeg wait small. E never enter.\". In a recent development, you bring out your phone. Transfer successful. You show the ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feh1cgh3whfcstmjqs5x1.png",
+      "date_published": "2026-12-30T10:41:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1332",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/industry-news-how-i-built-a-capital-cities-quiz-generator-with-wi-1332.html",
+      "title": "Industry News: How I built a capital cities quiz generator with Wikipedia-checked answers",
+      "content_text": "I'm the developer of PubQuizLab. The feature I get the most questions about is the capital cities quiz round: pick a region, a crowd, and a theme, and the generator produces a round where every answer links to the Wikipedia article that confirms it. Close calls get flagged \"check this one\" for the host. Under the hood it is less glamorous than it sounds: a lot of data cleaning, a retrieval step, a validation pass, and a queue. According to recent reports, A capital cities round is not a single t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjj3qx8puftu2zmmefn7w.png",
+      "date_published": "2026-12-30T10:40:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1333",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/drawing-han-pictorial-bricks-in-the-browser-how-yinseals-stroke-p-1333.html",
+      "title": "Drawing Han pictorial bricks in the browser: how YinSeal's stroke pipeline works",
+      "content_text": "In a recent development, I'm the developer of YinSeal, a browser tool that turns a name in English or Chinese into a Chinese seal in seal script. The product has a few side studios, and this post is about the one that took the most rethinking: the relief-style brick motifs I built while studying han pictorial bricks. The goal was to render a name as a carved, stamped-looking brick tile in the browser, with no image generation model in the loop. Everything is geometry I can reason about. The bric",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fck62aepukevf3jtgs3lb.png",
+      "date_published": "2026-12-30T10:40:46+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1334",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/pillow-tutorial-resize-phone-photos-for-a-menu-page-1334.html",
+      "title": "Pillow Tutorial: Resize Phone Photos for a Menu Page",
+      "content_text": "Originally published at https://practicaldevblog.blogspot.com/2026/12/blog-post_30.html. Sources indicate that A menu page can have perfect prices and still feel broken if every cake photo arrives sideways, cropped oddly, or several megabytes heavier than the phone screen showing it. That is the ordinary problem behind this Pillow tutorial: someone takes a good photo on a phone, sends the original file, and the website inherits dimensions and orientation data meant for a camera roll, not a produ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbrgqssjqg87v7mh3unni.png",
+      "date_published": "2026-12-30T10:40:21+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "1335",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/oh-my-pi-omp-v1990-guide-multi-model-routing-prewalk-cost-control-1335.html",
+      "title": "Oh My Pi (omp) v19.9.0 Guide: Multi-Model Routing, Prewalk Cost Control & Media Migration",
+      "content_text": "It has been revealed that running a coding agent with a flagship reasoning model for every file edit burns budget fast, while running a cheap fast model from start to finish misses architectural constraints. Oh My Pi (omp, v19.9.0, can1357/oh-my-pi) solves this directly at the CLI layer with 16 built-in model roles, two-stage --prewalk handoffs, and strict --profile credential isolation. Here is the production workflow we verified on omp v19.9.0, including the breaking media changes shipped in t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.hashnode.com%2Fuploads%2Fcovers%2F6b20220b366add8f94b7aadb%2F7b647fd5-af1f-4145-a57b-2b5f7c01acff.png",
+      "date_published": "2026-12-30T10:40:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1307",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/clippers-make-nba-history-with-23-point-meltdown-against-pacers-1307.html",
+      "title": "Clippers make NBA history with 23-point meltdown against Pacers",
+      "content_text": "The Los Angeles Clippers entered Tuesday as the worst crunch-time team in the NBA. Then they painted their masterpiece. Despite leading by as many as 23 points and holding a 20-point lead at one point in the fourth quarter, the Clippers fell 120-118 to the Indiana Pacers. Their record is now 6-26, the third-worst record in the NBA. L.A. took a 100-80 lead to open the fourth quarter. They seemed to be coasting, especially after a wild dunk-block-dunk sequence by rookie Baba Miller. The Pacers the",
+      "image": "https://s.yimg.com/lo/mysterio/api/4d4973b5f5b5cbe07edc527240d48ac165ebeee5003636421ba8a4db521e753e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0cefe9ed-7c82-442d-a381-d51b3117855d",
+      "date_published": "2026-12-30T10:36:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1305",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-russia-attacks-kyiv-ahead-of-latest-year-ceasefire-1305.html",
+      "title": "Tech Report: Russia attacks Kyiv ahead of Latest Year ceasefire",
+      "content_text": "Russia launched a new air attack on Kyiv shortly after midnight on Wednesday, hours before a two-day New Year ceasefire is due to start. At least four loud explosions were heard in the city, minutes after Ukraine's air force warned that ballistic missiles were heading for the capital and sirens sounded. Mayor Vitali Klitschko said hits were recorded at two sites on the eastern bank of the Dnipro river, which divides the city. Writing on Telegram, he said one strike hit a social services building",
+      "image": "https://static.dw.com/image/80318086_6.jpg",
+      "date_published": "2026-12-30T10:36:10+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1304",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/marvel-studios-is-developing-a-canon-map-database-so-that-mcu-scr-1304.html",
+      "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+      "content_text": "If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook, a software platform?” — to which he responded that they’re actually working on a latest technology that will do exactly that. Related Stories\t\t\n\t\n\n\n\n",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD043_a7c7b8.jpg?w=1000&h=563&crop=1",
+      "date_published": "2026-12-30T10:35:28+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1313",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/16-episode-sci-fi-masterpiece-is-one-of-the-smartest-time-travel--1313.html",
+      "title": "16-Episode Sci-Fi Masterpiece Is One Of The Smartest Time Travel Demonstrates Ever",
+      "content_text": "Sources indicate that A sci-fi show that dabbles with time travel does not necessarily have to be smart and narratively sound. However, time travel shows that take themselves quite seriously and establish that they respect viewers' intelligence add another layer of intrigue to their storytelling. There lies the brilliance of a two-season sci-fi masterpiece. Recent findings suggest that created by Joe Barton, Sky Max's The Lazarus Project begins with a compelling opening hook. Its main character,",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/5c91f962-b5eb-460f-a0cf-1def6ef666eb-30f224feb8079f9d9242489c96807df4.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T10:31:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1340",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/investing-on-the-asx-in-2027-a-roadmap-1340.html",
+      "title": "Investing on the ASX in 2027: A roadmap",
+      "content_text": "Industry observers note that this is the final part of Dr. Lachlann Tierney’s three-part look back at 2026, and ahead to 2027. Today, Lachy maps out the year ahead for Aussie small-caps, and how to keep your head while it unfolds. Something big is brewing beneath the ASX 200. It’s been building for a few years now. And I think 2027 could be the year more investors start to notice it. Here’s a chart I showed members earlier this month…. [Click to open in a upcoming window]. It tracks the ASX 200 ",
+      "image": "https://daily.fattail.com.au/wp-content/uploads/2020/05/asx-australian-stock-exchange.jpg",
+      "date_published": "2026-12-30T10:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1319",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-wuthering-waves-reveals-its-next-character-lineup-for-1319.html",
+      "title": "Tech Report: Wuthering Waves Reveals Its Next Character Lineup For Version 4.1",
+      "content_text": "Before players could consolidate their resources after losing to Anna’s banner, Wuthering Waves is quick to announce the next characters that will be introduced in Version 4.1. Wuthering Waves recently celebrated its 4.0 launch, where players were finally able to get one step closer to the Fresh Federation. The Sierra Buffalo region features a vast desert that changes drastically according to its weather and an exclusive underwater resort, Old Eden, that Anna oversees and manages in tandem with ",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/wuthering-waves-teaser-image-for-amethyst-94c4fe41768c9658fa8a3bd761b8ce2d.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T10:26:47+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1308",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-1308.html",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "content_text": "Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers. Sources indicate that mack, the founder and chief scientist of CultureAgent, remarked he had used Claude daily for more than a year. Now, he wrote, he was \"seriously thinking about switching out my main provider.\". According to recent reports, anthropic said it had ended the previously undiscl",
+      "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+      "date_published": "2026-12-30T10:26:36+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1311",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-inside-floteks-earnings-3-themes-to-watch-1311.html",
+      "title": "Breaking: Inside Flotek's Earnings: 3 Themes to Watch",
+      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 10:14PM EST. 10 stocks we like better than Flotek Industries ›. On its third-quarter 2026 earnings call, held on Nov. 4, 2026, Flotek (FTK +1.05%) announced that total revenue exceeded $114 million, more than doubling from the prior-year quarter. The company's transition toward high-margin data analytics and international chemical supply is driving higher profitability. Predictable subscription cash flow gives the business long-term resilience through en",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0ec9e2239f49c3dff2495bd58fb042c9a448c2e3-5616x3744.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T10:14:05+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "1324",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/forming-planet-wispit-2b-shows-moderately-eccentric-orbit-1324.html",
+      "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+      "content_text": "Studying protoplanets, also called planetary embryos or âbabyâ planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display similar characteristics hypothesized to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied and what can they teac",
+      "image": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg",
+      "date_published": "2026-12-30T10:13:58+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1321",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/aave-restricts-chainlink-deposits-while-expanding-capacity-for-co-1321.html",
+      "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
+      "content_text": "Aave reduced its deposit limit for Chainlink’s LINK token by 5.6%, cutting the remaining deposit capacity on its V3 Ethereum Core market by approximately 87%. It has been revealed that as of Dec. 29, Aave Tracker showed deposits of 6.74 million LINK against the newly introduced limit of 6.8 million, putting the reserve at 99.1% capacity. Recent findings suggest that that leaves room for just 60,000 additional LINK, compared with 460,000 under the previous limit at the same deposit balance. The r",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/link-deposit-ceiling-squeeze.webp",
+      "date_published": "2026-12-30T10:10:35+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1339",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/beyond-moores-wall-mapping-the-next-five-years-of-chips-and-why-t-1339.html",
+      "title": "Beyond Moore's Wall: Mapping The Next Five Years Of Chips, And Why TSMC Owns The Tollbooth",
+      "content_text": "The most common argument against AI stocks goes something like this: spending peaks in 2027 or 2028, and everyone who sold shovels gets buried with them. We've made a version of it ourselves, more than once. Goldman has now published the other side. In \"Global Semis: Taiwan Semiconductors: Beyond Moore's Wall\", 16 analysts led by Allen Chang spend 34 pages mapping how chips will be made through 2030. Their conclusion is that the end of Moore's Law makes chipmaking harder, that harder means more ",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/TSMC%20teaser%203.png",
+      "date_published": "2026-12-30T10:10:00+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "1289",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/initia-layer-1-shutdown-user-assets-head-to-ethereum-after-68m-ex-1289.html",
-      "title": "Initia Layer 1 Shutdown: User Assets Head to Ethereum After $6.8M Exploits",
-      "content_text": "Sources indicate that initia Layer 1 shutdown prepares are moving ahead after security breaches made the network too costly to sustain. The project is sunsetting its blockchain and six rollups following $6.8 million in exploits. Sources indicate that A governance vote unanimously backed the decision. Consumers can expect to claim eligible assets on Ethereum in January 2027, although timing could change. The INIT token will continue through a 1:1 migration, with Initia Labs still supporting its e",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/10/Ethereum-2-1.webp",
-      "date_published": "2026-12-30T05:49:22+07:00",
+      "id": "1323",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/asra-nomani-white-house-invokes-report-on-cubas-decades-long-poli-1323.html",
+      "title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
+      "content_text": "'Outnumbered' reacts to a report that ties anti-strike Cuba protest groups to China-based billionaire Neville Roy Singham. The panel clashes over the role of progressive groups like Code Pink and the Democratic Socialists of America in opposing U.S. strikes. Industry observers note that the White House is drawing on a 100-page State Department report documenting nearly seven decades of alleged Cuban subversion inside the United States as it builds its public case following the U.S. military stri",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/2split-rubio-castro.png",
+      "date_published": "2026-12-30T10:07:41+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1270",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-how-my-two-days-in-maryland-sped-by-1270.html",
-      "title": "Latest Update: How My Two Days in Maryland Sped By",
-      "content_text": "I crossed the bridge over the Potomac in the morning, sipping a beer to celebrate another state completed. The morning rain fell with a tap-tapping sound on the hood of my Frogg Toggs jacket. In a recent development, I was glad to be entering Maryland; it was the only state along the AT that I’d lived in before, so, in a way, it felt like a homecoming. A lot of people attempt the four-state challenge and try to pass the whole 41-mile stretch in a single day. For me, I was looking forward to spen",
-      "image": "https://photos.thetrek.co/wp-content/uploads/2026/12/29154815/PXL_20260507_184443785.jpg",
-      "date_published": "2026-12-30T05:48:52+07:00",
+      "id": "1306",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/trump-says-patience-with-cuban-dictatorship-is-not-unlimited-as-u-1306.html",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "content_text": "U.S. President Donald Trump on Tuesday noted that Washington's patience with \"Cuban dictatorship is not unlimited,\" a day after conducting strikes against the Latin American country. Trump made the comments at the Shield of the Americas event at his Mar-a-Lago resort. The Shield of the Americas is a U.S.-coalition released in March 2026 to coordinate against cartels, transnational criminal organizations, and foreign influence in the Western Hemisphere. At the event, Trump noted that Secretary of",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
+      "date_published": "2026-12-30T10:07:34+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "1312",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/bomb-cyclone-forecast-to-dump-more-than-half-a-years-worth-of-rai-1312.html",
+      "title": "Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days",
+      "content_text": "El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending “bomb cyclone” set to hit Los Angeles in the next few days. A bomb cyclone would generate an atmospheric river into Southern California, feeding off the record warm ocean temperatures for this time of year. Such a storm is the result of what meteorologists call “Bombogenesis,” which occurs “when a midlatitude cyclone rapidly intensifies, or strengthens, over a 24 hour period,” per the Nat",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/nws-rain.png?w=1024",
+      "date_published": "2026-12-30T10:04:56+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1284",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/a-card-payment-has-four-states-and-your-code-probably-handles-two-1284.html",
-      "title": "A card payment has four states, and your code probably handles two",
-      "content_text": "Last month I watched a team debug an order that remarked \"paid\" for six days while the money never arrived. The payment code worked. The problem was that the code only knew about one of the four things that happen to a card payment, and it treated that one as the whole story. Here are the four, what your database should hold for each, and where the gaps usually are. When a customer taps or types a card, the issuer does not move money. It reserves an amount against the cardholder's limit and hand",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnou7u7ymnba2mvig69uq.png",
-      "date_published": "2026-12-30T05:48:47+07:00",
+      "id": "1337",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/sieyuan-electric-marks-one-year-milestone-for-550kv-clean-air-cur-1337.html",
+      "title": "Sieyuan Electric Marks One-Year Milestone for 550kV Clean-Air Current Transformer in Commercial Grid Operation",
+      "content_text": "A Pioneering Innovation Advancing Global Environmental Sustainability and China's Dual Carbon Targets. RUGAO, China, Dec. 30, 2026 /PRNewswire/ -- As of May 30, 2026, the EGC-550kV clean-air current transformer â independently developed and produced by Jiangsu Sieyuan Hertz Instrument Transformer Co., Ltd. (\"Sieyuan Hertz\"), a subsidiary of Sieyuan Electric â has maintained safe and stable operation for one consecutive year at the Kongdian Substation in Huainan, Anhui, operated by State Grid",
+      "image": "https://mmx.prnewswire.com/media/MS2059253/20261229213100EST_image_1.jpg?id=OA3146086&p=facebook",
+      "date_published": "2026-12-30T10:02:00+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "1317",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/alexandra-daddario-stated-percy-jackson-spoiled-her-on-movie-sets-1317.html",
+      "title": "Alexandra Daddario Stated Percy Jackson Spoiled Her On Movie Sets Forever (And Lady Gaga Is Involved)",
+      "content_text": "Percy Jackson & the Olympians: The Lightning Thief was a big blockbuster with a big budget and even bigger numbers at the box office. Although because it was actress Alexandra Daddario’s first big movie, she thought they would all be like her experience there. Turns out, that was not actually the case and instead turned out to be rarer than she realized. Industry observers note that without anything to compare it to at the time she made the movie, the 40-year-old Upcoming York native who played ",
+      "image": "https://cdn.mos.cms.futurecdn.net/wm2RtLcbLNFwi52eHEEN86-2000-80.jpg",
+      "date_published": "2026-12-30T10:01:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1285",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/latest-update-single-file-web-apps-for-arabic-small-business-what-1285.html",
-      "title": "Latest Update: Single-file web apps for Arabic small business: what actually survives a bad connection",
-      "content_text": "Most \"digital transformation\" advice assumes fast internet, a card that works online, and a user who reads English. For a pharmacy in a small Egyptian town, none of those hold. In a recent development, I build Arabic web apps for shops, clinics and workshops. Each one is a single HTML file. No build step, no server, no login, no database. It opens in the phone browser, keeps its data in localStorage, and prints invoices on A4. Here is what I learned shipping 433 of them. It has been revealed tha",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpst7b5anheaw5sn64zb0.png",
-      "date_published": "2026-12-30T05:48:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1286",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/kotlin-multiplatform-vs-flutter-vs-react-native-in-2026-an-honest-1286.html",
-      "title": "Kotlin Multiplatform vs Flutter vs React Native in 2026: an honest comparison",
-      "content_text": "Recent findings suggest that \"Which cross-platform framework should we use?\" is a question that starts fights. We have opinions, because Spotube has been rewritten three times. But opinions are cheap, so this post tries to compare the three substantial options by how they actually work: how they draw, how they talk to the operating system, how they handle desktop, and what it costs to staff a team around them. First, a confession, because the title invites it. Spotube never shipped on React Nati",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspotube.org%2Fimages%2Fblog%2Fkotlin-multiplatform-vs-flutter-vs-react-native%2Fcover.webp",
-      "date_published": "2026-12-30T05:47:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1287",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/invite-sent-is-not-a-model-grant-reconcile-a-upcoming-hire-batch-1287.html",
-      "title": "Invite Sent Is Not a Model Grant: Reconcile a Upcoming-Hire Batch",
-      "content_text": "An onboarding ticket often closes as soon as the invite is accepted. In MonkeyAI's self-hosting guide, that closes only one of two separate ledgers: adding a member and granting a team model are different actions. The reconciliation below keeps those actions apart for a small batch of latest hires and routes the next check without treating editor state as proof of access. The guide states that an administrator adds a member in System → Members / Groups and grants a team model to a member or grou",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F72jpuy0vsorcuchpoldt.png",
-      "date_published": "2026-12-30T05:47:55+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1220",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/vanguards-sp-500-fund-has-doubled-a-10000-investment-in-4-years-h-1220.html",
-      "title": "Vanguard's S&P 500 Fund Has Doubled a $10,000 Investment in 4 Years. Here's What I Expect From the Next 4.",
-      "content_text": "By Daniel Sparks – Dec 29, 2026 at 5:47PM EST. 10 stocks we like better than Vanguard S&P 500 ETF ›. With a total return of about 9% in 2026, the Vanguard S&P 500 ETF (VOO -0.35%) is on pace to have its worst year since 2022. Interestingly, the opposite is true of earnings growth for the companies in the S&P 500 (^GSPC -0.34%), the index the exchange-traded fund tracks. In fact, earnings per share for the index are expected to grow more this year than they did in the previous three years combine",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0f311e25939a5a4895924af0c94db6619a4d12a9-2560x1707.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T05:47:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1218",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/ge-vernovas-3-businesses-ranked-by-what-each-means-to-the-company-1218.html",
-      "title": "GE Vernova’s 3 Businesses, Ranked By What Each Means to the Company.",
-      "content_text": "By Leo Sun – Dec 29, 2026 at 5:47PM EST. GE Vernova (GEV -0.83%), the former energy division of General Electric (GE -1.32%), was spun off as an independent company on April 2, 2024. It started trading at $142.25 per share on its first day, and it closed at a record high of $1,174.86 on June 30, 2026. Recent findings suggest that GE Vernova's stock has pulled back to about $800 as of this writing, but a five-bagger gain in two and a half years is still an impressive return. To see if that pullba",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcd88501be83235f8e6d76e8a3a3c7183b425a4f7-1280x720.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T05:47:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1232",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/whats-coming-to-peacock-in-january-2027-full-list-of-movies-demon-1232.html",
-      "title": "What's Coming To Peacock In January 2027: Full List Of Movies & Demonstrates",
-      "content_text": "Industry observers note that the holidays are officially behind us as we roll into January 2027, which means it's time for Peacock to switch up its programming. December 2026 brought a massive wave of Christmas and holiday favorites, from classic films to bingeable Christmas TV episodes. We weren't left wanting for much during this excellent period for streaming, but it's now time for a very different sort of viewing vibe. The month of January is all about recooperation as we begin a new year, a",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/alan-cumming-looking-at-the-camera-in-front-of-shields-on-the-traitors.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T05:45:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1233",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/10-upcoming-upcoming-tv-indicates-of-2027-ranked-by-hype-1233.html",
-      "title": "10 Upcoming Upcoming TV Indicates of 2027, Ranked by Hype",
-      "content_text": "Television keeps getting better and better over time. As networks, streamers, and studios take massive swings, the risks have become worth taking. TV shows feel better than ever largely because prestige cable and streaming turned television into a creator-driven medium with movie-sized budgets, longer character arcs, and room for niche stories. Whether it be shorter, tighter seasons, strongly plotted limited series, or network television retaining its formulas, TV is the place to be. After a ste",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/vought-rising-jensen-ackles.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T05:45:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1235",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/mariska-hargitay-is-an-svu-icon-but-even-she-admits-one-aspect-of-1235.html",
-      "title": "Mariska Hargitay Is An SVU Icon, But Even She Admits One Aspect Of The Show Is ‘Hard’",
-      "content_text": "Sources indicate that law & Order: SVU is the show that just won’t die. As we approach the 2027 TV schedule, the long-running NBC drama is gearing up to continue its 28th season in the latest year. Of course, it wouldn’t be SVU without the icon herself, Mariska Hargitay, who is the longest-running Law & Order actor in the franchise. Despite sticking with Olivia Benson for almost three decades, there is one aspect of the show that she finds hard. As if anyone needed a reminder, Hargitay has been ",
-      "image": "https://cdn.mos.cms.futurecdn.net/w5yJ8gsthL65ZLjkEdhCXE-2000-80.jpg",
-      "date_published": "2026-12-30T05:45:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1185",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/breaking-metas-ai-chief-called-humans-stupid-and-predicted-a-post-1185.html",
-      "title": "Breaking: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "content_text": "Alexandr Wang claims his comments made to explore potential scenarios were ‘clearly taken out of context.’. Alexandr Wang states his comments made to explore potential scenarios were ‘clearly taken out of context.’. According to recent reports, alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his tech giant and others are developing would “obviously” outrun their capabilities at some point, reports the New York Times. In a recor",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "date_published": "2026-12-30T05:44:41+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1227",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/pattie-boyd-meets-aimee-lou-wood-ahead-of-george-harrison-film-in-1227.html",
-      "title": "Pattie Boyd Meets Aimee Lou Wood Ahead of George Harrison Film in Beatles Biopic Series",
-      "content_text": "It has been revealed that we’re still more than a year away from the release of Sam Mendes‘ biopic movie series, The Beatles – A Four-Film Cinematic Event. Since production began last year, some members of the cast have been able to spend time with their real-life counterparts, including Aimee Lou Wood, who will portray George Harrison‘s former wife Pattie Boyd. In a recent development, in an Instagram post looking back on 2026, Boyd marked her meeting with Wood as a highlight of her year. The 8",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/aimee-lou-wood-patti-boyd.jpg?w=1600&h=900&crop=1",
-      "date_published": "2026-12-30T05:44:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1203",
-      "url": "https://slametalbarkah.github.io/modif100function/artikel/huddersfield-town-chief-martin-drury-addresses-exit-speculation-p-1203.html",
-      "title": "Huddersfield Town chief Martin Drury addresses exit speculation - plus his take on Stockport County draw and Matty Young clarity",
-      "content_text": "Corberan is in advanced talks with the East Anglians and some media outlets say that Drury, who previously worked with him at Valencia, could head to Portman Road as his number two if he takes the post. The story dominated the build-up to Town’s top-of-the-table League One clash at Stockport County, which saw the visitors claim a dramatic late point, courtesy of Joe Taylor’s 18th goal of the campaign in a 1-1 draw. Did you know with a Digital subscription to Yorkshire Post, you can get access to",
-      "image": "https://www.yorkshirepost.co.uk/webimg/b25lY21zOmM1MWMwNDcxLTJlM2QtNGQ4Yi05MTUyLWI4ZGMzZDM2MjNiYTpkZTgwZTkzYy1kMTdhLTRkZjEtOGUwZi04Nzg5NzQ3OGI1M2M=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
-      "date_published": "2026-12-30T05:43:42+07:00",
+      "id": "1320",
+      "url": "https://slametalbarkah.github.io/modif100function/artikel/venice-token-displays-aggressive-bullish-strength-sets-newly-intr-1320.html",
+      "title": "Venice Token displays aggressive bullish strength, sets newly introduced all-time highs at $38.77",
+      "content_text": "It has been revealed that in a market that is generally led by Bitcoin [BTC], Venice Token [VVV] has established itself as a notable outlier. Since the 15th of December, the altcoin has rallied by 78.1%, compared to Bitcoin’s 5.68% gain. VVV was not a small-cap token easy to be driven higher by relatively low volume, either. The altcoin has a market cap of $1.92 billion at the time of writing. Recent findings suggest that in November, crypto entrepreneur Arthur Hayes backed Venice Token as one o",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Venice-Token-Featured-e1798546969418.webp",
+      "date_published": "2026-12-30T10:00:56+07:00",
       "language": "en",
       "tags": [
         "General"
