@@ -5,9 +5,30 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:04:19 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 06:04:19 +0700</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:00:35 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 11:00:35 +0700</pubDate>
     
+            <item>
+                <title>How I Designed AI Firewall: A Layered Defense Against Prompt Injection</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/how-i-designed-ai-firewall-a-layered-defense-against-prompt-injec-1703.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/how-i-designed-ai-firewall-a-layered-defense-against-prompt-injec-1703.html</guid>
+                <pubDate>Thu, 31 Dec 2026 10:52:19 +0700</pubDate>
+                <description>As AI agents become more capable of browsing the web, reading emails, and taking actions on our behalf, they introduce a subtle but dangerous attack surface: prompt injection. When an AI agent reads untrusted web content, hidden instructions embedded inside a webpage, document, o...</description>
+            </item>
+            <item>
+                <title>Tool calling on an OpenAI-compatible API: follow the whole round trip</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/tool-calling-on-an-openai-compatible-api-follow-the-whole-round-t-1707.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/tool-calling-on-an-openai-compatible-api-follow-the-whole-round-t-1707.html</guid>
+                <pubDate>Thu, 31 Dec 2026 10:50:49 +0700</pubDate>
+                <description>It has been revealed that I work on AbliteratedAI, an OpenAI-compatible hosted API for six abliterated open-weight model families, operated by Gold Water Tech LLC. This is an operator-authored client-side primer, not an independent benchmark, a model-quality ranking, or a promise...</description>
+            </item>
+            <item>
+                <title>'This is a call to arms,' claims Game UI Database creator after AI-generated copycat website crops up</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/this-is-a-call-to-arms-claims-game-ui-database-creator-after-ai-g-1691.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/this-is-a-call-to-arms-claims-game-ui-database-creator-after-ai-g-1691.html</guid>
+                <pubDate>Thu, 31 Dec 2026 10:06:04 +0700</pubDate>
+                <description>Edd Coates, creator of Game UI Database 2.0, alleged on social media this week that someone scraped his site for months and vibecoded a ripoff database, even copying the name. It has been revealed that coates said that thousands of screenshots from his catalog of videogame interf...</description>
+            </item>
             <item>
                 <title>Tech Report: Cloud Gaming Explained: Benefits, Requirements and Limitations</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-cloud-gaming-explained-benefits-requirements-and-limi-1629.html</link>
@@ -91,27 +112,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/fbi-investigates-theft-of-googles-gemini-code-financial-times-rep-1396.html</guid>
                 <pubDate>Wed, 30 Dec 2026 20:04:37 +0700</pubDate>
                 <description>The Google G sculpture outside a Google office in Mountain View, California. Recent findings suggest that the FBI is investigating the theft of code from two of Google’s Gemini AI models, the Financial Times reported on Tuesday. Google told the bureau about the break-in and is wo...</description>
-            </item>
-            <item>
-                <title>Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-1381.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-1381.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:04:02 +0700</pubDate>
-                <description>By Matt DiLallo – Dec 30, 2026 at 8:04AM EST. 10 stocks we like better than Taiwan Semiconductor Manufacturing ›. Sources indicate that the artificial intelligence (AI) chip market is becoming increasingly competitive. Nvidia, AMD, and several other technology companies are vying...</description>
-            </item>
-            <item>
-                <title>In 2027, AI Agents Join The Enterprise Workforce</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/in-2027-ai-agents-join-the-enterprise-workforce-1515.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/in-2027-ai-agents-join-the-enterprise-workforce-1515.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Umesh Sachdev is CEO &amp; cofounder of Uniphore, an enterprise AI company with a Data and AI Orchestration Platform built for the enterprise. It has been revealed that in 2026, AI agents began moving beyond individual productivity tools to executing more complex business workflows. ...</description>
-            </item>
-            <item>
-                <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-the-1341.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-the-1341.html</guid>
-                <pubDate>Wed, 30 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Neoclouds looming on the horizon. Neoclouds looming on the horizon. Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. It has been revealed that the industry was built with a great d...</description>
             </item>
 </channel>
 </rss>
