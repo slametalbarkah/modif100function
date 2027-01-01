@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:03:18 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 21:03:18 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:00:34 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 06:00:34 +0700</pubDate>
     
+            <item>
+                <title>Claude Code context window vs usage limit: why 1M runs out</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/claude-code-context-window-vs-usage-limit-why-1m-runs-out-2141.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/claude-code-context-window-vs-usage-limit-why-1m-runs-out-2141.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:52:52 +0700</pubDate>
+                <description>Switching to a 200K or 1M context window in Claude Code feels like getting more room to work. Then your 5-hour block or weekly usage cap stops you mid-refactor before lunch. That happens because the context window and your usage limit are two completely different meters, and a bi...</description>
+            </item>
+            <item>
+                <title>Arcee AI's Neo-Flash and Neo-Lite: More Depth by Reusing Weights</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/arcee-ais-neo-flash-and-neo-lite-more-depth-by-reusing-weights-2149.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/arcee-ais-neo-flash-and-neo-lite-more-depth-by-reusing-weights-2149.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:42:20 +0700</pubDate>
+                <description>In a recent development, arcee AI released Neo-Flash-Base and Neo-Lite-Base on 1 January 2027. Both are available as open weights on Hugging Face. They are mixture-of-experts models: for each token, a small piece of text, the model selects only a few of its smaller networks, call...</description>
+            </item>
+            <item>
+                <title>Anthropic states some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/anthropic-states-some-claude-user-data-was-unintentionally-sent-t-2086.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/anthropic-states-some-claude-user-data-was-unintentionally-sent-t-2086.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
+                <description>The data includes chat titles, page addresses and device locations. Industry observers note that just days after Anthropic removed device fingerprinting code from Claude apps, the company has revealed another privacy concern. In a Claude support article, Anthropic noted it "recen...</description>
+            </item>
+            <item>
+                <title>Latest Update: US startups raised a record $618.5B in 2026, and AI took 80% of it</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/latest-update-us-startups-raised-a-record-6185b-in-2026-and-ai-to-2111.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-us-startups-raised-a-record-6185b-in-2026-and-ai-to-2111.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:29:24 +0700</pubDate>
+                <description>Amazon founder Jeff Bezos at Blue Origin in Cape Canaveral, Florida, in February 2026. US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narrow: fewer venture funds raised...</description>
+            </item>
             <item>
                 <title>Breaking: Claude Code claims "This session belongs to another account": what each option does</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-claude-code-claims-this-session-belongs-to-another-accou-2079.html</link>
@@ -70,41 +98,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/breaking-anthropic-discloses-erroneous-sharing-of-claude-data-wit-1984.html</guid>
                 <pubDate>Fri, 01 Jan 2027 10:13:01 +0700</pubDate>
                 <description>Anthropic has disclosed that it unintentionally sent Claude chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, along with page addresses and, in limited cases, mobile device location. Full conversations were not shared, but titles can ...</description>
-            </item>
-            <item>
-                <title>Why AI crawlers skip your pages: a rendering and robots.txt audit</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/why-ai-crawlers-skip-your-pages-a-rendering-and-robotstxt-audit-1939.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/why-ai-crawlers-skip-your-pages-a-rendering-and-robotstxt-audit-1939.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:43:40 +0700</pubDate>
-                <description>Your page can rank in a normal search result and still be invisible to an AI answer. One common reason is boring and fixable: the crawler never received the useful text. It may have been blocked in robots.txt, hidden behind client-side JavaScript, or buried in markup that is hard...</description>
-            </item>
-            <item>
-                <title>Media Stocks Winners &amp; Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-1889.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-1889.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:34:51 +0700</pubDate>
-                <description>A booming box office made stars of movie theater stocks in 2026 with AMC Entertainment, Cinemark, Marcus and Imax all cracking the top 10 best performers list. Vibrant demand for live events also powered shares of Live Nation and Sphere, especially after the latter announced plan...</description>
-            </item>
-            <item>
-                <title>Your S&amp;P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-1879.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-1879.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:33:01 +0700</pubDate>
-                <description>By Daniel Sparks – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than S&amp;P 500 Index ›. From the close of its first day of trading on Nov. 19 through Tuesday's close, shares of artificial intelligence company Anthropic (ANT -5.65%) soared about 55%. The S&amp;P 500 (^GSPC -0.90...</description>
-            </item>
-            <item>
-                <title>Tech Report: Broadcom Inc. (AVGO) Stock: $15.7B Oracle AI Chip Loan Raises Credit Risks</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/tech-report-broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-rais-1948.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/tech-report-broadcom-inc-avgo-stock-157b-oracle-ai-chip-loan-rais-1948.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:25:28 +0700</pubDate>
-                <description>Sources indicate that broadcom Inc. (AVGO) faces rising credit risk after reportedly agreeing to provide Oracle with $15.7 billion in chip financing. The arrangement supports custom chip sales to Oracle for OpenAI’s computing operations. Broadcom shares fell 1.74% to $386.85 befo...</description>
-            </item>
-            <item>
-                <title>Industry News: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/industry-news-stock-market-today-dec-31-nvidia-ends-2026-down-ami-1881.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/industry-news-stock-market-today-dec-31-nvidia-ends-2026-down-ami-1881.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:19:21 +0700</pubDate>
-                <description>By Robert Izquierdo – Dec 31, 2026 at 5:19PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. It has been revealed that nvidia (NVDA -1.33%), an AI accelerators, graphics chips, and data-center networking hardware provider, closed at $134.85, down 1.33%. Thursday trading reflected pressu...</description>
             </item>
 </channel>
 </rss>

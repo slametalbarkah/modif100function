@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language</title>
+    <meta name="description" content="Building a native JIT compiler feels thrilling right up until the moment a program prints 17 instead of 42 with zero crashes, zero warnings, and zero clues">
+    <meta name="keywords" content="keeping, reference, oracle, right, next, nevaarize">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language">
+    <meta property="og:description" content="Building a native JIT compiler feels thrilling right up until the moment a program prints 17 instead of 42 with zero crashes, zero warnings, and zero clues">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T05:59:02+07:00">
+    <meta name="pubdate" content="2027-01-02T05:49:05+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png"], "datePublished": "2027-01-02T05:49:05+07:00", "dateModified": "2027-01-02T05:59:02+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language", "item": "https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming L?", "acceptedAnswer": {"@type": "Answer", "text": "Building a native JIT compiler feels thrilling right up until the moment a program prints 17 instead of 42 with zero crashes, zero warnings, and zero clues about which instruction went sideways."}}, {"@type": "Question", "name": "What are the key details about Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming L?", "acceptedAnswer": {"@type": "Answer", "text": "Unlike a segfault, a quiet miscompile does not leave a clean core dump pointing to the exact bad line."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language", "url": "https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T05:49:05+07:00">
+    <meta property="article:modified_time" content="2027-01-02T05:59:02+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="5 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language">
+    <meta name="twitter:description" content="Building a native JIT compiler feels thrilling right up until the moment a program prints 17 instead of 42 with zero crashes, zero warnings, and zero clues">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="keeping, reference, oracle, right, next, nevaarize">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Keeping an AST Reference Oracle Right Next to the JIT in Nev</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T05:49:05+07:00">02 Jan 2027, 05:49 (11 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 5 min read (1053 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language%20https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language&url=https://slametalbarkah.github.io/modif100function/artikel/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Building a native JIT compiler feels thrilling right up until the moment a program prints 17 instead of 42 with zero crashes, zero warnings, and zero clues about which instruction went sideways.</li><li style='margin-bottom:6px;'>Unlike a segfault, a quiet miscompile does not leave a clean core dump pointing to the exact bad line.</li><li style='margin-bottom:6px;'>A single flipped comparison condition, a forgotten sign extension, or a wrong stack slot offset can corrupt a result silently and sit hidden for weeks.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-2145" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-2145" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-2145" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2145">Building a native JIT compiler feels thrilling right up until the moment a program prints 17 instead of 42 with zero crashes, zero warnings, and zero clues about which instruction went sideways.</p>
+<p>Unlike a segfault, a quiet miscompile does not leave a clean core dump pointing to the exact bad line.</p>
+<p>A single flipped comparison condition, a forgotten sign extension, or a wrong stack slot offset can corrupt a result silently and sit hidden for weeks.</p>
+<p>In Nevaarize, the single smartest defensive choice in the entire repository was keeping a plain C++ tree-walking evaluator right beside the x86-64 JIT compiler.</p>
+<p>Both execute the exact same flattened AST.</p>
+<p>The idea behind a reference oracle is beautifully simple.</p>
+<p>Whenever you ask what a .nva program should produce, you do not have to guess or maintain a separate hand-written expected output for every tiny expression.</p>
+<p>You run the exact same AST through the simple, boring, easy-to-read C++ evaluator via --eval-oracle.</p>
+<p>Then you run it through the unoptimized JIT via --jit-no-opt.</p>
+<p>Then you run it through the optimized JIT with --verify-jit.</p>
+<p>If all three print identical output and exit with identical status codes, your optimization passes and native machine-code lowering preserved the language's semantics.</p>
+<p>If even one line disagrees, you have an instant, reproducible minimal bug right in front of you.</p>
+<p>Sources indicate that this is not just nice theory. Differential verification caught real subtle bugs across Nevaarize's own commit history.</p>
+<p>In commit 0c316ff, lexicographical string ordering inside the native JIT disagreed with evaluator semantics until jit_string_cmp aligned both paths with a 20-case parity test.</p>
+<p>In commit 4c51a13, JIT::isStaticInt collapsed LITERAL_BOOL into an integer tag inside compiled code while the evaluator kept the real BOOL tag intact.</p>
+<p>In commit 019bb9a, duplicate string unescaping inside print and write twisted literal backslashes in raw strings during the final G018 verification loop.</p>
+<p>In commit 01270a9, unwrapping temporary *Struct cells exposed a subtle use-after-free lifetime ordering matter inside the evaluator itself.</p>
+<p>Having multiple execution modes cross-checking one another turns silent drift into immediate loud failures.</p>
+<p>A reference oracle loses its superpower the moment you start cramming clever optimizations into it.</p>
+<p>Recent findings suggest that the C++ evaluator inside Nevaarize stays deliberately straightforward. It walks the AST, evaluates sub-expressions directly, honors exact type tags, checks bounds loudly, and avoids tricky register juggling.</p>
+<p>Readability matters far more than raw speed inside --eval-oracle because its job is telling the truth about language semantics when native codegen gets ambitious.</p>
+<p>Whenever a language bug appears, I read the evaluator first to confirm the intended rule, then compare it directly against the JIT and True AOT lowering paths.</p>
+<p>Jumping straight from --eval-oracle to fully optimized JIT still leaves one question open when a test fails.</p>
+<p>Did the bug happen in basic x86-64 lowering, or did an optimization pass rewrite something incorrectly?</p>
+<p>Having --jit-no-opt sitting right between the two splits the search space cleanly in half.</p>
+<p>If --eval-oracle matches --jit-no-opt and differs from optimized JIT, you look straight at the optimizer.</p>
+<p>If --eval-oracle differs from --jit-no-opt, you look straight at the baseline codegen emitter.</p>
+<p id="sec-mid-2145">That simple three-step bisection saves hours of staring at raw hex dumps.</p>
+<p>Once goal G011 added freestanding ELF64 compilation through nevaarize build, the exact same differential mindset extended naturally to True AOT.</p>
+<p>Every major goal from G011 through G018 verified parity not only between evaluator and JIT, but also against freshly compiled standalone executables.</p>
+<p>By v0.11.0, the True AOT parity suite reached 62 out of 62 passing parity checks alongside 120 verified pointer examples tested across all three engines.</p>
+<p>Once a bug is caught by the oracle, the real payoff comes from locking it down permanently so future refactors can never reintroduce it.</p>
+<p>Commit 9740ce3 expanded the adversarial bug catalog with historical compiler, JIT, parser, and Csmith-style edge cases.</p>
+<p>Commit af6744f added 60 non-redundant tests covering lexer corner cases, IEEE-754 loop semantics, and stdlib security boundaries.</p>
+<p>Each regression test is tiny, fast, and deterministic, turning yesterday's weird bug into tomorrow's automatic safety net.</p>
+<p>You do not have to hack on C++ compiler internals to appreciate --eval-oracle.</p>
+<p>If you write a tricky .nva script involving nested closures, raw pointers, or heavy numeric loops and something feels slightly unexpected, running --eval-oracle right beside normal execution immediately tells you whether the issue sits in your script logic or in a compiler edge case.</p>
+<p>If both modes print the exact same result, you know to inspect your own logic.</p>
+<p>If they ever disagree, you just discovered a real engine bug worth filing with a minimal reproducible snippet.</p>
+<p>Notice there is zero mock theater inside this testing workflow.</p>
+<p>No fake stubs pretending codegen worked, no tautological assertions checking constants against themselves.</p>
+<p>Real .nva programs execute through real interpreters, real emitted Linux x86-64 machine instructions, and real freestanding ELF64 executables, and every single byte of stdout has to match exactly.</p>
+<p>On Linux x86-64, run all three modes straight from your terminal.</p>
+<p>On macOS, Windows, or ARM, run the exact same commands inside Docker using docker compose run --rm -v "$(pwd):/work:ro" nevaarize.</p>
+<p>Browse the evaluator, JIT, and adversarial test suites at github.com/gtkrshnaaa/nevaarize.</p>
+<p>Complete testing documentation and flag references live at nevaarize.com.</p>
+<p>Speed optimizations are exciting to build, yet you only get to stay bold with optimizations when you trust your safety net completely.</p>
+<p>Keeping a plain, slow, honest oracle right beside a fast native JIT costs very little code and buys enormous calm on every single commit you push.</p>
+<p>If you ever start writing your own language or bytecode-free compiler, build the boring evaluator first and keep it running right beside your fastest backend forever.</p>
+<p>Whenever --eval-oracle and the JIT disagree on a small snippet, shrink it down to the fewest lines that still reproduce the mismatch, note nevaarize --version, and save both outputs.</p>
+<p>That tiny five-line repro makes root-cause diagnosis ten times faster and helps turn every weird corner case into a permanent regression gate for the next release.</p>
+<p>Writing hundreds of expected-output files by hand works fine for small textbooks, yet every upcoming language tweak multiplies maintenance overhead.</p>
+<p>When your oracle executes the exact same flattened AST inside the same repository, adding a newly introduced test script automatically checks baseline behavior, unoptimized JIT lowering, and optimized native codegen together in one run.</p>
+<p id="sec-end-2145">That keeps confidence high even as the language keeps evolving quickly across releases.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-designing-a-flattened-index-based-ast-for-nevaarize-2144.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Designing a Flattened Index-Based AST for Nevaarize Programming Language in C++26</a></li><li><a href="breaking-why-nevaarize-programming-language-skips-bytecode-and-em-2147.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Why Nevaarize Programming Language Skips Bytecode and Emits x86-64 Directly</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/gtkrshnaaa/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaarize-programming-language-c6h" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2027-01-02T05:49:05+07:00">02 Jan 2027, 05:49 (11 mins ago)</time>. <a href="https://dev.to/gtkrshnaaa/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaarize-programming-language-c6h" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-designing-a-flattened-index-based-ast-for-nevaarize-2144.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2144. Latest Update: Designing a Flattened Index-Based AST fo</a></div>
+        <div><a href="babcock-wilcoxs-backlog-soars-571-to-25b-2103.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2103. Babcock &amp; Wilcox&#x27;s Backlog Soars 571% to $2.5B &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-designing-a-flattened-index-based-ast-for-nevaarize-2144.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2144. Latest Update: Designing a Flattened Index-Based AST for Nevaarize Programming Language in C++26
+        </a>
+        
+        <a href="latest-update-monotonic-clocks-iso-8601-timestamps-and-math-helpe-2148.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2148. Latest Update: Monotonic Clocks, ISO-8601 Timestamps, and Math Helpers in Nevaarize Programming Language
+        </a>
+        
+        <a href="breaking-why-nevaarize-programming-language-skips-bytecode-and-em-2147.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2147. Breaking: Why Nevaarize Programming Language Skips Bytecode and Emits x86-64 Directly
+        </a>
+        
+        <a href="industry-news-warren-buffett-said-you-should-be-ready-for-the-sto-2106.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2106. Industry News: Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Indicates He Was Right.
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="how-much-did-investors-really-make-from-cba-shares-in-2026-2151.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2151. How much did investors really make from CBA shares in 2026?</a></li><li style="margin-bottom:5px;"><a href="running-alibabas-skycua-27b-live-on-a100-80gb-576-ms-fast-clicks--2140.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2140. Running Alibaba&#x27;s SkyCUA-27B Live on A100-80GB: 576 ms Fast Clicks, 59.4 GB VRAM, and a Windows Bridge</a></li><li style="margin-bottom:5px;"><a href="claude-code-context-window-vs-usage-limit-why-1m-runs-out-2141.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2141. Claude Code context window vs usage limit: why 1M runs out</a></li><li style="margin-bottom:5px;"><a href="i-stopped-filling-expense-forms-and-started-talking-to-my-ledger-2142.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2142. I stopped filling expense forms and started talking to my ledger</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-use-mcp-with-wextl-setup-examples-and-when-to--2143.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2143. Tech Report: How to Use MCP with WEXTL: Setup, Examples and When to Use the Visual Builder</a></li><li style="margin-bottom:5px;"><a href="breaking-jealous-of-what-friends-spend-their-debt-doesnt-show-and-2135.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2135. Breaking: Jealous of What Friends Spend? Their Debt Doesn’t Show, and Neither Do Your Savings</a></li><li style="margin-bottom:5px;"><a href="former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-off-2101.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2101. Former Atlanta Falcons&#x27; first-round pick DE James Pearce Jr. is officially a free agent</a></li><li style="margin-bottom:5px;"><a href="industry-news-3-best-movies-on-prime-video-to-watch-this-weekend--2112.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2112. Industry News: 3 Best Movies on Prime Video To Watch This Weekend (Jan 2-3)</a></li><li style="margin-bottom:5px;"><a href="latest-update-designing-a-flattened-index-based-ast-for-nevaarize-2144.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2144. Latest Update: Designing a Flattened Index-Based AST for Nevaarize Programming Language in C++26</a></li><li style="margin-bottom:5px;"><a href="keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaariz-2145.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2145. Keeping an AST Reference Oracle Right Next to the JIT in Nevaarize Programming Language</a></li><li style="margin-bottom:5px;"><a href="babcock-wilcoxs-backlog-soars-571-to-25b-2103.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2103. Babcock &amp; Wilcox&#x27;s Backlog Soars 571% to $2.5B</a></li><li style="margin-bottom:5px;"><a href="kristaps-porzingis-notes-it-sucks-to-hear-warriors-gm-say-he-left-2102.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2102. Kristaps Porzingis notes &#x27;it sucks&#x27; to hear Warriors GM say he left them &#x27;high and dry&#x27; amid health concerns</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
