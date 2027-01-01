@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athena &quot;Query Exhausted Resources at This Scale Factor&quot;: Why It Happens and How to Fix It</title>
+    <meta name="description" content="You run a query on Amazon Athena, it works for a while, and then:. In a recent development, no line number, no table name, no hint about what to change. Th">
+    <meta name="keywords" content="athena, query, exhausted, resources, scale, factor">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Athena &quot;Query Exhausted Resources at This Scale Factor&quot;: Why It Happens and How to Fix It">
+    <meta property="og:description" content="You run a query on Amazon Athena, it works for a while, and then:. In a recent development, no line number, no table name, no hint about what to change. Th">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyyj1jg1f123rrycg99e.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T21:01:52+07:00">
+    <meta name="pubdate" content="2027-01-01T21:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Athena \"Query Exhausted Resources at This Scale Factor\": Why It Happens and How to Fix It", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyyj1jg1f123rrycg99e.png"], "datePublished": "2027-01-01T21:00:00+07:00", "dateModified": "2027-01-01T21:01:52+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Athena \"Query Exhausted Resources at This Scale Factor\": Why It Happens and How to Fix It", "item": "https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Athena \"Query Exhausted Resources at This Scale Factor\": Why It Happens and How ?", "acceptedAnswer": {"@type": "Answer", "text": "You run a query on Amazon Athena, it works for a while, and then:."}}, {"@type": "Question", "name": "What are the key details about Athena \"Query Exhausted Resources at This Scale Factor\": Why It Happens and How ?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, no line number, no table name, no hint about what to change. The same query may have worked yesterday, and it may work again if you press Run."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Athena \"Query Exhausted Resources at This Scale Factor\": Why It Happens and How to Fix It", "url": "https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T21:00:00+07:00">
+    <meta property="article:modified_time" content="2027-01-01T21:01:52+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="8 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Athena &quot;Query Exhausted Resources at This Scale Factor&quot;: Why It Happens and How to Fix It">
+    <meta name="twitter:description" content="You run a query on Amazon Athena, it works for a while, and then:. In a recent development, no line number, no table name, no hint about what to change. Th">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyyj1jg1f123rrycg99e.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyyj1jg1f123rrycg99e.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Athena &amp;quot;Query Exhausted Resources at This Scale Factor&amp;quot;: Why It Happens and How to Fix It">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="athena, query, exhausted, resources, scale, factor">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Athena "Query Exhausted Resources at This Scale Factor": Why It Happens and How to Fix It</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Athena &quot;Query Exhausted Resources at This Scale Factor&quot;: Why</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-01T21:00:00+07:00">01 Jan 2027, 21:00 (3 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 8 min read (1523 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Athena &quot;Query Exhausted Resources at This Scale Factor&quot;: Why It Happens and How to Fix It%20https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Athena &quot;Query Exhausted Resources at This Scale Factor&quot;: Why It Happens and How to Fix It&url=https://slametalbarkah.github.io/modif100function/artikel/athena-query-exhausted-resources-at-this-scale-factor-why-it-happ-2070.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>You run a query on Amazon Athena, it works for a while, and then:.</li><li style='margin-bottom:6px;'>In a recent development, no line number, no table name, no hint about what to change.</li><li style='margin-bottom:6px;'>In a recent development, the AWS docs explain what it is: the query needed more than the cluster running it had, and "the resource most commonly exhausted is memory".</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-2070" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-2070" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-2070" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt='Athena "Query Exhausted Resources at This Scale Factor": Why It Happens and How to Fix It' loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyyj1jg1f123rrycg99e.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2070">You run a query on Amazon Athena, it works for a while, and then:.</p>
+<p>In a recent development, no line number, no table name, no hint about what to change. The same query may have worked yesterday, and it may work again if you press Run.</p>
+<p>In a recent development, the AWS docs explain what it is: the query needed more than the cluster running it had, and "the resource most commonly exhausted is memory". They also say the part that matters for fixing it: Athena's nodes all have the same size, and it "scales out, not up".</p>
+<p>So the question is not "how massive is my table?" but "which step of my query has to hold too many rows on one node?" In practice that's one of a few query shapes, and each has a known fix.</p>
+<p>I wanted to know which fixes really work, so I reproduced the failures on a small cluster running Trino, the open source engine that Athena engine version 3 builds on, and measured the memory before and after.</p>
+<p>Two checks that cost nothing help you narrow it down:.</p>
+<p>Recent findings suggest that three workers, with each query limited to 512 MB of memory per node. The data is 10 million events (8 columns, 1% duplicated event_id, 30% of rows from logged-out visitors stored as user_id = 0) and 1 million owners, in Parquet.</p>
+<p>The limit is tiny on purpose. The absolute numbers mean nothing for your workload: Athena's nodes are bigger, and so is your data. What carries over is the ratio between two versions of the same query, and which step holds the memory.</p>
+<p>Every "before" failed all three runs at the 512 MB limit, and every "after" passed all three.</p>
+<p>This one is easy to misread. The first query needed less memory in total (542 MB against 896), but 535 of those 542 MB sat on one node, because without PARTITION BY there's no way to split the work. Adding nodes doesn't help at all.</p>
+<p>The two queries answer different questions, so check which one you meant. Often the partition was simply forgotten. If you really need a global order, partition by day and handle the edges between days separately.</p>
+<p>According to recent reports, for a join on equality, Athena builds a lookup table in memory from the right-hand table and streams the left-hand one past it. The docs say to put the larger table on the left.</p>
+<p>Same rows out, 744 MB on the busiest node against 196.</p>
+<p>Trino and Athena can choose the order themselves, but only if they know how big the tables are. In my test I left the "wrong" query untouched and ran ANALYZE on both tables. Total memory dropped from about 1,450 MB to 534, and it passed.</p>
+<p>In a recent development, in Athena the equivalent is to generate statistics from the table's menu in the query editor, or from AWS Glue. All the tables in the query need them, and collecting them is billed by Glue. If people write joins against the same few tables all day, this is the fix that scales, because nobody has to remember the rule.</p>
+<p>It has been revealed that rows are sent to nodes by join key, so all the rows with the same key end up on the same node. Real tables often have one value that dominates: 0, an empty string, 'unknown', an internal test account.</p>
+<p>The filter goes in the ON clause because the query has to keep every user. In a WHERE, it would also drop the consumers without events.</p>
+<p>Industry observers note that in the first query one node held 557 MB and the other two 266 each. In the second, all three held 266.</p>
+<p>You may have noticed that the significant table is back on the right. That's how people usually write this query: a LEFT JOIN keeps every row of the table on its left, and here that's users. The rule from section 2 still applies, though. Written as FROM events e RIGHT JOIN users u, the query returns the same rows with only users in memory, and the busiest node held 121 MB even with user 0 included. If you can flip the join, do that first. The filter is for when both sides are big.</p>
+<p>To check your own data, count rows per key on the right-hand table:.</p>
+<p id="sec-mid-2070">If the dominant value is a real one that you need, run it as its own query and put the two results together with UNION ALL.</p>
+<p>Skew is also a likely reason for a query that fails only sometimes. It's the example the AWS docs use for that.</p>
+<p>This is the classic: keep the latest version of each row.</p>
+<p>The usual advice, also in the AWS docs, is to replace row_number() with max_by() and a GROUP BY. I measured both, plus three alternatives:.</p>
+<p>max_by was the worst of the five, for two reasons:.</p>
+<p>It has been revealed that to be fair to the docs, their example is a different case: a few sensors with many readings each. Here event_id is almost unique, and that's the real problem. Whatever function you use, the engine has to keep nearly every row until it has seen them all. When there are few keys the choice barely matters: for the latest event of each of 1 million owners, row_number() took 915 MB and max_by 1,073.</p>
+<p>Recent findings suggest that if you do use max_by on several columns, the single ROW is also the safer version. When two rows tie on ingested_at, the docs don't promise that six separate calls pick the same row. One call on a ROW can't mix them.</p>
+<p>max_by does have one advantage. With spill to disk turned on, the max_by versions got through the 512 MB limit and row_number() still didn't. Athena can spill too, but the docs warn that it's slow and not always enough.</p>
+<p>What does work, in the order I'd try it:.</p>
+<p>According to recent reports, all copies of an event_id fall in the same slice, so the result is the same as the single query. There are two catches. If event_id can be NULL, those rows match none of the eight slices and silently disappear, so handle them separately. And there's the bill: each slice scans all the selected columns of the table again, so eight slices cost eight scans. That's why partitions come first.</p>
+<p>An exact distinct count has to remember every value it has seen. With three of them, grouped by event type, one node held 521 MB.</p>
+<p>According to recent reports, total memory went from 1,597 MB to 62, about 26x less. The price is accuracy: the standard error is 2.3%, and the worst of my 15 counts was off by 3.3%. That's fine for a dashboard and not for an invoice. You can ask for a smaller error with a second argument, like approx_distinct(user_id, 0.01), which uses more memory.</p>
+<p>It has been revealed that sometimes the SQL comes from a BI tool. Two options are left.</p>
+<p>Buy a bigger cluster for that query. With Capacity Reservations you can set a minimum number of DPUs per query, from 4 to 124. Since February 2026 you can hold a reservation for as little as one minute. At the $0.30 per DPU-hour in AWS's pricing example, 32 DPUs for 10 minutes cost $1.60. More nodes should help when the memory is spread evenly, as in a dedup or a distinct count. They won't fix a window with no partition or a single hot key, because that work stays on one node.</p>
+<p>According to recent reports, compute the heavy part once. Put the join or the dedup in a table with a scheduled CTAS, and point the BI tool at that.</p>
+<p>What doesn't help is the workgroup's data scan limit. It cancels queries that read too much, and has nothing to do with memory. Changing file format doesn't fix it either, if the same rows and columns still reach the step that fails. Better partitions and file layout cut the bill, and they help here only when they let the query read fewer rows.</p>
+<p>Since December 1, Athena also has an engine powered by DuckDB, in preview. It can run out of memory too, and AWS lists nearly the same shapes: large sorts, GROUP BY with very many groups, several COUNT(DISTINCT ...), windows over all rows, large self-joins. The message will look different, so in code check ErrorType instead of the text: type 1 is out of memory.</p>
+<p>AWS recommends keeping production on engine version 3 until general availability. Check what your workgroup runs before you debug: the FAQ says newly introduced workgroups get DuckDB by default during the preview, while the user guide says that a workgroup created without an engine version runs on version 3.</p>
+<p>It has been revealed that the generator, queries, cluster config and results are in this Gist. For each fix that should return the same rows, I checked that it does.</p>
+<p id="sec-end-2070">Sources indicate that which query shape gave you this error, and what fixed it? Tell me in the comments.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="fix-excel-e11e12-barcodes-before-a-shopify-or-woocommerce-csv-imp-1934.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Fix Excel E+11/E+12 Barcodes Before a Shopify or WooCommerce CSV Import (Including ISBN-13 978 Prefixes)</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/aws-builders/athena-query-exhausted-resources-at-this-scale-factor-why-it-happens-and-how-to-fix-it-52b0" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2027-01-01T21:00:00+07:00">01 Jan 2027, 21:00 (3 mins ago)</time>. <a href="https://dev.to/aws-builders/athena-query-exhausted-resources-at-this-scale-factor-why-it-happens-and-how-to-fix-it-52b0" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="how-to-verify-a-checksum-sha-256-or-md5-for-a-download-2071.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2071. How to verify a checksum (SHA-256 or MD5) for a downloa</a></div>
+        <div><a href="how-to-run-qwen-locally-on-a-windows-pc-sizes-and-steps-2069.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2069. How to run Qwen locally on a Windows PC: sizes and step &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="fix-excel-e11e12-barcodes-before-a-shopify-or-woocommerce-csv-imp-1934.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1934. Fix Excel E+11/E+12 Barcodes Before a Shopify or WooCommerce CSV Import (Including ISBN-13 978 Prefixes)
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="16-newly-introduced-years-resolutions-every-skier-should-make-2058.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2058. 16 Newly introduced Year’s Resolutions Every Skier Should Make</a></li><li style="margin-bottom:5px;"><a href="sephora-just-unveiled-its-2027-free-birthday-gifts-heres-the-full-2055.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2055. Sephora just unveiled its 2027 free birthday gifts — here&#x27;s the full list</a></li><li style="margin-bottom:5px;"><a href="after-kpop-demon-hunters-2-these-6-netflix-animated-movies-all-de-2034.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2034. After KPop Demon Hunters 2, These 6 Netflix Animated Movies All Deserve Sequels</a></li><li style="margin-bottom:5px;"><a href="latest-update-bg3s-romances-finally-get-a-fan-demanded-enhancemen-2033.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2033. Latest Update: BG3&#x27;s Romances Finally Get a Fan-Demanded Enhancement After 3 Years</a></li><li style="margin-bottom:5px;"><a href="tech-report-silent-hill-meets-the-legend-of-zelda-in-fresh-open-w-2029.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2029. Tech Report: Silent Hill Meets The Legend Of Zelda In Fresh Open-World Horror You Can Try Free Now</a></li><li style="margin-bottom:5px;"><a href="the-mcus-first-and-only-r-rated-movie-is-a-streaming-hit-as-aveng-2032.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2032. The MCU’s First and Only R-Rated Movie Is a Streaming Hit as ‘Avengers: Doomsday’ Dominates Theaters</a></li><li style="margin-bottom:5px;"><a href="want-to-run-more-in-2027-this-simple-schedule-change-adds-miles-w-2064.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2064. Want to Run More in 2027? This Simple Schedule Change Adds Miles Without Overloading Your Week</a></li><li style="margin-bottom:5px;"><a href="live-server-had-a-critical-vulnerability-check-your-version-and-w-2066.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2066. Live Server had a critical vulnerability. Check your version, and what a safe dev server should do</a></li><li style="margin-bottom:5px;"><a href="61-vehicles-that-earned-iihs-top-safety-pick-ratings-for-2026-2045.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2045. 61 Vehicles That Earned IIHS Top Safety Pick+ Ratings for 2026</a></li><li style="margin-bottom:5px;"><a href="how-a-ghost-theme-turns-an-html-card-table-into-a-scroll-bar-2067.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2067. How a Ghost Theme Turns an HTML Card Table Into a Scroll Bar</a></li><li style="margin-bottom:5px;"><a href="one-dash-and-it-is-yesterday-how-javascript-reads-dates-2080.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2080. One dash and it is yesterday: how JavaScript reads dates</a></li><li style="margin-bottom:5px;"><a href="breaking-claude-code-claims-this-session-belongs-to-another-accou-2079.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2079. Breaking: Claude Code claims &quot;This session belongs to another account&quot;: what each option does</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
