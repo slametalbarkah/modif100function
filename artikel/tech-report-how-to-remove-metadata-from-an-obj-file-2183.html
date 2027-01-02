@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: How to Remove Metadata From an OBJ File</title>
+    <meta name="description" content="Recent findings suggest that an OBJ file looks like nothing but numbers, so it is easy to assume there is nothing personal inside it. In practice the text ">
+    <meta name="keywords" content="tech, remove, metadata, file">
+<meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: How to Remove Metadata From an OBJ File">
+    <meta property="og:description" content="Recent findings suggest that an OBJ file looks like nothing but numbers, so it is easy to assume there is nothing personal inside it. In practice the text ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fge4mt1oipa3ao7b7gcp5.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T10:47:40+07:00">
+    <meta name="pubdate" content="2027-01-02T10:34:26+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: How to Remove Metadata From an OBJ File", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fge4mt1oipa3ao7b7gcp5.png"], "datePublished": "2027-01-02T10:34:26+07:00", "dateModified": "2027-01-02T10:47:40+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/modif100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/modif100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/modif100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: How to Remove Metadata From an OBJ File", "item": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: How to Remove Metadata From an OBJ File?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that an OBJ file looks like nothing but numbers, so it is easy to assume there is nothing personal inside it. In practice the text at the top and between the geometry can name the program that made it, the person who exported it, and the folder it came from. Before you upload"}}, {"@type": "Question", "name": "What are the key details about Tech Report: How to Remove Metadata From an OBJ File?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, comment lines. Almost every exporter writes lines starting with # at the very top. Blender writes its version number, other tools write the file name, the export date, and sometimes the full path from the author's computer, such as C:\\Users\\YourName\\Documents\\Models\\part.obj"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Tech Report: How to Remove Metadata From an OBJ File", "url": "https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html", "inLanguage": "en", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".tldr-box", ".article-body p:first-of-type"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Global News Desk Editor", "url": "https://slametalbarkah.github.io/modif100function/about.html", "worksFor": {"@type": "NewsMediaOrganization", "name": "Global News Desk"}}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T10:34:26+07:00">
+    <meta property="article:modified_time" content="2027-01-02T10:47:40+07:00">
+    <meta name="author" content="Global News Desk Editor">
+    <meta name="twitter:label1" content="Reading time">
+    <meta name="twitter:data1" content="3 mins read">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: How to Remove Metadata From an OBJ File">
+    <meta name="twitter:description" content="Recent findings suggest that an OBJ file looks like nothing but numbers, so it is easy to assume there is nothing personal inside it. In practice the text ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fge4mt1oipa3ao7b7gcp5.png">
+    <link rel="alternate" hreflang="en" href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html">
+    <link rel="alternate" hreflang="x-default" href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="../atom.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON Feed" href="../feed.json">
+    <meta property="og:site_name" content="Global News Desk">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fge4mt1oipa3ao7b7gcp5.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Tech Report: How to Remove Metadata From an OBJ File">
+    <link rel="canonical" href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="news_keywords" content="tech, remove, metadata, file">
+    <meta name="googlebot-news" content="index, follow">
+</head>
+<body>
+    <a href="#mainContent" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: How to Remove Metadata From an OBJ File</h1>
+        <nav aria-label="Breadcrumb" style="font-size:12px;color:var(--text-muted,#64748b);margin-bottom:10px;"><a href="../index.html" style="color:var(--primary,#2563eb);text-decoration:none;">Home</a> &rsaquo; <a href="../category-general.html" style="color:var(--primary,#2563eb);text-decoration:none;">General</a> &rsaquo; <span>Tech Report: How to Remove Metadata From an OBJ File</span></nav>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T10:34:26+07:00">02 Jan 2027, 10:34 (14 mins ago)</time> <span style="background:#dcfce7;color:#166534;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:800;margin-left:6px;">⚡ NEW &lt;1H</span> &bull; ⏱️ 3 min read (677 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: How to Remove Metadata From an OBJ File%20https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: How to Remove Metadata From an OBJ File&url=https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that an OBJ file looks like nothing but numbers, so it is easy to assume there is nothing personal inside it.</li><li style='margin-bottom:6px;'>In a recent development, comment lines.</li><li style='margin-bottom:6px;'>Sources indicate that object and group names.</li></ul>
+        </div>
+        
+        
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+<strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+<a href="#sec-start-2183" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-mid-2183" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+<span style="color:var(--text-muted, #64748b);">•</span>
+<a href="#sec-end-2183" style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+</div>
+<div style="text-align:center; margin-bottom:20px;"><img fetchpriority="high" decoding="async" alt="Tech Report: How to Remove Metadata From an OBJ File" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fge4mt1oipa3ao7b7gcp5.png" style="max-width:100%; height:auto; border-radius:8px;; aspect-ratio:16/9; object-fit:cover;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2183">Recent findings suggest that an OBJ file looks like nothing but numbers, so it is easy to assume there is nothing personal inside it. In practice the text at the top and between the geometry can name the program that made it, the person who exported it, and the folder it came from. Before you upload a model to a marketplace, a print service, or a public repository, it is worth knowing exactly what is in there and how to strip it out yourself.</p>
+<p>In a recent development, comment lines. Almost every exporter writes lines starting with # at the very top. Blender writes its version number, other tools write the file name, the export date, and sometimes the full path from the author's computer, such as C:\Users\YourName\Documents\Models\part.obj. That path alone reveals your Windows or macOS username.</p>
+<p>Sources indicate that object and group names. The o and g lines carry whatever the objects were called in the scene. If a mesh was named after a client, a project code name, or your own name, that name travels with the file.</p>
+<p>Industry observers note that material references. The mtllib line names the companion .mtl file, and usemtl lines name materials. Paths to texture images inside the .mtl file can reveal folder structures and naming habits.</p>
+<p>It has been revealed that no timestamps inside the file. Unlike a photo, an OBJ has no standard field for creation date, GPS, or camera data. The file system timestamps on your copy are separate and are usually reset when the file is uploaded or zipped.</p>
+<p>Because OBJ is plain text, this is the most reliable method and it needs no special software.</p>
+<p id="sec-mid-2183">Recent findings suggest that one caution: do not touch lines starting with v, vn, vt, or f. Those are the vertices, normals, texture coordinates, and faces, and editing them changes the model itself.</p>
+<p>If you still have the original scene, re-exporting is cleaner than hand-editing. In Blender, use File, then Export, then Wavefront (.obj), and turn off any option that writes comments or material paths you do not need. Before exporting, rename objects and materials in the outliner to generic names, because the exporter copies them into the file. The same applies in other tools: the names in your scene become the names in the file, so a tidy scene produces a tidy export.</p>
+<p>If you would rather not open the file at all, No AI Tag removes metadata from files in the browser. You drop the file in, it strips the identifying information, and you download the cleaned copy. The free initiative covers 10 image and 2 video cleanups a day, and paid plans start at $1.99 a month if you clean files regularly. This route suits people who share models often and do not want to inspect every export by hand.</p>
+<p>Situation | Best method
+One file, quick check | Text editor
+You still have the scene | Re-export with neutral names
+Many files, or no time | Online cleaner
+Sharing with a client | Text editor, then verify.</p>
+<p>According to recent reports, whichever method you choose, open the cleaned file once more and search for #, your name, and your username. If the search finds nothing, and the model still loads in your slicer or viewer, the file is safe to send. This final check takes under a minute and catches the one thing automated cleaning can miss: a name you typed into the scene months ago and forgot.</p>
+<p id="sec-end-2183">Recent findings suggest that OBJ metadata is not hidden in a complicated binary structure. It sits in plain sight at the top of the file, which makes it easy to remove once you know where to look. Delete the comment lines, neutralise object names and paths, verify the result, and your model notes nothing about you. For a broader look at what different file types reveal, No AI Tag has guides covering images, documents, and other formats, and its metadata removal tool handles the cleaning step if you prefer not to edit by hand.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-a-ridiculous-weather-related-bug-helped-define-the-co-2163.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics</a></li><li><a href="tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-2171.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-an-obj-file-3pej" rel="nofollow noopener noreferrer" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        <div class="eeat-attribution" style="margin:18px 0;padding:12px 16px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;color:var(--text-muted,#64748b);"><strong>📰 Editorial Attribution:</strong> Curated from <strong>Dev</strong> on <time datetime="2027-01-02T10:34:26+07:00">02 Jan 2027, 10:34 (14 mins ago)</time>. <a href="https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-an-obj-file-3pej" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--primary,#2563eb);font-weight:600;">Verify original report &rarr;</a></div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><strong style="font-size:12px;color:var(--text-muted,#64748b);">Explore Sections:</strong> <a href="../category-ai-tech.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">AI &amp; Tech</a> <a href="../category-hardware-chips.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Hardware &amp; Chips</a> <a href="../category-ev-auto.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">EV &amp; Auto</a> <a href="../category-gadgets.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Gadgets</a> <a href="../category-business-policy.html" style="display:inline-block;padding:4px 10px;border-radius:14px;border:1px solid var(--border,#e2e8f0);font-size:12px;color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Business &amp; Policy</a></div>
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="google-sheets-to-notion-sync-creates-duplicate-pages-fix-it-with--2182.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2182. Google Sheets to Notion Sync Creates Duplicate Pages? F</a></div>
+        <div><a href="designing-a-20-second-qr-feedback-flow-for-restaurants-2184.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2184. Designing a 20-second QR feedback flow for restaurants &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-2171.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2171. Tech Report: U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’
+        </a>
+        
+        <a href="tech-report-a-ridiculous-weather-related-bug-helped-define-the-co-2163.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2163. Tech Report: A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics
+        </a>
+        
+        <a href="tech-report-heres-how-much-10000-invested-in-bhp-shares-returned--2153.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2153. Tech Report: Here's how much $10,000 invested in BHP shares returned in 2026
+        </a>
+        
+        <a href="tech-report-how-to-use-mcp-with-wextl-setup-examples-and-when-to--2143.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2143. Tech Report: How to Use MCP with WEXTL: Setup, Examples and When to Use the Visual Builder
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-10-most-universally-loved-psychological-thrillers-of-the-last-2162.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2162. The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years</a></li><li style="margin-bottom:5px;"><a href="industry-news-hbos-6-part-alternate-history-miniseries-is-a-maste-2165.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2165. Industry News: HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish</a></li><li style="margin-bottom:5px;"><a href="born-alive-bill-dies-sunday-the-democrat-doctor-who-called-it-cru-2187.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2187. Born-Alive Bill Dies Sunday. The Democrat Doctor Who Called It &#x27;Cruel&#x27; Becomes A Senator Monday</a></li><li style="margin-bottom:5px;"><a href="industry-news-benchmarking-agentic-performance-semantic-kernel-vs-2175.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2175. Industry News: Benchmarking Agentic Performance: Semantic Kernel vs Claude Agent SDK in .NET</a></li><li style="margin-bottom:5px;"><a href="can-i-buy-half-a-mug-fixing-quantity-selectors-on-ai-built-shops-2176.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2176. Can I Buy Half a Mug? Fixing Quantity Selectors on AI-Built Shops</a></li><li style="margin-bottom:5px;"><a href="side-gig-friday-highlights-2177.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2177. Side Gig Friday Highlights</a></li><li style="margin-bottom:5px;"><a href="breaking-she-is-looking-at-the-camera-the-product-is-over-there-2178.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2178. Breaking: She is looking at the camera. The product is over there.</a></li><li style="margin-bottom:5px;"><a href="from-aircraft-data-to-ai-powered-systems-how-abdelhakim-is-explor-2179.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2179. From Aircraft Data to AI Powered Systems: How Abdelhakim Is Exploring the Future of Engineering</a></li><li style="margin-bottom:5px;"><a href="river-1-base-what-does-a-266t-parameter-open-weight-model-mean-fo-2180.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2180. River-1-Base: What Does a 2.66T-Parameter Open-Weight Model Mean for Engineers?</a></li><li style="margin-bottom:5px;"><a href="i-stopped-automating-everything-with-ai-four-questions-that-decid-2181.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2181. I Stopped Automating Everything With AI: Four Questions That Decide What Stays</a></li><li style="margin-bottom:5px;"><a href="google-sheets-to-notion-sync-creates-duplicate-pages-fix-it-with--2182.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2182. Google Sheets to Notion Sync Creates Duplicate Pages? Fix It with an Upsert Key (Free Apps Script)</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-remove-metadata-from-an-obj-file-2183.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2183. Tech Report: How to Remove Metadata From an OBJ File</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

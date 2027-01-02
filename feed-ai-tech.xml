@@ -5,9 +5,54 @@
     <link>https://slametalbarkah.github.io/modif100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:00:34 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 06:00:34 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:49:23 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 10:49:23 +0700</pubDate>
     
+            <item>
+                <title>Industry News: Benchmarking Agentic Performance: Semantic Kernel vs Claude Agent SDK in .NET</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/industry-news-benchmarking-agentic-performance-semantic-kernel-vs-2175.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/industry-news-benchmarking-agentic-performance-semantic-kernel-vs-2175.html</guid>
+                <pubDate>Sat, 02 Jan 2027 10:39:13 +0700</pubDate>
+                <description>In a recent development, benchmarking Agentic Performance:: Dive deep into benchmarking agentic performance in .NET, comparing Microsoft Semantic Kernel and Anthropic Claude Agent SDK. Learn architecture, latency, cost, and production pitfalls. If you’re in a product‑to‑market sc...</description>
+            </item>
+            <item>
+                <title>Can I Buy Half a Mug? Fixing Quantity Selectors on AI-Built Shops</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/can-i-buy-half-a-mug-fixing-quantity-selectors-on-ai-built-shops-2176.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/can-i-buy-half-a-mug-fixing-quantity-selectors-on-ai-built-shops-2176.html</guid>
+                <pubDate>Sat, 02 Jan 2027 10:39:00 +0700</pubDate>
+                <description>Ask an AI builder for a product page and you'll often get a neat little quantity control: a minus button, the number one, and a plus button. Press plus a few times and everything seems to work. Then clear the number and type something yourself. Or press minus on the smallest quan...</description>
+            </item>
+            <item>
+                <title>From Aircraft Data to AI Powered Systems: How Abdelhakim Is Exploring the Future of Engineering</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/from-aircraft-data-to-ai-powered-systems-how-abdelhakim-is-explor-2179.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/from-aircraft-data-to-ai-powered-systems-how-abdelhakim-is-explor-2179.html</guid>
+                <pubDate>Sat, 02 Jan 2027 10:36:00 +0700</pubDate>
+                <description>📝 DEV STORY
+Abdelhakim BaallaFeaturing:
+Abdelhakim Baalla. Developer
+Interviewed by: Mehadi Hasan. Role: Technical Lead &amp; AI Systems Architect at Ton Avenir au Maroc. Location: Agadir, Souss-Massa, Morocco. Website: abdelhakim-baalla.vercel.app. Sources indicate that software dev...</description>
+            </item>
+            <item>
+                <title>I Stopped Automating Everything With AI: Four Questions That Decide What Stays</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/i-stopped-automating-everything-with-ai-four-questions-that-decid-2181.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/i-stopped-automating-everything-with-ai-four-questions-that-decid-2181.html</guid>
+                <pubDate>Sat, 02 Jan 2027 10:34:58 +0700</pubDate>
+                <description>Recent findings suggest that for the first few weeks after I attached an AI agent to my work, I wanted to automate almost everything. A morning summary of weather and mail. A watcher that checks whether a page changed. Something that drafts posts and tidies data. The urge to add ...</description>
+            </item>
+            <item>
+                <title>Google Sheets to Notion Sync Creates Duplicate Pages? Fix It with an Upsert Key (Free Apps Script)</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/google-sheets-to-notion-sync-creates-duplicate-pages-fix-it-with--2182.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/google-sheets-to-notion-sync-creates-duplicate-pages-fix-it-with--2182.html</guid>
+                <pubDate>Sat, 02 Jan 2027 10:34:57 +0700</pubDate>
+                <description>Your Google Sheets → Notion sync worked yesterday. Today the database has two copies of every row — or a row you edited in the sheet turned into a brand-new page instead of updating the old one. It has been revealed that nothing is broken in your trigger. It is the pattern that m...</description>
+            </item>
+            <item>
+                <title>Latest Update: Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality</title>
+                <link>https://slametalbarkah.github.io/modif100function/artikel/latest-update-global-times-from-oil-powerhouse-to-robotics-hub-ch-2172.html</link>
+                <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-global-times-from-oil-powerhouse-to-robotics-hub-ch-2172.html</guid>
+                <pubDate>Sat, 02 Jan 2027 09:59:00 +0700</pubDate>
+                <description>Industry observers note that BEIJING, Jan. 1, 2027 /PRNewswire/ -- Wind and sand are a daily reality in Dubai. Every morning, fine dust slips through window gaps and settles on living-room floors â a detail Icey Bin, head of global branding at a Shenzhen-based cleaning robotics...</description>
+            </item>
             <item>
                 <title>Claude Code context window vs usage limit: why 1M runs out</title>
                 <link>https://slametalbarkah.github.io/modif100function/artikel/claude-code-context-window-vs-usage-limit-why-1m-runs-out-2141.html</link>
@@ -70,34 +115,6 @@
                 <guid>https://slametalbarkah.github.io/modif100function/artikel/latest-update-i-build-with-ai-agents-every-day-i-am-scared-i-am-l-1983.html</guid>
                 <pubDate>Fri, 01 Jan 2027 11:06:41 +0700</pubDate>
                 <description>I build with AI agents every day. I am a BIT student in Kathmandu. I do product testing in my internship. I also build NAG, a small AI gateway. The agents are fast. They write code I could not write alone yet. That is the honest part. And it leaves me with a quiet fear. Am I buil...</description>
-            </item>
-            <item>
-                <title>Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-1959.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-1959.html</guid>
-                <pubDate>Fri, 01 Jan 2027 11:05:55 +0700</pubDate>
-                <description>It may be a latest year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have the journa...</description>
-            </item>
-            <item>
-                <title>FCC grants second approval for an orbital AI data center</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-1958.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-1958.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
-                <description>American organization Starcloud gets permission to deploy 88,000 satellites for its constellation. Recent findings suggest that the Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center...</description>
-            </item>
-            <item>
-                <title>Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-a-1982.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-a-1982.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:39:07 +0700</pubDate>
-                <description>Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer Rahul Patil personally apologizing for the mistakes and the organization’s slow communication. Sources indicate that in a statement ...</description>
-            </item>
-            <item>
-                <title>Breaking: Anthropic Discloses Erroneous Sharing of Claude Data With Sift</title>
-                <link>https://slametalbarkah.github.io/modif100function/artikel/breaking-anthropic-discloses-erroneous-sharing-of-claude-data-wit-1984.html</link>
-                <guid>https://slametalbarkah.github.io/modif100function/artikel/breaking-anthropic-discloses-erroneous-sharing-of-claude-data-wit-1984.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:13:01 +0700</pubDate>
-                <description>Anthropic has disclosed that it unintentionally sent Claude chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, along with page addresses and, in limited cases, mobile device location. Full conversations were not shared, but titles can ...</description>
             </item>
 </channel>
 </rss>
