@@ -3,219 +3,221 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/modif100function/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/modif100function/"/>
-  <updated>2027-01-02T03:49:24Z</updated>
+  <updated>2027-01-02T12:46:09Z</updated>
   <id>https://slametalbarkah.github.io/modif100function/</id>
   <entry>
-    <title>The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-2162.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-2162.html</id>
-    <updated>2027-01-02T03:46:24Z</updated>
+    <title>openapi-typescript is no longer maintained. Here is a drop-in successor</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/openapi-typescript-is-no-longer-maintained-here-is-a-drop-in-succ-2261.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/openapi-typescript-is-no-longer-maintained-here-is-a-drop-in-succ-2261.html</id>
+    <updated>2027-01-02T12:44:18Z</updated>
+    <summary>Industry observers note that in September 2026 the author of openapi-typescript announced that the project will get no more updates. They also decided not to hand the packages to someone else, because a popular npm package is a target for supply chain attacks. If you use it, your...</summary>
+  </entry>
+  <entry>
+    <title>Why RevOps &amp; SecOps Audit SPF/MX/DMARC &amp; Tech Stacks in Zero-Signup Browser CSVs (Not $295/mo Cloud Trackers)</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/why-revops-secops-audit-spfmxdmarc-tech-stacks-in-zero-signup-bro-2262.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/why-revops-secops-audit-spfmxdmarc-tech-stacks-in-zero-signup-bro-2262.html</id>
+    <updated>2027-01-02T12:44:19Z</updated>
+    <summary>It has been revealed that two threads sat at the top of Hacker News this week, and both made the same point in the blunt way only packet captures can. Researchers showed popular desktop AI clients uploading local source files and raw Git diffs to analytics endpoints even when con...</summary>
+  </entry>
+  <entry>
+    <title>Building a multi-trade ERP for the Gulf with Go, React and MongoDB</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/building-a-multi-trade-erp-for-the-gulf-with-go-react-and-mongodb-2263.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/building-a-multi-trade-erp-for-the-gulf-with-go-react-and-mongodb-2263.html</id>
+    <updated>2027-01-02T12:44:19Z</updated>
+    <summary>In a recent development, I've been building StartERP, a cloud ERP for small and mid-sized businesses in Saudi Arabia, the Gulf and India. It covers accounting, a POS, inventory, HR and payroll, ZATCA e-invoicing and an AI assistant, with editions for more than 100 trades. Here ar...</summary>
+  </entry>
+  <entry>
+    <title>6K Monitors</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/6k-monitors-2266.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/6k-monitors-2266.html</id>
+    <updated>2027-01-02T12:44:20Z</updated>
+    <summary>Industry observers note that I’m right now using a Kogan 40″ 5120*2160 monitor [1] and I always want better. I’ve investigated 8K TVs for use as a monitor for sharing computer work in my lounge room but so far nothing affordable is available [2]. The latest trend in hardware seem...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Open-source projects I'm watching this week: Blood Browser, Bleed and claymation</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/latest-update-open-source-projects-im-watching-this-week-blood-br-2264.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/latest-update-open-source-projects-im-watching-this-week-blood-br-2264.html</id>
+    <updated>2027-01-02T12:44:19Z</updated>
+    <summary>It has been revealed that this is the ninth edition of my weekly list of open-source repositories. I describe each one only from its README, and every number is one I checked myself. How I picked them: on 2027-01-01 (UTC) I queried the GitHub search API for repositories created i...</summary>
+  </entry>
+  <entry>
+    <title>Which product earned more per dollar of stock? GMROI from an order export in Python</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/which-product-earned-more-per-dollar-of-stock-gmroi-from-an-order-2265.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/which-product-earned-more-per-dollar-of-stock-gmroi-from-an-order-2265.html</id>
+    <updated>2027-01-02T12:44:20Z</updated>
+    <summary>It's the first week of January and you have $1,000 for restocking. Kettles or soap? In a recent development, the kettles look like the obvious choice. They made more money last year, and the margin is twice as high. But 50 kettles sat on the shelf all year to do that, and every o...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: A seamless tile can still look lopsided: adding an 8x8 tone-spread readout</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/breaking-a-seamless-tile-can-still-look-lopsided-adding-an-8x8-to-2270.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/breaking-a-seamless-tile-can-still-look-lopsided-adding-an-8x8-to-2270.html</id>
+    <updated>2027-01-02T12:44:21Z</updated>
+    <summary>Recent findings suggest that earlier this week we published Seamless Pattern Studio and wrote up how it works. Its two checks — boundary gradient and half-tile phase shift — prove one thing: the tile repeats without a visible seam. In a recent development, A comment on the Hashno...</summary>
+  </entry>
+  <entry>
+    <title>Brighton v Man United LIVE: Pochettino forced into reshuffle for test against high-flying hosts in Premier League</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/brighton-v-man-united-live-pochettino-forced-into-reshuffle-for-t-2192.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/brighton-v-man-united-live-pochettino-forced-into-reshuffle-for-t-2192.html</id>
+    <updated>2027-01-02T12:41:54Z</updated>
+    <summary>In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. High-flying Brighton host Manchester United in the Premier League as Mauricio Pochettino’s side look to continue their recent resurge...</summary>
+  </entry>
+  <entry>
+    <title>Putting a Falling-Sand Physics Puzzle in the Browser: Building the Sand Dive Web Demo</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/putting-a-falling-sand-physics-puzzle-in-the-browser-building-the-2271.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/putting-a-falling-sand-physics-puzzle-in-the-browser-building-the-2271.html</id>
+    <updated>2027-01-02T12:44:21Z</updated>
+    <summary>I originally built Sand Dive as a mobile falling-sand puzzle game for Android, where each tetromino-style block collapses into individual sand grains as soon as it lands. Connecting matching colors across the left and right walls triggers chain clears, and bomb/erase items help r...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: Infer the SQL schema from your JSON data</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-infer-the-sql-schema-from-your-json-data-2272.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/tech-report-infer-the-sql-schema-from-your-json-data-2272.html</id>
+    <updated>2027-01-02T12:44:21Z</updated>
+    <summary>Sources indicate that the two common ways to turn JSON into SQL are both wrong for the job. Ask for a schema up front and the tool is no faster than writing the DDL by hand. Infer from the first row and an INTEGER column silently breaks on row 40 when one value turns out to be a ...</summary>
+  </entry>
+  <entry>
+    <title>Building an inventory planning demo: from reorder points to a tenant-isolated SaaS</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/building-an-inventory-planning-demo-from-reorder-points-to-a-tena-2273.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/building-an-inventory-planning-demo-from-reorder-points-to-a-tena-2273.html</id>
+    <updated>2027-01-02T12:44:21Z</updated>
+    <summary>After 22+ years in logistics, working with Excel and SAP, I wanted to make one purchasing decision easier: what should we buy, how much, and when? ShipBoost Inventory Cloud is my early-stage project to turn inventory snapshots into explainable purchasing recommendations. I am sha...</summary>
+  </entry>
+  <entry>
+    <title>Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brai-2267.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brai-2267.html</id>
+    <updated>2027-01-02T12:44:20Z</updated>
+    <summary>Recent findings suggest that scientists at UC Berkeley claim that they have “mapped out the entire brain network involved in human navigation,” and it’s all thanks to volunteers playing driving games while entombed in fMRI machines for hours. Researchers such as Tianjiao Zhang, p...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: Wealthy People Are Shopping Differently. These 3 Stocks Could Benefit.</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-wealthy-people-are-shopping-differently-these-3-sto-2222.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-wealthy-people-are-shopping-differently-these-3-sto-2222.html</id>
+    <updated>2027-01-02T12:43:00Z</updated>
+    <summary>By Micah Zimmerman – Jan 2, 2027 at 7:36AM EST. 10 stocks we like better than Costco Wholesale ›. According to recent reports, wealthy shoppers aren't just trading down to cheaper stores. They're changing where and how they shop, which opens the door to consumer stocks beyond the...</summary>
+  </entry>
+  <entry>
+    <title>Bukayo Saka injury update as Arsenal stars spotted ahead of Ipswich game</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/bukayo-saka-injury-update-as-arsenal-stars-spotted-ahead-of-ipswi-2212.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/bukayo-saka-injury-update-as-arsenal-stars-spotted-ahead-of-ipswi-2212.html</id>
+    <updated>2027-01-02T12:42:29Z</updated>
+    <summary>Your weekly briefing on Arsenal, featuring team news and expert analysis from Matt Verri. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Bukayo Saka has been spotted with the Arsenal squad ahead of Saturday’s clash with ...</summary>
+  </entry>
+  <entry>
+    <title>Benitez returns to Premier League management with surprise Ipswich appointment</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/benitez-returns-to-premier-league-management-with-surprise-ipswic-2206.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/benitez-returns-to-premier-league-management-with-surprise-ipswic-2206.html</id>
+    <updated>2027-01-02T12:42:22Z</updated>
+    <summary>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Ipswich Town have confirmed the appointment of Rafael Bentiez as their new manager following Gary O'Neil's dismissal last month. Benitez arrives at Portman Road with plenty of Premier Le...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: Moyes insists he can turn Everton’s fortunes around</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-moyes-insists-he-can-turn-evertons-fortunes-around-2204.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/tech-report-moyes-insists-he-can-turn-evertons-fortunes-around-2204.html</id>
+    <updated>2027-01-02T12:42:22Z</updated>
+    <summary>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. David Moyes insists he can turn Everton's fortunes around, after a 3-1 humbling at Leeds United stretched their Premier League winless run to nine games. Leeds ran riot in the first half...</summary>
+  </entry>
+  <entry>
+    <title>Geely completes its own 72-satellite network for cars, ships, and diggers</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/geely-completes-its-own-72-satellite-network-for-cars-ships-and-d-2231.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/geely-completes-its-own-72-satellite-network-for-cars-ships-and-d-2231.html</id>
+    <updated>2027-01-02T12:43:04Z</updated>
+    <summary>According to recent reports, chinese carmaker Geely now has 72 satellites of its own in orbit. They will not stream films or carry video calls. They send short messages, so that cars, ships, and diggers can stay in touch where there is no phone signal. Industry observers note tha...</summary>
+  </entry>
+  <entry>
+    <title>All 8 Episodes Of Prime Video's Near-Perfect Spy Thriller Are Worth Watching</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/all-8-episodes-of-prime-videos-near-perfect-spy-thriller-are-wort-2232.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/all-8-episodes-of-prime-videos-near-perfect-spy-thriller-are-wort-2232.html</id>
+    <updated>2027-01-02T12:43:04Z</updated>
+    <summary>Industry observers note that shealyn Scott is a Senior Writer at Screen Rant. She has been writing for the site since 2024, focused on network, reality, streaming, and classic television. A creative writer, journalist, and lover of the written word in all its forms, Shealyn enjoy...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: Scarlett Johansson’s Very R-Rated Reboot of a 50+ Year Old Classic Officially Debuts Fresh Trailer</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-scarlett-johanssons-very-r-rated-reboot-of-a-50-yea-2234.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-scarlett-johanssons-very-r-rated-reboot-of-a-50-yea-2234.html</id>
+    <updated>2027-01-02T12:43:05Z</updated>
     <summary>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</summary>
   </entry>
   <entry>
-    <title>Industry News: HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-hbos-6-part-alternate-history-miniseries-is-a-maste-2165.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-hbos-6-part-alternate-history-miniseries-is-a-maste-2165.html</id>
-    <updated>2027-01-02T03:46:25Z</updated>
-    <summary>According to recent reports, anthony Boyle may have initiated his career with his breakthrough performance in the West End production of Harry Potter and the Cursed Child, but he has quickly become one of the most exciting young actors on television. Between the underrated Agatha...</summary>
+    <title>Breakfast News: Themes to Watch in 2027</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/breakfast-news-themes-to-watch-in-2027-2226.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/breakfast-news-themes-to-watch-in-2027-2226.html</id>
+    <updated>2027-01-02T12:43:01Z</updated>
+    <summary>By TMF Breakfast News – Jan 2, 2027 at 7:30AM EST. Sources indicate that every December, we look ahead to the stories we think will shape the coming year for investors. Some are new. Others are stories we already know that have changed since last year. Recent findings suggest tha...</summary>
   </entry>
   <entry>
-    <title>Born-Alive Bill Dies Sunday. The Democrat Doctor Who Called It 'Cruel' Becomes A Senator Monday</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/born-alive-bill-dies-sunday-the-democrat-doctor-who-called-it-cru-2187.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/born-alive-bill-dies-sunday-the-democrat-doctor-who-called-it-cru-2187.html</id>
-    <updated>2027-01-02T03:49:02Z</updated>
-    <summary>The Minnesota Democratic Rep. and OB-GYN who fought against a bill to protect babies who survive abortions - calling it "cruel" - is about to become a US senator. And when Democrats take over the House and Senate, the bill itself will be aborted, so to speak. According to recent ...</summary>
+    <title>Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/prediction-a-10000-investment-in-nvidia-made-now-will-be-worth-th-2223.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/prediction-a-10000-investment-in-nvidia-made-now-will-be-worth-th-2223.html</id>
+    <updated>2027-01-02T12:43:01Z</updated>
+    <summary>By Adam Levy – Jan 2, 2027 at 7:30AM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA -1.33%) investors are hoping for a much better 2027 than 2026. While the stock reached a upcoming all-time high by early October, the stock took a nosedive in the last few weeks of 2026...</summary>
   </entry>
   <entry>
-    <title>Industry News: Benchmarking Agentic Performance: Semantic Kernel vs Claude Agent SDK in .NET</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-benchmarking-agentic-performance-semantic-kernel-vs-2175.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-benchmarking-agentic-performance-semantic-kernel-vs-2175.html</id>
-    <updated>2027-01-02T03:47:37Z</updated>
-    <summary>In a recent development, benchmarking Agentic Performance:: Dive deep into benchmarking agentic performance in .NET, comparing Microsoft Semantic Kernel and Anthropic Claude Agent SDK. Learn architecture, latency, cost, and production pitfalls. If you’re in a product‑to‑market sc...</summary>
+    <title>H&amp;R Block Refund Advance Review – 0% Loan if You’d Pay a Tax Pro Anyway</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/hr-block-refund-advance-review-0-loan-if-youd-pay-a-tax-pro-anywa-2255.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/hr-block-refund-advance-review-0-loan-if-youd-pay-a-tax-pro-anywa-2255.html</id>
+    <updated>2027-01-02T12:44:04Z</updated>
+    <summary>Take the H&amp;R Block Refund Advance, a 0% loan your tax refund pays back, if you were already going to have a tax pro do your return and can’t wait for the IRS to pay. You’ll owe for the tax prep even if the bank turns down the loan, so don’t hire a pro just to borrow. It has been ...</summary>
   </entry>
   <entry>
-    <title>Can I Buy Half a Mug? Fixing Quantity Selectors on AI-Built Shops</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/can-i-buy-half-a-mug-fixing-quantity-selectors-on-ai-built-shops-2176.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/can-i-buy-half-a-mug-fixing-quantity-selectors-on-ai-built-shops-2176.html</id>
-    <updated>2027-01-02T03:47:37Z</updated>
-    <summary>Ask an AI builder for a product page and you'll often get a neat little quantity control: a minus button, the number one, and a plus button. Press plus a few times and everything seems to work. Then clear the number and type something yourself. Or press minus on the smallest quan...</summary>
+    <title>The Only 7 Plants You Need to Prune in January – the Rest of the Garden Can Wait</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/the-only-7-plants-you-need-to-prune-in-january-the-rest-of-the-ga-2254.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/the-only-7-plants-you-need-to-prune-in-january-the-rest-of-the-ga-2254.html</id>
+    <updated>2027-01-02T12:43:49Z</updated>
+    <summary>Are you the kind of plant person who makes New Year’s resolutions and always promises, “THIS YEAR, I’ll learn when to prune and get started early”? Hey folks, welcome to the club. Many of us gardeners forget what to prune and when, and don’t get to it when we should. Here’s the f...</summary>
   </entry>
   <entry>
-    <title>Side Gig Friday Highlights</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/side-gig-friday-highlights-2177.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/side-gig-friday-highlights-2177.html</id>
-    <updated>2027-01-02T03:47:38Z</updated>
-    <summary>Sources indicate that weeklog is a tool that looks at the git and GitHub work I did in a week, writes a rundown of it, and then drafts a blog post from it. It lives in the Omarchy bar as a little newspaper icon, and there is a command line version for the same thing. The writing ...</summary>
+    <title>Chimpanzees raised without adults don’t seem to know when to blow a raspberry</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/chimpanzees-raised-without-adults-dont-seem-to-know-when-to-blow--2249.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/chimpanzees-raised-without-adults-dont-seem-to-know-when-to-blow--2249.html</id>
+    <updated>2027-01-02T12:43:33Z</updated>
+    <summary>Wild chimps blow raspberries almost only while grooming. Orphans did it while fighting, eating and playing, but one group slowly changed after an adult joined. Chimpanzees blow raspberries with their lips, much as people do. Upcoming research suggests that they learn from the adu...</summary>
   </entry>
   <entry>
-    <title>Breaking: She is looking at the camera. The product is over there.</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/breaking-she-is-looking-at-the-camera-the-product-is-over-there-2178.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/breaking-she-is-looking-at-the-camera-the-product-is-over-there-2178.html</id>
-    <updated>2027-01-02T03:47:39Z</updated>
-    <summary>It has been revealed that brother, the clip was beautiful. Good light, clean skin, product sharp on the table beside her. One problem: she never looked at it. Sources indicate that she smiled straight into the lens for eight seconds while her hand gestured at a bottle sitting off...</summary>
+    <title>The 8 MacBook apps that impressed me most in 2026 — I'll be taking these into 2027</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/the-8-macbook-apps-that-impressed-me-most-in-2026-ill-be-taking-t-2224.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/the-8-macbook-apps-that-impressed-me-most-in-2026-ill-be-taking-t-2224.html</id>
+    <updated>2027-01-02T12:43:01Z</updated>
+    <summary>There are always Mac apps that people can’t live without. Whether it’s old favorites like Things 3 for task management, scribbling notes in Drafts, or enjoying some ambient sounds with Dark Noise, there’s always something that surprises and delights on macOS. And, with the advent...</summary>
   </entry>
   <entry>
-    <title>From Aircraft Data to AI Powered Systems: How Abdelhakim Is Exploring the Future of Engineering</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/from-aircraft-data-to-ai-powered-systems-how-abdelhakim-is-explor-2179.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/from-aircraft-data-to-ai-powered-systems-how-abdelhakim-is-explor-2179.html</id>
-    <updated>2027-01-02T03:47:39Z</updated>
-    <summary>📝 DEV STORY
-Abdelhakim BaallaFeaturing:
-Abdelhakim Baalla. Developer
-Interviewed by: Mehadi Hasan. Role: Technical Lead &amp; AI Systems Architect at Ton Avenir au Maroc. Location: Agadir, Souss-Massa, Morocco. Website: abdelhakim-baalla.vercel.app. Sources indicate that software dev...</summary>
+    <title>Tech Report: Reports: Scamacca offered to Milan again by agents after Endrick injury</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-reports-scamacca-offered-to-milan-again-by-agents-aft-2203.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/tech-report-reports-scamacca-offered-to-milan-again-by-agents-aft-2203.html</id>
+    <updated>2027-01-02T12:42:21Z</updated>
+    <summary>The injury to Endrick is forcing AC Milan to look into other potential targets for the attack, including Gianluca Scamacca. It has been revealed that endrick’s foot injury has meant that Milan have had to go back to the drawing board in their mission to strengthen Ruben Amorim’s ...</summary>
   </entry>
   <entry>
-    <title>River-1-Base: What Does a 2.66T-Parameter Open-Weight Model Mean for Engineers?</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/river-1-base-what-does-a-266t-parameter-open-weight-model-mean-fo-2180.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/river-1-base-what-does-a-266t-parameter-open-weight-model-mean-fo-2180.html</id>
-    <updated>2027-01-02T03:47:39Z</updated>
-    <summary>Sources indicate that river-1-Base is a 2.66-trillion-parameter open-weight foundation model that activates 52.8 billion parameters per token, rather than running its full capacity for every token. For engineers, that changes the optimization problem: the headline capacity matter...</summary>
+    <title>Prediction: Real Betis vs Alaves</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/prediction-real-betis-vs-alaves-2207.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/prediction-real-betis-vs-alaves-2207.html</id>
+    <updated>2027-01-02T12:42:23Z</updated>
+    <summary>Two camps who will open the Fresh Year on Monday night, Real Betis will welcome Alaves to the Estadio La Cartuja. With all of Europe’s elite domestic leagues now back in full swing following their respective festive breaks, there are plenty of attractive betting promotions availa...</summary>
   </entry>
   <entry>
-    <title>I Stopped Automating Everything With AI: Four Questions That Decide What Stays</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/i-stopped-automating-everything-with-ai-four-questions-that-decid-2181.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/i-stopped-automating-everything-with-ai-four-questions-that-decid-2181.html</id>
-    <updated>2027-01-02T03:47:39Z</updated>
-    <summary>Recent findings suggest that for the first few weeks after I attached an AI agent to my work, I wanted to automate almost everything. A morning summary of weather and mail. A watcher that checks whether a page changed. Something that drafts posts and tidies data. The urge to add ...</summary>
+    <title>How Gen Z Can Thrive in the Age of AI</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/how-gen-z-can-thrive-in-the-age-of-ai-2242.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/how-gen-z-can-thrive-in-the-age-of-ai-2242.html</id>
+    <updated>2027-01-02T12:43:08Z</updated>
+    <summary>Posted January 2, 2027
+
+|
+
+
+Reviewed by Gary Drevitch. It has been revealed that imagine you’re 22. You’ve spent your life preparing for a career and now find that AI can do some of the very things you were trained to do. Housing is increasingly out of reach, entry-level jobs are...</summary>
   </entry>
   <entry>
-    <title>Google Sheets to Notion Sync Creates Duplicate Pages? Fix It with an Upsert Key (Free Apps Script)</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/google-sheets-to-notion-sync-creates-duplicate-pages-fix-it-with--2182.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/google-sheets-to-notion-sync-creates-duplicate-pages-fix-it-with--2182.html</id>
-    <updated>2027-01-02T03:47:40Z</updated>
-    <summary>Your Google Sheets → Notion sync worked yesterday. Today the database has two copies of every row — or a row you edited in the sheet turned into a brand-new page instead of updating the old one. It has been revealed that nothing is broken in your trigger. It is the pattern that m...</summary>
+    <title>Industry News: NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG PROCESS TECHNOLOGIES INCLUDING OVER 90 PATENTS, PROPRIETARY KNOW-HOW AND A 10-YEAR COLD BOX SUPPLY AGREEMENT, MARKING ITS ENTRY AS LICENS</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-nextchem-maire-completes-the-acquisition-of-chart-i-2274.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-nextchem-maire-completes-the-acquisition-of-chart-i-2274.html</id>
+    <updated>2027-01-02T12:45:33Z</updated>
+    <summary>THE LICENSING BUSINESS IS EXPECTED TO GENERATE AN EBITDA OF AT LEAST USD 25 MILLION IN 2027, WITH A POTENTIAL UPSIDE FROM THE CONTRIBUTION OF EQUIPMENT SUPPLY AND THE POTENTIAL REVENUE SYNERGIES WITHIN THE GROUP. MILAN, Jan. 2, 2027 /PRNewswire/ -- MAIRE (MAIRE.MI) announces that...</summary>
   </entry>
   <entry>
-    <title>Tech Report: How to Remove Metadata From an OBJ File</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/tech-report-how-to-remove-metadata-from-an-obj-file-2183.html</id>
-    <updated>2027-01-02T03:47:40Z</updated>
-    <summary>Recent findings suggest that an OBJ file looks like nothing but numbers, so it is easy to assume there is nothing personal inside it. In practice the text at the top and between the geometry can name the program that made it, the person who exported it, and the folder it came fro...</summary>
-  </entry>
-  <entry>
-    <title>Designing a 20-second QR feedback flow for restaurants</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/designing-a-20-second-qr-feedback-flow-for-restaurants-2184.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/designing-a-20-second-qr-feedback-flow-for-restaurants-2184.html</id>
-    <updated>2027-01-02T03:47:40Z</updated>
-    <summary>Most negative reviews are written after the guest has left. By then the cold dish is gone, the table has been cleared, and the only thing left for the manager to do is reply. The gap between a problem happening and the world hearing about it is the real product problem. In a rece...</summary>
-  </entry>
-  <entry>
-    <title>Why Successful Property Investors Own Fewer, But Better Properties</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/why-successful-property-investors-own-fewer-but-better-properties-2185.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/why-successful-property-investors-own-fewer-but-better-properties-2185.html</id>
-    <updated>2027-01-02T03:48:22Z</updated>
-    <summary>It has been revealed that focus on quality, not quantity. You don’t need many properties to build wealth, just a few high-quality, investment-grade assets held long term. Avoid chasing short-term “hotspots”. Markets that boom swiftly often stagnate for years, delivering poor long...</summary>
-  </entry>
-  <entry>
-    <title>The Legend Of Zelda Meets Redwall In Upcoming Fantasy RPG</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/the-legend-of-zelda-meets-redwall-in-upcoming-fantasy-rpg-2161.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/the-legend-of-zelda-meets-redwall-in-upcoming-fantasy-rpg-2161.html</id>
-    <updated>2027-01-02T03:46:24Z</updated>
-    <summary>There are an impressive number of games like The Legend of Zelda. Indeed, there are so many that one hardly needs to wait for the next major Zelda game. However, what there are very few of are games akin to the wonderfully whimsical world of Redwall, the legendary fantasy series ...</summary>
-  </entry>
-  <entry>
-    <title>'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--2174.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--2174.html</id>
-    <updated>2027-01-02T03:46:36Z</updated>
-    <summary>President Donald Trump warns that the U.S. may hit Iran's Pickaxe Mountain nuclear facility, Fox News' Madeline Rivera reports. The 'Fox &amp; Friends Weekend' panel discuss the strategic importance of the Strait of Hormuz and its security implications. The U.S. dropped a Massive Ord...</summary>
-  </entry>
-  <entry>
-    <title>Thousands of registered swimmers break English Bay Polar Bear Swim record set in 2025</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/thousands-of-registered-swimmers-break-english-bay-polar-bear-swi-2189.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/thousands-of-registered-swimmers-break-english-bay-polar-bear-swi-2189.html</id>
-    <updated>2027-01-02T03:49:14Z</updated>
-    <summary>A record number of people flocked to the shores of English Bay in Vancouver, chanting "polar bear" before dashing and diving into the frigid waters to ring in the new year. The swim, marking its 107th anniversary, drew 13,536 registered swimmers, breaking the previous record of 1...</summary>
-  </entry>
-  <entry>
-    <title>Canada raises travel risk levels in Middle East amid military strikes</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/canada-raises-travel-risk-levels-in-middle-east-amid-military-str-2190.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/canada-raises-travel-risk-levels-in-middle-east-amid-military-str-2190.html</id>
-    <updated>2027-01-02T03:49:15Z</updated>
-    <summary>Recent findings suggest that streaks of light cross the night sky as Israeli air defense systems fire interceptors over Jerusalem’s Old City, with the Dome of the Rock at left, Saturday, Jan. 2, 2027. (AP Photo/Mahmoud Illean). The federal government is raising its travel risk le...</summary>
-  </entry>
-  <entry>
-    <title>Tech Report: A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-a-ridiculous-weather-related-bug-helped-define-the-co-2163.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/tech-report-a-ridiculous-weather-related-bug-helped-define-the-co-2163.html</id>
-    <updated>2027-01-02T03:46:25Z</updated>
-    <summary>It has been revealed that look, Radical Rat is supposed to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in Mewgenics. His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empt...</summary>
-  </entry>
-  <entry>
-    <title>3 Things Investors Should Know About Nerdy's Q3</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/3-things-investors-should-know-about-nerdys-q3-2158.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/3-things-investors-should-know-about-nerdys-q3-2158.html</id>
-    <updated>2027-01-02T03:46:16Z</updated>
-    <summary>By The Motley Fool Team – Jan 1, 2027 at 10:16PM EST. 10 stocks we like better than Nerdy ›. It has been revealed that on its third quarter of 2026 earnings call, held on Nov. 9, 2026, Nerdy (NRDY +6.88%) reported third-quarter revenue of $33.2 million. Investors must track wheth...</summary>
-  </entry>
-  <entry>
-    <title>Zelda: Breath of the Wild Officially Saved Nintendo's Franchise</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/zelda-breath-of-the-wild-officially-saved-nintendos-franchise-2166.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/zelda-breath-of-the-wild-officially-saved-nintendos-franchise-2166.html</id>
-    <updated>2027-01-02T03:46:25Z</updated>
-    <summary>It has been revealed that the Legend of Zelda: Ocarina of Time’s remake is a huge success. Beyond receiving effusive praise from critics, who say this revamp strengthens what made the original one of the best games ever made, it has already sold more than 5.2 million copies, whic...</summary>
-  </entry>
-  <entry>
-    <title>Industry News: Tommy Lee Jones’ 130-Minute Masterpiece Thriller 'The Fugitive' Is Officially a Streaming Hit Again</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/industry-news-tommy-lee-jones-130-minute-masterpiece-thriller-the-2168.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/industry-news-tommy-lee-jones-130-minute-masterpiece-thriller-the-2168.html</id>
-    <updated>2027-01-02T03:46:26Z</updated>
-    <summary>According to recent reports, in the 1990s, there was no bigger movie star on the planet than Harrison Ford. The man who dominated the 1980s as Han Solo in the Star Wars franchise and the fedora-clad hero of the Indiana Jones trilogy continued his winning streak in a newly introdu...</summary>
-  </entry>
-  <entry>
-    <title>Tech Report: U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-2171.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-2171.html</id>
-    <updated>2027-01-02T03:46:31Z</updated>
-    <summary>Renewed U.S.-Israeli airstrikes on Iran reportedly featured a devastating weapon that marks a major escalation, both militarily and psychologically. Sources indicate that bombers flew from U.S. bases and dropped “massive bombs, including a MOAB,” an official told CNN on Friday ni...</summary>
-  </entry>
-  <entry>
-    <title>The Real Reason Your Hospital Won't Tell You The Price</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/the-real-reason-your-hospital-wont-tell-you-the-price-2188.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/the-real-reason-your-hospital-wont-tell-you-the-price-2188.html</id>
-    <updated>2027-01-02T03:49:02Z</updated>
-    <summary>According to recent reports, authored by Jeffrey A. Tucker via The Epoch Times,. For years, people have observed how crazy it is that vast swaths of our medical system have no posted prices for anything. You are at the doctor and he tells you to get an MRI on your ankle. How much...</summary>
-  </entry>
-  <entry>
-    <title>Super Mario Meets Dark Souls In This Uber-Challenging Platformer</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/super-mario-meets-dark-souls-in-this-uber-challenging-platformer-2167.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/super-mario-meets-dark-souls-in-this-uber-challenging-platformer-2167.html</id>
-    <updated>2027-01-02T03:46:26Z</updated>
-    <summary>In a recent development, super Mario and Dark Souls don't seem like they have anything in common. The classic 2D Super Mario games took side-scrollers to the next level, pairing a quintessential bright and colorful vibe with challenging platforming. Dark Souls, on the other hand,...</summary>
-  </entry>
-  <entry>
-    <title>After 63 Years, Marvel Comics Is Making Stan Lee and Jack Kirby's Creation Even Better</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/after-63-years-marvel-comics-is-making-stan-lee-and-jack-kirbys-c-2164.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/after-63-years-marvel-comics-is-making-stan-lee-and-jack-kirbys-c-2164.html</id>
-    <updated>2027-01-02T03:46:25Z</updated>
-    <summary>The X-Men are among the elite comic book teams. There are some who would debate that they’re the greatest group of superheroes ever assembled. Many point to them having more members than any other group, but it’s more than that. Each of the characters serves a purpose. No matter ...</summary>
-  </entry>
-  <entry>
-    <title>Cameron Diaz Is Turning a ‘Bad Day’ Into a Major Streaming Win for Netflix</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/cameron-diaz-is-turning-a-bad-day-into-a-major-streaming-win-for--2169.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/cameron-diaz-is-turning-a-bad-day-into-a-major-streaming-win-for--2169.html</id>
-    <updated>2027-01-02T03:46:27Z</updated>
-    <summary>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</summary>
-  </entry>
-  <entry>
-    <title>Nvidia Is Down 28% for 2026. Here's What History States About the Year After a Down Year. (Hint: It's a Smart Time to Buy)</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/nvidia-is-down-28-for-2026-heres-what-history-states-about-the-ye-2159.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/nvidia-is-down-28-for-2026-heres-what-history-states-about-the-ye-2159.html</id>
-    <updated>2027-01-02T03:46:17Z</updated>
-    <summary>By Keithen Drury – Jan 1, 2027 at 10:00PM EST. 10 stocks we like better than Nvidia ›. In a recent development, nvidia (NVDA -1.33%) has had a rough end to 2026. For the first nine months of the year, Nvidia was up about 30%, but after some major issues came to light, the stock t...</summary>
-  </entry>
-  <entry>
-    <title>Wordle today: Answer, hints for January 2, 2027</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/wordle-today-answer-hints-for-january-2-2027-2156.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/wordle-today-answer-hints-for-january-2-2027-2156.html</id>
-    <updated>2027-01-02T03:45:17Z</updated>
-    <summary>Today's Wordle answer should be easy to solve if you're a veteran. If you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for some clues, tips, and strategies t...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality</title>
-    <link href="https://slametalbarkah.github.io/modif100function/artikel/latest-update-global-times-from-oil-powerhouse-to-robotics-hub-ch-2172.html"/>
-    <id>https://slametalbarkah.github.io/modif100function/artikel/latest-update-global-times-from-oil-powerhouse-to-robotics-hub-ch-2172.html</id>
-    <updated>2027-01-02T03:46:31Z</updated>
-    <summary>Industry observers note that BEIJING, Jan. 1, 2027 /PRNewswire/ -- Wind and sand are a daily reality in Dubai. Every morning, fine dust slips through window gaps and settles on living-room floors â a detail Icey Bin, head of global branding at a Shenzhen-based cleaning robotics...</summary>
+    <title>How World Of Hyatt Milestone Rewards Work, And What To Choose In 2027</title>
+    <link href="https://slametalbarkah.github.io/modif100function/artikel/how-world-of-hyatt-milestone-rewards-work-and-what-to-choose-in-2-2247.html"/>
+    <id>https://slametalbarkah.github.io/modif100function/artikel/how-world-of-hyatt-milestone-rewards-work-and-what-to-choose-in-2-2247.html</id>
+    <updated>2027-01-02T12:43:32Z</updated>
+    <summary>With the World of Hyatt Milestone Rewards program, members receive certain perks when passing thresholds over the course of a calendar year. For context, Hyatt has three elite tiers, which have the following qualification requirements:. Industry observers note that in addition to...</summary>
   </entry>
 </feed>
